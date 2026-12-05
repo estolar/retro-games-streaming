@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T12:50:55.686Z",
+  "generatedAt": "2026-12-05T21:00:03.783Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -20,13 +20,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGM0TXRNUjM4Sjl4dDdMc01GTFE1OEphd0d0NWh3emppUmxKSWY4cWxHTVRQeXRza0RJSGhxR3ZzWHNMNTJvSXkxeGJQNVBSMWx1SnBXeHNaLUlYYVVFZzJDbnV6dHdyRXdBeTJnVnFkRE1ySnU2SmxfNWlNWmMzMDBKeHZpOXVTUl9sX0JTdkRCUjN2a3MzSjJVNlp2OU1SRWlMLWM0SGJIVmlMd2lhbjZ0blo4UEZkMjhXTXFtMGU2ZlU2RUM4TWVrclVqU1hlTldKNlhJdjdSM2NpMTUyX0Eyd9IB_gFBVV95cUxQNmhISUJMN0pVb3NidkxHTkw4SVFPLS1HX0sxVFFDREdNXy03bzFWTi1nVDZIUF9sNDdjSzkwV3J4aVZPNHE0S085cDdvQUVzOFRJZW04VlFrSDRlWjViYnpkNFBFcmpfQ3N5OG5Bay1jdzRnQUxOT1RURGctTGpXOXZmcDkxM1VjQWdoWmY3V3JtclJjZTNubWRqTEhqWENKeUpsQTZUN0xiT0RBY25uVHhNaW15aHVoY0hOdEJLb3o3TGgwanREaWVIX3hYbnlXcFpFLUFzY19OSVh2SVR1TkxNOFpfcWxydWxZQXdPN3dUQnhVUEwzYmJRLWtPUQ?oc=5",
         "publishedAt": "2026-12-01T21:34:00.000Z"
-      },
-      {
-        "title": "Keiko Fujimori evalúa sacar a Galarreta de la PCM - La República",
-        "summary": "Keiko Fujimori evalúa sacar a Galarreta de la PCM &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1pKcWtNZVc4blg0N0lPdkk3bjQ5V3VXZkRfV2RRNm91T3V6bkZGNnc4d2N6ZmZtLVMyM2VsMi1Tb2paM0pTLU1NUUdFc0tXNTVKdjA1b3ZpYV9aUFduUENwQWl2VFZ4c1dzV29ySU9vOXVPOV8xM3cxNVJaMHhsQlhNU29xcWFIcE1rYzdxY0pDdmdfNWZOX3hGMkkySnBBSE5nMEpUcTNUUdIBrwFBVV95cUxPVXpjZnJFMFNJMjlOVE5WeVpYbTVKQnFLVncza3VCdmxsVXY3elVnbDRTTXJTMEN4T0hXdkd4ZExUVmJtclEzaVhIVGpnQjhBN1JseGptVmxSZ2p0X3ZfQlFodkhZLW91WHJwWExuNF9HQ3JTVm9FMUIzVDlTb0V3Sm5leUwwdS1vRDBRQV9SU1JxaVNaWjNULUNzX2NkRThKX1RCLVh4SUt4cHZTdzJr?oc=5",
-        "publishedAt": "2026-10-27T07:00:00.000Z"
       },
       {
         "title": "Sheput pide no “arañarse” por dichos de Keiko Fujimori y niega cierre del Congreso: “Es teoría conspiracionista” - Infobae",
@@ -69,22 +62,50 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcjN2SVRHOHE5b3hiZEF1SlAyYlRwV3c5YzRSWElOSEV1Qi1IZjJUSHdBTEhfRmwyNmRsdWI4eExvYVdHQUNWZWIxcVRoZ0dBNUJhTTM1YUF4R0IwM3pQUENuUWI0b3ExZ3pSZHg4VWgyaG5fcnd1N1BkeXAzblN0dEhvenhoamFTWHRiZ2RVLS1OV2tua2s0N0tNV2FhYU5aLXBYWFhtZnlpcGxFUHIzVjFEeGpleUhrbW8tQjVQUEgwUVlwOUcySnVLSGxHRXhnbFNvQlJ6R1NQWERSdHZoSnZodWFYQWZMRVJv0gGGAkFVX3lxTE5ndnpqZ1BYZ09IbjdlWkVIV3MyLUdXSk1KQ1FnMnFRaDZ1a2hFRnZwdERnQU5kb3ZOUVRVZGlhbFJGSjQ5ZnBTSU9IRTkzcjZuWXpxRHkwU3MtVGNqNldJSk1BNjhCdFNjNWF6N3lyX1ZzTHV2OXFEX3dqcHNCX3V5ZXp5TDh6bmhQQTdKX0hLUGFLMW11YVVKdGo4S1J1Y1JDNWlrUUJ2TjJ0d1MzMTBLdzU1ekxPdVJON3poY2prS2txS3M2SUJxeF94XzNTc2lWakNucFo0R1lXUnlQXzROWUdaOW5FRHZBd2hDRl9VeFYxN05YSXpFTUdfa29vVzFaVFZLaGc?oc=5",
         "publishedAt": "2026-09-21T07:00:00.000Z"
+      },
+      {
+        "title": "El nuevo gobierno de Keiko Fujimori en Perú: un comienzo accidentado en un viaje peligroso - Infobae",
+        "summary": "El nuevo gobierno de Keiko Fujimori en Perú: un comienzo accidentado en un viaje peligroso &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZHhlZV9iZ1lHSE01dEJyTlJIVEtva3NsVEpYYlBscDRYZzhXOGY1a1lJZHVWM3pvZ3pDMHdvQkVDdlpQOHl5Q1JYUFFJbFJpWWhmYVYtZDBDMm9XLVl0T2tEcDl1QnlYbkY5Y19NZUVyNUhaYzNXRzF4RTkwQzN2c0kwV2pVN3paR0Y3bVI1dDhvalVIWHRudl9vSGJ5OXh2Q0daNXFHSDBEdzVPRGZMRG9TQ3FJV0tkZW1fcU84dkdtOGkxRHVGRDZn0gHkAUFVX3lxTE5sZ3gyYUswNkFqR3Zra1JxLUxEcUtiYmxpSnByNVV3NElzeXdFTmFSY3NhbWpLS2drV3ZQd0tMeEp3cWoyZUVyMVZtbFdzZnhuVjNzMUxwSmhmZFlmTkJ0MExibmhTX21kYzc5N2Ixd0huR1hfRW9uWWtqRTBXVTBJOWRPNFhUcU9TM2Rkb3ZpdlhMLU9FYkFiekpTczNOWkZ6S0JxR3BmWno5b2k1RHRlUUowczBZUWtGTHJ2TDFkRGw1dFBwQzBHcU9wZHE2YjBuOFRjQ2N0Q2JLOEZzTHVacjczQg?oc=5",
+        "publishedAt": "2026-09-12T07:00:00.000Z"
       }
     ],
     "economia": [
       {
-        "title": "BBVA Research prevé que economía peruana crecerá 2.9% en 2027 - Agencia Andina",
-        "summary": "BBVA Research prevé que economía peruana crecerá 2.9% en 2027 &nbsp;&nbsp; Agencia Andina",
+        "title": "BBVA Research mantiene previsión de crecimiento de Perú en 2.9% para 2026 pese a El Niño - Agencia Andina",
+        "summary": "BBVA Research mantiene previsión de crecimiento de Perú en 2.9% para 2026 pese a El Niño &nbsp;&nbsp; Agencia Andina",
         "source": "Agencia Andina",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTF4NHZaZWxSSDhKSm1IcU9ZYm8xOFhENGswd2xBc05rSGk0bmVZX1k0VlVyT1M1RnYtb1BoNVNmWDRRYS0zLWxnaVFBeGhhZjNUdS00ZFc3VkwxY2VRd2ROLXd3THZWTFQ1R29NX3BqM2NhdjdtemRZRnJwaFlxR3JqNXNfRUhYcHV0R1NaZHIxX3hvVUwzVVE5bUhka2wt?oc=5",
-        "publishedAt": "2026-12-05T11:06:25.000Z"
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHJOQ2ktNzVjbXlNWjBXQzRzLXloa2JuNlZFaldyejA4VlhsQmNDVF9fUGxqb1RKMFhCZTZYQzBQbzFCTjhPMXZNbndKMi1wWDBET0pnOFRQbkNwekNpcEFpaGJMbkpyWVNIaVVrX3NocHFIeFBROFFwQ2JGNkYyMlgwbk0tM2ZkcUliRlRoaXBTWTlwM2NIZWF6emtGd2lQdjlfbENDdmN2ZjF0dHFOaG1qQXlyVF9DXzF6bWNB?oc=5",
+        "publishedAt": "2026-12-05T18:36:52.000Z"
       },
       {
-        "title": "OCDE eleva proyección de crecimiento de la economía peruana de 2.9% a 3.1% para este año - Agencia Andina",
-        "summary": "OCDE eleva proyección de crecimiento de la economía peruana de 2.9% a 3.1% para este año &nbsp;&nbsp; Agencia Andina",
-        "source": "Agencia Andina",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb3J0Qkt6bVBmQTJnNHhSSHBoZk1mT3BxaHpKRk9Na29OOWhPdzNzQmpCVmhiY0w0dVpacU54T2lrRlR1TlV1eUI3SERNbDZTbGdBUzhNRkdoX3NjYjViNHdaLVM2T1FaNTlUMFVMOVoxbUhxRlEtcThPMHQyUlhTNXI2RDlaVUFuZU9HbkJialJsczRJdlZHRi1QYmVJSDZydWxQT3VHX3hzTGpSNEhtRlBXRVh1TjBGaTNleHg4QQ?oc=5",
-        "publishedAt": "2026-12-05T00:28:01.000Z"
+        "title": "Familias peruanas podrán cobrar inclusive más de S/700 con los dos bonos FEN: Las condiciones - Infobae",
+        "summary": "Familias peruanas podrán cobrar inclusive más de S/700 con los dos bonos FEN: Las condiciones &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHBiRmxPVUZFU09lMGdnTXRicUFTekVrMEozeVBVaFJfeWJNOTRabVJ0RjFGcVA5TDh4R01wVGFJeDkycHdzWUs5Ym1UeFgxVjdWd3lwTDdLVVBpRlNybVpkSEJoT2hoMmpvUTVtS0UzTkNpeFY1UHBrSGdNRzlRZVJQUWdEaGpxWkdnLUx4UmJNWDdJZkJ1VTVFMGR1SWlxRWJuSUdLYTh0NThRWTh4QV9yZy1aM0hvRC1fSThncVpMdzJzYjZLQTFzWnDSAecBQVVfeXFMTTN3WVlFeGRmVE1CT2tyTDMwTk5ZMFVWNXZDaVBmRlFQUnpmUjBQOXBKNHZqSGgxcUxQNmkyODNlSjlvMlFMQ0V1WHBKTkNYYkotVmJQckktMW5lS0NtOF9ZR0VmWHpseEI5dHN0Zk5tNzJGa20tZFdOVTRUT3dsa0xQM3hLWWJyVkU0b3RCdDE1TS11dWl0bUNhNU5aempWN2gyRHR2T3RwZkJ3a3piNDJDTnlaTmtxQVZpeHFIT3VzVTE4SzdNdHE5R29uZ0VjbUt3UTZTaUVaZHVzZkJ2UXBneTVkUVhJ?oc=5",
+        "publishedAt": "2026-12-05T18:32:00.000Z"
+      },
+      {
+        "title": "Feriados del 8 y 9 de diciembre no volverán a caer en medio de la semana: El cambio para 2027 - Infobae",
+        "summary": "Feriados del 8 y 9 de diciembre no volverán a caer en medio de la semana: El cambio para 2027 &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMk1SNTRWWkl1QVBORk51SlU1anlkbU1fY2M1NTFsNVZvNEp5UFYxTGFmZkVKeW91SDZZUjE0Q2pWWnpnNDl0QnY2UUp0alowdkkxNHdzbFNvcnhzMFVTbEw5WHhQUUVJOS00cktqUG9LX1RoLVFMVl9iYUFJVjhDQmxGRXhlNUd0QWp6emJBVmtkdkxza2RieG1jYUQxckFnSF9oZnpjVFU5OGZ2UGZKYk1waE5lX2t0R0FyRUVWVVZBWE5BMzRfZ3ZmRExxUdIB6AFBVV95cUxPclRnaEtQbnlqWjQxYUFuVkZORnA3U2FUSmJpT0dtUnllZ1BOczhCSnkyWDhhS0tzYm53UkFRLWhfbmdvck9xOF9KdF9kdVRsMVZMS1Q0YkhsZXhHay1xaHhUYkNQWkdBd25wdjNjMWVEYmhFdUpneWFDNjktVERMMHl6Vzg5bjlLU0JnSVlFSTZPX2Rkbzdpdmhac1ZnN3dXR0JYSGdoUFE3aFJ5RUpoUmRpNHh4RG9ZcHBzWFFSTlV1bXJPd3UxSWh0M3lScTNTSGxwM2k2QWMzTC1QRVhSVWMwUnZ6LVVY?oc=5",
+        "publishedAt": "2026-12-05T15:21:00.000Z"
+      },
+      {
+        "title": "Bono FEN de S/200: Link de consulta con DNI se activará desde la tercera semana de diciembre - Infobae",
+        "summary": "Bono FEN de S/200: Link de consulta con DNI se activará desde la tercera semana de diciembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVl9TTTJVTTNkUllUSm0wTlR0WGZob01RRlR6Z2lYQzRYUE5OU1ZyRGxLRHRqOTVaZUhRVW0yeHNMaHVKekpkMmxjeUtQQXdtUnNIb1VRZzN1d3VRMTFGa3dwUWlGMFN0VEs1clFHOXlLeTVUaHNCS0ZzVUR0cUpmZmpXTkx4YUV3X0hRZG5CSzlsVEJRS1NzUEEzcGVWM2N4cGFrRGUzb1RUYzVkWG54WHEwZnd2M05aUXYyMjBSZmxER285WlNTeXpva9IB5gFBVV95cUxQY014QnphN0dCSmM1akM2cTFfTm5ZcjU3MXJKNUxINWVvWC1VanJaeWpnZW5MM0NhTFpKTmNlTjZqZmRqMGV2TVpZNzJZaDdnLUR1a2xFLUZzdm9jNk1uTUxvZmVMV2lyLVB5UjdCSGN3YTVIVzQ0ckhoak45OEwxZTY3QTM2d3NEMjQ1eUJSS1hSNFRyZzN5QktpblRJc092ZmhpdVEtdGQ0SE1LbGw1bC00VWpMbGpfNXJ4MnlEbTBtN1lrVzRhQ29aZXRTOWpFdmR6ZktRT3lKS2NNbklFYVNUazFuZw?oc=5",
+        "publishedAt": "2026-12-05T13:20:00.000Z"
+      },
+      {
+        "title": "Bono Preventivo FEN 2026: Los distritos que serían tomados en cuenta para el pago de S/200 - Infobae",
+        "summary": "Bono Preventivo FEN 2026: Los distritos que serían tomados en cuenta para el pago de S/200 &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXdPMlE4ckx5V3ZkdV9pWU81Z2VhaTBpblBYelQzY1pRZnlEMDJoMWFSbExmb2hlcGhjS0piS01BVGpoXzN3dEl3WnNDRlZKa2EzTUZhSElaWmFjOW10MF94NGtaVUlLYm53akRjdEJ6YXhfU3JoWVNqMUphSkJfNXo0UUNMcUJEZ0RlVDNWcjgyOGZRYWN1YjVjOFJCUm9OTDhHemN6X1F1MUc2a2ktMVBzNmhaS2dKcE5SbEZ6SjlHaTZRLXZPcmd30gHkAUFVX3lxTFBxbXI0VkZ2a2JuS0tOVDRZeFIxMmltR1BvNHNiQWJ2ckZrZGMxYnB3UUVqdlVkNkVnVUhXNnNCWnZEbndCZVM3TktScDRMYkVmTURSamNickYwT1FwS3M2YTd2N1o5SE02aGpUaHBUOHZCQ0VjWDVydjl5dEZRODBRLVV0WVB1X294eGNGSmx4TUlIa3dBOVVMWkxOMlpNOVpMUlQzdkN1RXNGS251VkxYbzRsbHNUMGphUURVYklSQWhpMzlJV2c1VVlTUVp6MzZYVEN4dGIzZ1dsX0R6SzNFVk5wcA?oc=5",
+        "publishedAt": "2026-12-05T13:15:00.000Z"
       },
       {
         "title": "México entrega a Perú presidencia de la Alianza del Pacífico • Economía - Forbes México",
@@ -106,27 +127,6 @@
         "source": "MILENIO",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOek1zdDBQREhYOWtudXEzV3ROdVItcVRrWUpQcW14bzJCc3ZObXNERGl6WmdJeXFqWENXbV9kSDZOZVhQcWl3a2kwOEFPNXJUcUY2WUZiOG1HSXgtMmRrWVc4TTZib210VE9JX3NHZDN6d2pnODh5UUNwRUZhekNRYlFyeElzNlhkRlJUTNIBjAFBVV95cUxQcmVKdHRUXzdzbXJCdXlHdGdUQzJmWXJIR2JwMWVqbkJUcW1hMmFpQlpkckRydHpnSzFQOGVEcy1XblZBWmY5WVRYU2I4djNNRTRqQWRDQzd5QW1aa1hzRkx1VEQ3TUhYWEwtamNWX2dBQVk1OWU0NjFucGRkUV9FWlRadDgyVEstSlJLWg?oc=5",
         "publishedAt": "2026-12-04T16:54:00.000Z"
-      },
-      {
-        "title": "OCDE: Perú sería la economía “líder” de América Latina en 2026, pero perdería fuerza en 2027 - Gestión",
-        "summary": "OCDE: Perú sería la economía “líder” de América Latina en 2026, pero perdería fuerza en 2027 &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTkhON1ZOVTU1UVZBQmZlNUYyOTNxVmZjNTdPVkx5U203MFJOTGs2QmFrRmFZX3FIeG41WkVOMHNqb3VFUkZNYnBTdDVkb2k3RTdDc083UlNxWXpIYWhSaDRBVWd5aFNqTEV4alVaZ3JLSnV6d2xhX1JIZlAwWnE3WlZjMUc2WU9FTURucnViNXFSQzdXVTBIOFVZVUJuWHl6TWNCM3RrQU1lM1REcmxrTGdSdGRVeXNQbnpnVHR2UV8tOEU?oc=5",
-        "publishedAt": "2026-12-04T16:51:06.000Z"
-      },
-      {
-        "title": "Bono Preventivo FEN 2026: Estos distritos serían tomados en cuenta para la entrega de S/200 - Infobae",
-        "summary": "Bono Preventivo FEN 2026: Estos distritos serían tomados en cuenta para la entrega de S/200 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXdPMlE4ckx5V3ZkdV9pWU81Z2VhaTBpblBYelQzY1pRZnlEMDJoMWFSbExmb2hlcGhjS0piS01BVGpoXzN3dEl3WnNDRlZKa2EzTUZhSElaWmFjOW10MF94NGtaVUlLYm53akRjdEJ6YXhfU3JoWVNqMUphSkJfNXo0UUNMcUJEZ0RlVDNWcjgyOGZRYWN1YjVjOFJCUm9OTDhHemN6X1F1MUc2a2ktMVBzNmhaS2dKcE5SbEZ6SjlHaTZRLXZPcmd30gHkAUFVX3lxTFBxbXI0VkZ2a2JuS0tOVDRZeFIxMmltR1BvNHNiQWJ2ckZrZGMxYnB3UUVqdlVkNkVnVUhXNnNCWnZEbndCZVM3TktScDRMYkVmTURSamNickYwT1FwS3M2YTd2N1o5SE02aGpUaHBUOHZCQ0VjWDVydjl5dEZRODBRLVV0WVB1X294eGNGSmx4TUlIa3dBOVVMWkxOMlpNOVpMUlQzdkN1RXNGS251VkxYbzRsbHNUMGphUURVYklSQWhpMzlJV2c1VVlTUVp6MzZYVEN4dGIzZ1dsX0R6SzNFVk5wcA?oc=5",
-        "publishedAt": "2026-12-04T15:51:00.000Z"
-      },
-      {
-        "title": "Bono Preventivo FEN de S/200: ¿Cuándo se pagará y quiénes son beneficiarios? - Infobae",
-        "summary": "Bono Preventivo FEN de S/200: ¿Cuándo se pagará y quiénes son beneficiarios? &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdmU4NlphR0VvN0Z4WGRhR25lNXpTdVdGM0VHSXVsOFN1d2xLaGVudnVGZmNKaE9OdjBkNUcxZE5adkZQWkNTU3BoZXB0Y0I0LWdCWW9oLVNFNVFwYlJLSWRKb3VEU2k1T08zOEc0cFloUjhMRWd3MkY4c18wenRGWFNQeVNSYUNvWW05cFRGaktkRVhlTUNobE5jcjYwVEZRT0I0dGRUV1A4VmdZTVZaWDV0TdIBzgFBVV95cUxPMFJTMnpyNjdueFc3M1gxNmxCSUVFb1o5T28tS2s1aVpBc3hRQTIwaGsyTUw0aHZVcEgyV0FHWTZSa2p3R1lwc2tTdjB4VW1BU2U3ckswMTRWSUdIN0xUVUxjOTNveVlDM1dBQ3lFR1hKdDBaNlZueUM1bTB1aW1EdHRYMzFQclI5ZVBQYU0zSGFWVWhDNjlTQ3ZaaE8tLVhEM1pORjZRZmJnMl9ydUJMQURNZnI5eHFnV1FCUk14MTNSbTdxekJMU1pqX25ndw?oc=5",
-        "publishedAt": "2026-12-04T12:57:00.000Z"
       }
     ],
     "sociedad": [
@@ -312,11 +312,11 @@
         "publishedAt": "2026-12-04T17:00:35.000Z"
       },
       {
-        "title": "UTP Tech Summit Huancayo reunió a líderes de Google y Microsoft para analizar el futuro de la inteligencia artificial - hytimes.pe",
-        "summary": "UTP Tech Summit Huancayo reunió a líderes de Google y Microsoft para analizar el futuro de la inteligencia artificial &nbsp;&nbsp; hytimes.pe",
-        "source": "hytimes.pe",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM1VRTFhqclV0SnFZcXROTDBNYkoyNDRHVVdVTnk4XzFWSmdmSmlTeWZiN2RKRXFpdlh2TURhLTVPc1daTVJ4OFRQNWxBSGZiZXdQNUdwYkJLR29JeWhuQVZIRDFNTnRld3RNTnYtMkxNNnN6LXJSU3J4Q0FFVUpzQ3FMc2dubC0wMlpoOWVtN3Blc2xNZnFXd1IwQ0ZFOXYybUN2TEVFWXB3eDNnMW9TN2VLU1Rvajc1cWxFR2c2RW5CVlpNT0x4aGhCUEVVYzNXaXBj?oc=5",
-        "publishedAt": "2026-12-02T23:48:51.000Z"
+        "title": "Cómo la inteligencia artificial podría transformar la agricultura y las pequeñas empresas en Perú - Diario Ahora",
+        "summary": "Cómo la inteligencia artificial podría transformar la agricultura y las pequeñas empresas en Perú &nbsp;&nbsp; Diario Ahora",
+        "source": "Diario Ahora",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUwwRm5ROVRhYTJuX0RCWEVaNW4yU1lQU0k0anlPcFRITnJEZTItWXJnVDF5MkYxODhCSV9sSWRJelduRjFLRnNYTDZGVG15WVdDQTJkRUpBVFd4V2FZazA2Q3ZvNGgxV2M3Z2FlcEl5cHJESEZoRWwyM0VPQ2MwWlpBc3BSakN3N25NTi1UNU1rWEhwejBONjQ1dTdUS3Y5Y1RUc0Y4dkpOZzFvTFJsWnZJREZGMmpwb2tPeFpyRnpha1Q5MWRlQw?oc=5",
+        "publishedAt": "2026-12-04T09:54:52.000Z"
       },
       {
         "title": "IA peruana busca anticipar dengue con cuatro semanas - La República",
@@ -362,6 +362,13 @@
       }
     ],
     "tendencias": [
+      {
+        "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
+        "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
+        "source": "Gastrolab",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BGSE1CV1hzTHhVVUE1bFlheThWekJzSnlVZ05SUDRTdXhNOU9UZ3lKaHJ4XzRIREczX090eUhqUlRPYmhTcHZmVjd6Ung0V0V3VEpuckJYdkNsY2xadGhzWG9UWHFZMDJROFRTWnVWVVVOY1pWMzFGdkFpWDhXcXhhbmdLbmlEMS1peHdjbEhFd2Y3YjhfazVUNDlaU2c2dHZyNGVXdkZuUkIyU1lEdU42Q2o1TXpuUXZWazE3Tk0tQQ?oc=5",
+        "publishedAt": "2026-10-26T07:00:00.000Z"
+      },
       {
         "title": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral - https://hbanoticias.pe/",
         "summary": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral &nbsp;&nbsp; https://hbanoticias.pe/",
@@ -410,13 +417,6 @@
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcDdQVXh1NTJtWjY0ZFN3dGNLclJncG1udmlobUJYT0VoQ1Jfb0lxQXJUU2tuTGZTLWtKeEY1Y2xMdXhwQ3dXX05ocHUwal8talFLdHhNUmU0STZuWXEyLTVfSnVFaUV0T3VYNk5EaHJIaTNDcV9rMUNXVzV0QUVEcXNfaDk0UjVSWEdDOC1fcHFBdjg3alJ2ckpOaFNVSkt2WWhBeUcwQUoxcnRtU2lyZVBjQXdMaUxQTnhkZXBRaWdDSjRGNWRpSEdZcVZ3WFV0Q3p0cjhqMnF5U3U4Y1E?oc=5",
         "publishedAt": "2026-08-29T07:00:00.000Z"
-      },
-      {
-        "title": "Qué quiere decir la expresión “farmear aura”: así es la tendencia viral en redes sociales - Infobae",
-        "summary": "Qué quiere decir la expresión “farmear aura”: así es la tendencia viral en redes sociales &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZGdDYk8yYWZZa1pGdmhMYWxkU2RkNDBFamVzRWg5dnZjal9kMUtiVGpENS1hUS1QdGhoMjAwSUZkYkpKMjlXSzhzaDhDcUVTU1RPVjdreHRJc0pGUWhnbERmNVhkOW9aNi1WSk1xQkhSdWdOWkhnUTNkSmo3VWNlU1pEUVg3NFI4VmFpTjlKang2enlMMFMwbFBXVkZjc2toUF8tZVBhal9Xa01YaUg1X0xxOUhjSDlBNjkwd3FGVDJmT3l20gHfAUFVX3lxTFA3WktjdXNIbUg3a2w0X200YW1sV04tYVJ0UVl1Mk40RWlCd25GTUt2YUl0dld4MTFMLWVsak5uejdOX0gwQ01iNWFfSGFxSDczb3UtNlVKaHJVRTlBLW52UVQtQmV6SXlUMUd5OHhCbThfSXZmUG0wMVVzZGQ0T0NySnN5OXdZS0FLMFlVUjRvQV8xTGFRWTN6Y2dYRzFZY00tb3U4N0FQUVRCalljSkIzRTVUYXhHV2o3VGZlQmRJSEY5dkgwd05ENXphLW83ZU9rRXNnbVRZcm1hcHhOOTg?oc=5",
-        "publishedAt": "2026-08-23T07:00:00.000Z"
       }
     ],
     "farandula": [
