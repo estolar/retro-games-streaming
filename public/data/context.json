@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T19:37:34.975Z",
+  "generatedAt": "2026-12-07T01:33:50.439Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -73,6 +73,13 @@
     ],
     "economia": [
       {
+        "title": "BCR: Expectativas empresariales sobre la economía peruana caen por segundo mes consecutivo - El Comercio Perú",
+        "summary": "BCR: Expectativas empresariales sobre la economía peruana caen por segundo mes consecutivo &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSTJRZldFMlpLb3ZlTzR3bEl6TGRaYWlYOWZSbkd1TDl4ZS0xZDJsLUxKMkxqNHNxNE8tOE1SWFhIRVVlZ3pLYmtSbUFsTDJFUENzbE1vM0QwNTVHNUhVUXR6N1VZRTRqVHlYdnR3bjdsOFRiNlFUSGNjazZvWGc2REk1Zl9teWNSRUFheFdjNDZWYjdESXAwOTRVbl9nUVc4X3QzZ2t0WUxjMkxpUzJnT2hMU2F3NlRfVm5LU2JkVkliNGdrbWl2SHFrSTFxZkXSAeMBQVVfeXFMT0tJMzFMN21BM2hQQ25QRzJpTDNWTkJqV2pWMEtaUjh1ZmhKaU1vd0k2RHF4QVBZNU9PX1lMaEdydnE5NnhsQWJtVTBoSU9Dejh2S1ZxWGJDWGxsc05xY19GVzlGbkNNNDFPcXBUTzJfak03RllqbWZqcEQ5WlhrS3dpYnlmQU45SjlLSHQwU1IzZkU1ME8zU3NuN01WVF9YTWdwV2ZpV2pqX2NKbXRGZk5fXzZERnYxOVgwekZ5ZE1CV2FHbE9fbjF2M3h2Tm5FT0xvM2QxMHpUUFdUU014SlJaaTg?oc=5",
+        "publishedAt": "2026-12-06T22:50:07.000Z"
+      },
+      {
         "title": "Perú y Brasil: el intercambio comercial crece 21%, pero las exportaciones peruanas siguen rezagadas - Diario Altavoz",
         "summary": "Perú y Brasil: el intercambio comercial crece 21%, pero las exportaciones peruanas siguen rezagadas &nbsp;&nbsp; Diario Altavoz",
         "source": "Diario Altavoz",
@@ -80,32 +87,18 @@
         "publishedAt": "2026-12-06T14:24:02.000Z"
       },
       {
+        "title": "Perú tiene 12,4 millones de trabajadores informales: el 69,1% de la fuerza laboral está fuera de la formalidad - Diario Altavoz",
+        "summary": "Perú tiene 12,4 millones de trabajadores informales: el 69,1% de la fuerza laboral está fuera de la formalidad &nbsp;&nbsp; Diario Altavoz",
+        "source": "Diario Altavoz",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN1hjR0tYWnZHQ2lsSXpZSWc5UHNrdkR0TW5URW1YOXE0X2FIWFR3MS1FbEMxRmp6MDNuU2RfN3c3TmJrdm92SjAwSjR3aUlacjdGMWpHcV9YU21jRVhHbk1ZR2FVNFFibEFXa2U0MW9RVFh3RkJNNkVGWXVyVWdHVkJIenRsc0syZkMxZmZEZDdoeEE1SUF3VDlzWWdRN3FReFhEWGlwWlhaQ2JpTjVScF9QOTlLR05Ga3BsT3VrVW5oejM4UzBIZnVycEJ1blFB?oc=5",
+        "publishedAt": "2026-12-06T14:10:57.000Z"
+      },
+      {
         "title": "Perú podría recaudar hasta US$136 mil millones al 2050 por minerales críticos - Diario Ahora",
         "summary": "Perú podría recaudar hasta US$136 mil millones al 2050 por minerales críticos &nbsp;&nbsp; Diario Ahora",
         "source": "Diario Ahora",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2Fmd25jWHZOb2ZBUjFMU1AxVGx4Q0g4Q0JpXzVKb2xWdnJhamZJcVppcGljUlBsSU5HWk1MNmpmVmNpTU1DYjRfbTl5TVBZdU41WXU1X3hTekFNS1dFOXhCV1IwQUdGeFlkVVlFUEJ5Wm4xMWVqaGZRN1NOSl91SGl4TTlYZw?oc=5",
         "publishedAt": "2026-12-06T05:53:41.000Z"
-      },
-      {
-        "title": "BBVA Research mantiene previsión de crecimiento de Perú en 2.9% para 2026 pese a El Niño - Agencia Andina",
-        "summary": "BBVA Research mantiene previsión de crecimiento de Perú en 2.9% para 2026 pese a El Niño &nbsp;&nbsp; Agencia Andina",
-        "source": "Agencia Andina",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHJOQ2ktNzVjbXlNWjBXQzRzLXloa2JuNlZFaldyejA4VlhsQmNDVF9fUGxqb1RKMFhCZTZYQzBQbzFCTjhPMXZNbndKMi1wWDBET0pnOFRQbkNwekNpcEFpaGJMbkpyWVNIaVVrX3NocHFIeFBROFFwQ2JGNkYyMlgwbk0tM2ZkcUliRlRoaXBTWTlwM2NIZWF6emtGd2lQdjlfbENDdmN2ZjF0dHFOaG1qQXlyVF9DXzF6bWNB?oc=5",
-        "publishedAt": "2026-12-06T00:36:52.000Z"
-      },
-      {
-        "title": "Perú presenta a empresas italianas una cartera de inversiones por USD 42.000 millones para el periodo 2026-2030 - Infobae",
-        "summary": "Perú presenta a empresas italianas una cartera de inversiones por USD 42.000 millones para el periodo 2026-2030 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTlhsTExGc1N5Vi1ma0ZZdUh3NkROcmV0UktFLWswNGliWUJuUGZTOGY4TnhYdzljY0ZWQlZlVnN6MER3Y2o3RmpnSGtmTEdzZEFYMDNWd25OOTZHb1l2dmt0VEdPaG5uYmQyU3VhUGN2T1ZJLV93WHoyendDSWtPSkJ5MFpnZ2dBVjVuUXpUY3YyTFZuM1ZYY2NRamRURzBLdU8tUnBNRldTZnRBNEJJcDRrT19YNkczUHZORHlMdVVuXzhlYm9sYUY1Z2dfM0RFc1pWLWpfNUVUU0h0bzBLZXlHRHV0Z9IBgAJBVV95cUxOX3FsemdYTHBIblRUZTVNM0pURVR2V1JPSUFrVkFPMWh0NUNrUzVXMjUzRUVjTXJHZ2JvWWtLRnFzeHU4WDRZNVhGU25yVlpvcDFmVTRfcU0xcENpWXVwMUhoalpNN21QVWc1d3ctRDJzTEVzVFpmaThWRE5ZRU9uXzhUYUQ5Nm9iRTJVR0NxTXlUSW83TElpZkVDYV82N3Myd0QwVUNtVV96ZmJ1RlY2SXp2eXQybkpEQjRJR203TWpndVhnVnZOLWJLYlI0U3pfT3NTZ20yc3AySzIwTVZmWHNMTnc5Q0hiTTZTWllFYnpmZk4ySHFwRnlWM0FvMlNa?oc=5",
-        "publishedAt": "2026-12-05T21:01:00.000Z"
-      },
-      {
-        "title": "Doble pensión ONP con bono de S/200 se paga desde este 7 de diciembre a 689 mil 89 jubilados - Infobae",
-        "summary": "Doble pensión ONP con bono de S/200 se paga desde este 7 de diciembre a 689 mil 89 jubilados &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWpfVWlEVzhEX0RiXzBqb2pxb2ZZUFZFOHNpLUtXdXYzQ3paZTlKUkNKX3d0cU4wMDktb2F4MEZDY3hFcm1QdWFTeVJtOG4tSjlBcVhyRk1LTFczSWNYUmd2dlVnR21fZjFwVFl1UjJhUWNvLVhSYVdJZ05uZjN5aEl4aXhnQUlBalRCVWFHWXFxWVFQclFjMnB0cGRVcHIxclNYdGhhSUVScjBiOTZYeXdCcHpUYTUyc3RORUJxZGJfSHMwMmNYWi1hOErSAecBQVVfeXFMUHdUNzdDVmRmUWo5U1dGU0FKbjVWbWxtX3hpeC11REVMWjZ0WWNvR0lUelpibEZRVDhjZnpEbWFPZjlDYkdOUzMzQnFmYnZ1aTJrSWRIRDFNM3g0dlh3SFpzQ3N3OUdXR3hfSlpLSWpWTjR4UTFiOUtqbW5YRXJ4T0FCd0FXS3I3NEozVzBDdlpqbUJHRk9iYUZCZ1lST3A5cXBXNEVDUGF2VnEwOHlQVy0tMEYwdmM3dk1YMlVhTEg2bWJWVnhoNmM2UVN6T3g3QkxSNC1hdVZUUE51Y1RzdGlTekdMM1RN?oc=5",
-        "publishedAt": "2026-12-05T18:52:00.000Z"
       },
       {
         "title": "Familias peruanas podrán cobrar inclusive más de S/700 con los dos bonos FEN: Las condiciones - Infobae",
@@ -127,6 +120,13 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVl9TTTJVTTNkUllUSm0wTlR0WGZob01RRlR6Z2lYQzRYUE5OU1ZyRGxLRHRqOTVaZUhRVW0yeHNMaHVKekpkMmxjeUtQQXdtUnNIb1VRZzN1d3VRMTFGa3dwUWlGMFN0VEs1clFHOXlLeTVUaHNCS0ZzVUR0cUpmZmpXTkx4YUV3X0hRZG5CSzlsVEJRS1NzUEEzcGVWM2N4cGFrRGUzb1RUYzVkWG54WHEwZnd2M05aUXYyMjBSZmxER285WlNTeXpva9IB5gFBVV95cUxQY014QnphN0dCSmM1akM2cTFfTm5ZcjU3MXJKNUxINWVvWC1VanJaeWpnZW5MM0NhTFpKTmNlTjZqZmRqMGV2TVpZNzJZaDdnLUR1a2xFLUZzdm9jNk1uTUxvZmVMV2lyLVB5UjdCSGN3YTVIVzQ0ckhoak45OEwxZTY3QTM2d3NEMjQ1eUJSS1hSNFRyZzN5QktpblRJc092ZmhpdVEtdGQ0SE1LbGw1bC00VWpMbGpfNXJ4MnlEbTBtN1lrVzRhQ29aZXRTOWpFdmR6ZktRT3lKS2NNbklFYVNUazFuZw?oc=5",
         "publishedAt": "2026-12-05T13:20:00.000Z"
+      },
+      {
+        "title": "Bono Preventivo FEN 2026: Los distritos que serían tomados en cuenta para el pago de S/200 - Infobae",
+        "summary": "Bono Preventivo FEN 2026: Los distritos que serían tomados en cuenta para el pago de S/200 &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXdPMlE4ckx5V3ZkdV9pWU81Z2VhaTBpblBYelQzY1pRZnlEMDJoMWFSbExmb2hlcGhjS0piS01BVGpoXzN3dEl3WnNDRlZKa2EzTUZhSElaWmFjOW10MF94NGtaVUlLYm53akRjdEJ6YXhfU3JoWVNqMUphSkJfNXo0UUNMcUJEZ0RlVDNWcjgyOGZRYWN1YjVjOFJCUm9OTDhHemN6X1F1MUc2a2ktMVBzNmhaS2dKcE5SbEZ6SjlHaTZRLXZPcmd30gHkAUFVX3lxTFBxbXI0VkZ2a2JuS0tOVDRZeFIxMmltR1BvNHNiQWJ2ckZrZGMxYnB3UUVqdlVkNkVnVUhXNnNCWnZEbndCZVM3TktScDRMYkVmTURSamNickYwT1FwS3M2YTd2N1o5SE02aGpUaHBUOHZCQ0VjWDVydjl5dEZRODBRLVV0WVB1X294eGNGSmx4TUlIa3dBOVVMWkxOMlpNOVpMUlQzdkN1RXNGS251VkxYbzRsbHNUMGphUURVYklSQWhpMzlJV2c1VVlTUVp6MzZYVEN4dGIzZ1dsX0R6SzNFVk5wcA?oc=5",
+        "publishedAt": "2026-12-05T13:15:00.000Z"
       }
     ],
     "sociedad": [
@@ -358,7 +358,7 @@
         "summary": "Pronunciamiento sobre la Inteligencia Artificial (IA) en el Perú del G12, GEPS y CP de noviembre 2026 &nbsp;&nbsp; Gestión",
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVklnVXdsSFVNVXBQZUo2bGg0RzNRWmpuQVRvanBFMDgyS1ZSMU9IOFVnY0VYNUkzM00wS1BDS2RZeU9ueHFTaDZfNjlvYUItUkc1dDlBZzFfQjVfbmJCeUgtU1l5QVFydzNiTGZ4ay1sQXpuNEhjdkRRZFc2MG1Ed0lfOXdkNnJnTWprWFRVRURWZWc2OTFwa2RYWXV1VzF1c0ZwM2NCMnBSZXRSSDVrMjF0NFRDbFduaWs5OUNjR2hPVlRoM21vX3ZtYmdNOEstcUxMNXppSVo3MEk4WDRuVm1vd2I1SjhhWnFPRg?oc=5",
-        "publishedAt": "2026-11-20T08:00:00.000Z"
+        "publishedAt": "2026-11-20T20:32:06.000Z"
       }
     ],
     "tendencias": [
@@ -443,7 +443,7 @@
       },
       {
         "title": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conduct",
-        "summary": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conductora planteó la posibilidad de realizar una transmisión en vivo por YouTube, aunque aún no confirma el canal ni el formato definitivo. #Expre",
+        "summary": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conductora planteó la posibilidad de realizar una transmisión en vivo por YouTube, &nbsp;&nbsp; Facebook",
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZExXbW1XdXJFcjlMc24xa244M0hta3lETG5aQTdfaU5mc0RDNmZQYWROclZxVFhmLUt5UlBwbmg4a0p2dTJyb3RMbWppVzg5UUthVHFOMGFBY1FLMHktUjRTdUE1MWZTUmpSMkJ6S0FJVXNaOGdrMkZIb2MwWUZwVXU1NlZfSWhiYU05MWprdHNpNURFYU5xYWhDUGVEdlAybFE0R1ltMEtyNUN3al9CZnVYUldKYkNRb2RIbC1BTmVKWE4tVmxQa0JqaTRkT1kyQXNXVEg5SlhNLVR4WllERjMxWnNkS1dsTmhfeGtyc2VadXJGREE?oc=5",
         "publishedAt": "2026-10-14T07:00:00.000Z"
