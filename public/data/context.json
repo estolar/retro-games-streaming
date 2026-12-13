@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T03:28:07.808Z",
+  "generatedAt": "2026-12-13T18:36:47.816Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -73,6 +73,27 @@
     ],
     "economia": [
       {
+        "title": "Perú sorprende y crecería 3,4% en 2027, el doble del promedio de América Latina, según Citi - Infobae",
+        "summary": "Perú sorprende y crecería 3,4% en 2027, el doble del promedio de América Latina, según Citi &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeDZyZ054WHg3SW04SE5LblhUU2JWTk5Lc2R1amVNQ2xJZzhuYlZrTjNIR3VJQ3c3ZFNCcDBlUjdqamZ4SnlHWVQ4YlR3ZEdZY2thTjYyZ00wcGNfelBrbmhKSWlsUmtOWDd3SFVYLVlRb3lsNUw2ekJOM3RsMUc5SXRkUDFsdzNkRkdOeU1wZTh3cl91QUQ5a1dHNzRPeEZHck9VaFdYckhROS1HNE9Sd0d6YWpzRVFoWHZpbldtYVJHeXltRGJ30gHiAUFVX3lxTE9rckY2aGl5RGprMWNXeVFYUUF6VlZ4bE9aRVMxWmxWZFRna1pjTXRhZko2dzBEVWFRRGRyUm5FVnFrX3U2Y1lhWXpIV3huRWZnQmJNYnNWVHVNcHZLaW83RUxUZlJocGFkUGpZdFZRZGJjQzhidVV6ajR2bEhiNW9NUkFsa0ZEanhSVlA4Znd0enpWZ2FSb0RtcndrV3BRUlVNTm4xYkR4NFFiMUtOUG1LZU94MHdRUmNJdlFwQWRLNFFLUEFsWlYzdzE1S2xUNUVuT1VTendmVGRlR2p6azZ1b2c?oc=5",
+        "publishedAt": "2026-12-13T15:51:00.000Z"
+      },
+      {
+        "title": "¿Cómo afecta el Fenómeno El Niño al precio de los alimentos en Perú y por qué la inflación en Lima golpea más a los hogares vulnerables? - Infobae",
+        "summary": "¿Cómo afecta el Fenómeno El Niño al precio de los alimentos en Perú y por qué la inflación en Lima golpea más a los hogares vulnerables? &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOak9qSlhDUkJyOGtRNm5wOHpRTzZzSWpib01nM3JqenR5emR2QmZjQlNQc3Q4MlNKV1FyQXZZUWc0OWlRRUVEM0tlc2lZaEctVWNhZFlkbmtUcFRITE5fcGdvZFNNX3pxU3pZektQSFFXQmtWQ3Z4TjdoNEZxYkRKMFZqem1OQV9uTFhwNUhCWHQ0NDRyb3dmenJyT3o0ZEF0TEEwOGtqQm9PODdLRl9mWjktS0pUSzZWSmh2YXdQMUxMQml5VHF2dDFzMHlpdDdHN2FENjU2X0M5a3JaOVQ3MnYtRFdjXzRGaURqcVRudkd0Tnp5VjZaYzBIMGQwSW5fY1hfOW1B0gGgAkFVX3lxTE5FNVc3TUNHZjZQN1hGWFRvMURYRlozclpzbU5wTVJiT09pZDQ4YkdkWW1IRzJSRktyMy1pQjRlU19CamlKZVlYREprSVAtMnU0eG9ySi1WeUJLNl9mSnhybjN4dEh0RG1zS3pTeWRjSl9IdGNtQnZnY0Z2MzBLTzBpWTRlMW5YUFVNTW01VGhxQ19OQ0UtRDZnMWpNNUFMUWJLRzg2b1U3elZ6bTBUazdhX1dEYTQtczNVdVVsR3lWeVMwbVRYbEVaVWlEYU81aHc1dlZ3OUZkaUwzZkpJdnhRVjZQWG1mNVdWdDhEMjdwb3dnMHBXdGc2SkRxZWNaMV9aUk1fMFhDeU5RSzBSRTUydnh6VnBKSkMwYkhlc1R2MQ?oc=5",
+        "publishedAt": "2026-12-13T12:15:00.000Z"
+      },
+      {
+        "title": "Aguinaldo en Perú por navidad 2026: Conoce la fecha exacta del depósito según tu institución laboral - Infobae",
+        "summary": "Aguinaldo en Perú por navidad 2026: Conoce la fecha exacta del depósito según tu institución laboral &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWUxxbDJkT0stY3Y1ZnVERVA1bmcxWFZfbGZqVXdlUDNieFphd0hHMmxBRzBMSEJsTjhQWE5ySmNueG9DclhUbnJrckUzTGJhcWwwV3VFek54S0FnLVEwQnJiMzdZS015cmRtMzl2MlMtMjJyVUxvUWVNN1RfekRUcldHWUI5MHZOZWVIVzBWQmx5elRyaUF4Tl9jQWxRdEtfM3ZmSF9wOGdwZ21KUmVGQnR3WXNLaUFJRWlLZlk4Umx5b0hIejNlYUlPTGdrX2dEcnI0VmNiRdIB8gFBVV95cUxNMHpvRWtZZWFqOGtURzdtdlRGcHRTS1JzRVM4b0pSRXl1Y3BYM005cE9iUzRrMkp5SGJBcmVacE80RlFiZVhwQ3lISERCZVJQYU9ZLUkwVncycHhGcUFWM3d4Sy10VFJpMG4zcTFrQTRMWWhvMmczYzN3TzhkNlVsYVBJY0pVeEJzNzFfRTZWSHJuQzNxRlhEQ2ExcjJiVzViTXRqd3hfN2YwaXN6YlpVcHhXWmhUV1NxeDI1N19ScTFiMmNac1pkQ05NSHliYmNKckF4RG5mLVk2UkhVRURvdmphaGkyYmtzZ2hjSmVpS3VLUQ?oc=5",
+        "publishedAt": "2026-12-13T12:04:00.000Z"
+      },
+      {
         "title": "El Niño inunda Piura en pérdidas millonarias y daña cultivos clave que alimentan a todo el Perú - Infobae",
         "summary": "El Niño inunda Piura en pérdidas millonarias y daña cultivos clave que alimentan a todo el Perú &nbsp;&nbsp; Infobae",
         "source": "Infobae",
@@ -85,13 +106,6 @@
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQnloVzJFTHBzdWxGN3VVNHBkRXNmSDBsRWVIYzRSeGZfdGlVOUlxX1lSSWJjbzBySkpiSWxhMGlYLWF0SS1UcTJFUHhoNlZQaEpyY3Y4ZFR0Q2ZxRmpDYWNCYXdXdFRWN2lfT0J3NFpmdG1XOWRvSjhfNkt2ajB4VGRmaFNhUGZESGw3cHJzdFc5UGt5VnhqajFnRDVqNGxkOWdpaThPSDVhM0x6MXdlX2ZjVnl1eloyenJsYkZtWDJEUHhFcDh2UzlyT3ZBOENDemgtc1pKRmZWOGw0MWZiTExTcw?oc=5",
         "publishedAt": "2026-12-12T13:52:33.000Z"
-      },
-      {
-        "title": "En el Perú ahora se vive más años: ¿está su economía preparada? - Diario Expreso",
-        "summary": "En el Perú ahora se vive más años: ¿está su economía preparada? &nbsp;&nbsp; Diario Expreso",
-        "source": "Diario Expreso",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGdjSkZGU1o3ZEd2NHlSWllCaFJhN2pPX1A3WGpRMVFGYWhxTjlEMlN4SmxNekxyZmJJcTRZT1lmRlNkcW4yanlxdnY4SHc4QzBTSjdyNlBWOGFYeDZNWll0eko2aG1MWEZWSzYyREdIQ1huRGlMMHlzTXkzY0xmMHhuUU5fd0lEdjBuT2FGSDJJYmNER09OWlVwMG5RbzVTTk1zMXZPa2NTVVpmMmx1NHNLUG5KTXNHTHhKQi1XWlA1T2VQaHdUZzItMVBQTktzX0E?oc=5",
-        "publishedAt": "2026-12-12T13:51:41.000Z"
       },
       {
         "title": "Bono fenómeno El Niño: entrega de S/ 500 a familias afectadas empezaría el 21 de diciembre - Infobae",
@@ -108,35 +122,14 @@
         "publishedAt": "2026-12-11T23:35:00.000Z"
       },
       {
-        "title": "Perú y Suiza fortalecen cooperación económica en comercio, oro sostenible y minerales críticos - Rumbo Minero",
-        "summary": "Perú y Suiza fortalecen cooperación económica en comercio, oro sostenible y minerales críticos &nbsp;&nbsp; Rumbo Minero",
-        "source": "Rumbo Minero",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSGg1S25RQ0NWd0VHdk5RVWd6SHlUbUFBbHliNngzWnlIV0R3UnVPVXNRZkdUOWxESHhaeElyR3h1cHFUVFA4S1Z4aXpxY0tJVlVsQ3d1ckdva0M1SHF1TVYtU1NVdTdGSXhRak1CUTlCbDNOVC1US3RZX1NueFNiNU9xMEh4NjJmOWVQa0NoRzV1X2dlNEZ3QUhiVmRVeERLektEWG9R?oc=5",
-        "publishedAt": "2026-12-11T22:29:52.000Z"
-      },
-      {
         "title": "BCR adelanta un mayor golpe de El Niño en la economía peruana: los dos puntos porcentuales que restarían al crecimiento ahora son un mínimo - RPP Noticias",
         "summary": "BCR adelanta un mayor golpe de El Niño en la economía peruana: los dos puntos porcentuales que restarían al crecimiento ahora son un mínimo &nbsp;&nbsp; RPP Noticias",
         "source": "RPP Noticias",
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTWF5MHdRWTV5a09GY1ZNMzRqSkFONXAxTXN2VnViVmx1V0NvSG9VNmJMcU90R0NaUFB6LXVrQjRBM0hISDFpX1E4NzVkeGNWYlhCSEhDaVNKTERERW04cnhyaFlqUXNRbWlXdWNtVGFXUGU3NmtNMThreWt5RkJLc3hoLW14UGd5NDBrdkNjR3lmblVpbVEtakhoOVIxRWlnTUpZLVA2VzJ2QTc5WExRZHZUOEozZHgyM0NwUGF0SXpVVVUwSm1lVjg1bS1KRVlfQWxNNlFvT0pmQ1ltV2RRcFhqblJKeFlKU2hoSVFNc0V0aVZjYkVoYklzbkZwS29H?oc=5",
         "publishedAt": "2026-12-11T22:14:29.000Z"
-      },
-      {
-        "title": "Perú y Suiza revisan oportunidades para impulsar el comercio y las inversiones bilaterales - Revista Economía",
-        "summary": "Perú y Suiza revisan oportunidades para impulsar el comercio y las inversiones bilaterales &nbsp;&nbsp; Revista Economía",
-        "source": "Revista Economía",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nWXZDQmY4blFud1NaVmZaMVUwR1ZtMHBVU3AxN0M5TjI1VnczU2ROckdScFotenpBM1U4MFgtbnVWajU5UjBjVDhCRFJUYU53TUxEb0dBaDdkT2RsYXFNZFVaSEdSSzU3QWdvMDdzWnd1Zw?oc=5",
-        "publishedAt": "2026-12-11T21:47:35.000Z"
       }
     ],
     "sociedad": [
-      {
-        "title": "Perú crecería 3% en 2027, pero necesitará reformas en educación, salud y seguridad para sostener la recuperación, señalan expertos - Infobae",
-        "summary": "Perú crecería 3% en 2027, pero necesitará reformas en educación, salud y seguridad para sostener la recuperación, señalan expertos &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOaElieHZuYmpYMnR0eWU5TlFDQ19YN1FiTm1uSDVRQ3k2ZHBKR1dUTFc2NFZRaXNTSmxjLXVlU2ZWVHNTdjRvVGtvejRkYmU1cHF6LWtCeVNHRzlIMGhDS0MzazNXbzFaNi1iNm5tVXVEeTNQRldzeE4wSTN0Nlo2QnJWOUp3enBSUXQ4S1pQWjZqX2F1N2FGN2QxcGs4bEx1dkxCbENFeTV4Q19UdG1aOGJlOVlmSVdKbmxjQ0pWQ0hYSVJ1b3ZnOTctby1TLXI1d3JIVkxrU21oSW5Fc1pXaHp1TEhxSVNpTkxrenoyYTVtLWxGd09VYjI3TdIBlgJBVV95cUxPMW52YlkyNV9vMW5YM1pTUjJkczZMd1ljMnJXeEs0UTBWYk1Rc3g3Tlo5T0gxTzQ1MnBUOWdCQk00V3dkUkMweEQ0aHhOcTNVanYtWG40MklDZ05kajZVWGYzVlV4aEJsUDdCVmQ3T0NZMUJULXBGQkNuclZtMWlYNzA1Y0M5RmF1MF9DMWwzRkNiQ3JjMS12ellFZU9zRDlWNG1sTHBKRjV1UjhxdlZTSHExNjBtUnF0cFhBaklHODE2bXlDd2FpR0JvV0lIN1huRnVYZFFBSXNJRkNNdkFKcnNpbVZ5OFJnaEZTclpJRnE2emNTYjdiWmdmWDZMV2o4X3FmelM2VjlpRlM1YkphOUtDMmdzZw?oc=5",
-        "publishedAt": "2026-12-10T21:21:00.000Z"
-      },
       {
         "title": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social - LP | Pasión por el Derecho",
         "summary": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social &nbsp;&nbsp; LP | Pasión por el Derecho",
@@ -185,6 +178,13 @@
         "source": "La República",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
         "publishedAt": "2026-10-02T07:00:00.000Z"
+      },
+      {
+        "title": "Trabajadores sociales podrán ejercer en más de 20 campos de intervención según nuevo reglamento - Infobae",
+        "summary": "Trabajadores sociales podrán ejercer en más de 20 campos de intervención según nuevo reglamento &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc3hnVnQwRDBOcWFqanlYajZhSmVHOVNUR0UxM2NlYVFtaU4tU2NtSU5WMHM3d0VZS0VrUVRRTUNPNzY1aXBhWndWZ1h2czJ0X3dmRkRyald3a0VYRktaSE5EVmpDU2R4MFRNTE82bG1QTjVjNVA1NW9CSlhtTHlqWEVNdVZoMUdfMWNQcy1Yc0xZRWNQUzZSQWhxZmFDNmQxTVFVcnpvdmtFdDVxWWRZNFRsSExwaG5val9ZbEptUGJ4by14SldZWm5qMzk4YlUxaHfSAewBQVVfeXFMUGZmVEVhN0NORG5ESURKOWpvS2c1Qnppcm5PaVd5SGFUbWRkQUhjMzBjMURnQzF4Yl9Oa01PVHI1c1k4M3FqRlBXUkdoR2g5d3JWdkp4eXllREJkWnFHY3dDOXVmVzhrTUF0ZjA2T0tJRUFhTERvTTV5aGpMdzdkdEpzMTJ6SWYtTEZXaDJmSkZqZ0h6VkpQY0tib3VlWW9oWXV5RWhmSTRLczhpd25UTWNXeWdaRy1KbzRNLW9uM1JQQ1VQdTVXOVNMZzRZLXF0bDBrVEs1YTUyblBreVJzOWJzM1I4a3JUdXE2Nmg?oc=5",
+        "publishedAt": "2026-09-30T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -275,13 +275,6 @@
         "publishedAt": "2026-10-16T07:00:00.000Z"
       },
       {
-        "title": "Ruth Escobar, Cerro Verde: la innovación tecnológica debe pasar tres filtros antes de ser adoptada - www.desdeadentro.pe",
-        "summary": "Ruth Escobar, Cerro Verde: la innovación tecnológica debe pasar tres filtros antes de ser adoptada &nbsp;&nbsp; www.desdeadentro.pe",
-        "source": "www.desdeadentro.pe",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQnNuSHpJYVRQODAwb1V3YnlZbXJjY1RuTkdxVXIwWWVZUHN6LXlRZUNIeTduSEZoZXBiNW16V2t3YkQyNmlmbjVLRWJTQk9tQzBGRzk0ZGRpT1QxZ2E5UC1FZi1KNjJhRHFsbmhua3pjY0R5VnpYUnVkbmJ3MlVsQWFxQWhFNUhUY3NFc2JZMml4SnZKNllqaFRwd2dBYjUyX2dNbEhMa19lYkU1X1hDRUNtMVR0bTNBT0pmeGsteHBCcU5rb3hwQWhvaDNjZw?oc=5",
-        "publishedAt": "2026-10-15T07:00:00.000Z"
-      },
-      {
         "title": "Competencias para liderar la innovación: 9 aprendizajes clave - Gestión",
         "summary": "Competencias para liderar la innovación: 9 aprendizajes clave &nbsp;&nbsp; Gestión",
         "source": "Gestión",
@@ -301,15 +294,22 @@
         "source": "diariouno.pe",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMjYxUUxNV1dqcXRBRzRyY1BNcm5UZE5abG00MVNLSWNWd2xkMVVhUkhTQVMyQ3U1dEFKeWdyTG5NX1hRRlJiTXJjRWppU2hmMnFKdXJkZHVKNW5GZWR4V1ZfZ2pBZW56T0d4Yk4zR3FJSHZEU1hYblNoZm1VQXFUYUN4RFpoRTloVF84OEt0VEtNcjBwM3JjemdQTnQtQ1dpa2tDZ0haTjg3OHNrNmtsMXdaaVBwaFpfUWhRbS04UWRFRFo5UDF2UjZGNGd4WFEwYkJLWW5GUzE?oc=5",
         "publishedAt": "2026-09-19T07:00:00.000Z"
+      },
+      {
+        "title": "El 45% de peruanos tiene disposición para innovar, pero solo 18% lo lleva a la práctica: las razones de fondo detrás de estas cifras - El Comercio Perú",
+        "summary": "El 45% de peruanos tiene disposición para innovar, pero solo 18% lo lleva a la práctica: las razones de fondo detrás de estas cifras &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPREc4YWJQZ2M1eVgwY1ZpdHhWX3FqZDVpTHZMRy16RFBoeF9OMHdPVDlmVU5MLXEtNjlvUnNlcU1VaDN3ekVqWUtJRmJOTFcxYmRlUWRLNnBzVF9fWnd5TFp1SFR6bVFFRV9IQV9zYl9PT3JhMWp0N3J3SVBfRkVlSG53OUdTb1BrUVNJa2loOER2aWpqM0w5c3liMXJDNVVnMUJaeGhOYUtDdmNIMGZHcnZGVjA1c2RRcXN5VlNJRnVJT256TU1pb9IB3AFBVV95cUxQNnNrcTE2TFhqTWpzYmVPM0lOMUFrY2h4cEhEREVwTjNWMnBNZkV0YUtJMUtpZDViZkkzYlhPNXpuaTdGb3pRYTlTWGlZdUVRb0lPaW9rS0xJNk83SDFzaklVTS1vVXJ1M2xaUGJRemNZQm1KWktTU2xuUzdxQ3hNODg3T2FXWlo1NExkVDdlQ2F2dTZELTRYTUFlbWNHQzB1RlhsVTU1TkpQa3UzN2lMbDRLRUJoRm1pVDJZTFhJanpaeXpNRmdCUm1rUUdJR1phbHB1Vzl4Sy1qbzYw?oc=5",
+        "publishedAt": "2026-08-25T07:00:00.000Z"
       }
     ],
     "ia": [
       {
-        "title": "Científica del Sur impulsa el primer K-Lab de inteligencia artificial en el Perú - Serperuano",
-        "summary": "Científica del Sur impulsa el primer K-Lab de inteligencia artificial en el Perú &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWkRVYlFYLVlHOWNyMHVCLUdkR0U4WXprYlM2SjFUcXhMMDViX1dsLS1FTkVtdERRTzNnSGk4OUlJejcwSFpnYjRNbXk1R2VDZl9TNFRscldKM1Y4anJSdmh3WXk4NnBRY0xTS3Y4b2tIbmtUWEFuel9ZRGQ3MEhhVThFT3VqRVRtbG55UXgtYjdQcEtlZFZDakVDWGVTZ0w1VmMwR2tjV2ZhSTJ1bDNBVUNB?oc=5",
-        "publishedAt": "2026-12-11T18:00:02.000Z"
+        "title": "Perú financiará proyectos de IA para prevenir robos y tecnología satelital para prevenir inundaciones por el Fenómeno El Niño - Infobae",
+        "summary": "Perú financiará proyectos de IA para prevenir robos y tecnología satelital para prevenir inundaciones por el Fenómeno El Niño &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaEVtbE9VV2V4S3VzZjZQbEdhckMxR3RaUTdhems5RnowbWR1VFpHM0c4TE1LVTFaWmQ4MFhIeE1oWTlDb05vUTR2XzdZb3I4YTdENm83d3RINl94RlpGcUNSdXZ3VFZ0VjZLNmRLeXVqSS1BN3VGMWdaMmhPdzM1ZXVyTlVFdHdXOUFKSnZpS3FLUWo0azdBRGQwQzJFVmU3S01pbk9GQWRrTUh3bElBMlVLNk93d2t3Z1poNkFuOWx1c3ZZX0F4NDFRd2lLSnpkOWJWTGQwR1h0ZUxuOURtWUtxaHQyYU0waXdxRGhmSVlUTktpYWwxTGx30gGUAkFVX3lxTE9YaHJyRS1LWk12TTFZUnVoN29aUGZaMUZNSXhTN3VmYUJrdlgwUHdvMnhFRF9xZG5CTlR3bnBMSW8yUW5YYld2ZDJjZVBtdUJtNWRoZEFaaUxFdENHTjlMSW9BZS1mdHFKckhMRkZMcVZMZXh2ZEkwSF9OSDZhNVNWQkF1cFhuczRPN2R2S0kwa2ZHNG43QWUxanNraTA1NEM0WmZkYWNmZnA0ZDBYeGptZWdYNk8tWWRnamRSUTNpTUs5UDVEVG9pUm9hRkJQNmRNWF9rRkJBRzYxN2VoOEtvMTBQSFRaUVY1alJ5clN1TGtOUXYyd3hkaklKYmhQN1FOLTYtbDFIc0JTTmdhUmYyaDJ0ZQ?oc=5",
+        "publishedAt": "2026-12-11T01:00:00.000Z"
       },
       {
         "title": "IA contra el crimen y fenómeno El Niño: financian proyectos por más de 2 millones de soles - Agencia Andina",
@@ -333,6 +333,13 @@
         "publishedAt": "2026-12-09T23:01:36.000Z"
       },
       {
+        "title": "IA peruana busca anticipar dengue con cuatro semanas - La República",
+        "summary": "IA peruana busca anticipar dengue con cuatro semanas &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRE9oekc4M0R5OEdiUnR0OUx3WDkyMmI1RENWNEMzV2tPd0p5Wk16Z1VXS3BPUzR3bzFJUGttTTNvNEJpeWpRV25sX3BjSkV5Rm9tUEZvUzA2VGFnZXBLNk1qWUdiaFkwZ1FnaHhldnlEd3dVdENNS2lOa0YxZF95Z2Z0OXAxeEplblJ0aEVpalVFMnBseHBEdC1Jd0VuRDc5emV1RC1WZUN3ZXluYm5TTjVWNDh5cHBuX1BWelcwRHV6RzJXTWNPWkZmSDZKSkdvQTh0SjBVMmhBY2NieHRQM2NyUVlidVRreTVtU3hWX1NKSzJDd3dlek03QQ?oc=5",
+        "publishedAt": "2026-12-02T20:02:37.000Z"
+      },
+      {
         "title": "Expertos internacionales se reunieron en Perú para mostrar avances de IA y tecnología aplicados a la salud - Business Empresarial",
         "summary": "Expertos internacionales se reunieron en Perú para mostrar avances de IA y tecnología aplicados a la salud &nbsp;&nbsp; Business Empresarial",
         "source": "Business Empresarial",
@@ -351,13 +358,6 @@
         "summary": "IA es el nuevo estándar en tecnología &nbsp;&nbsp; El Peruano",
         "source": "El Peruano",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4U2Y4T2JyZXowTE1VYXJ4amRDbXJlaS1tOFNqdFFLdEYxbEhGMFpxRF91dGtFb2VlX1dBdW5LN1lldmFBTjdZcmd5T3VJal9lbWQ0SFM1WFg1VUJvOWpFZHB1RXNQNFRmQU9lR0IzeDkzRzNiQzNfY2R4OXpkdw?oc=5",
-        "publishedAt": "2026-11-25T08:00:00.000Z"
-      },
-      {
-        "title": "Perú busca modernizar la gestión pública con inteligencia artificial y nuevas tecnologías: ¿qué falta para lograrlo? - Infobae",
-        "summary": "Perú busca modernizar la gestión pública con inteligencia artificial y nuevas tecnologías: ¿qué falta para lograrlo? &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYWRkaUk4TEgxSXVXdFpCbkp3Qkl6R290QWZmVVhWSjJzWkNCM0tvTGZXNXJ3UHVnN1pIcDlJRUNSTDNOYVBoRnVwZktFaW1oWFVyYW9fOVdlbVNfRmc1WWVnMk9QVHBtOFZVckI4ZFRlZ2l2RGc3NGpEUGJjdlJLVEJtLXF2ZTlIVXJacWd2MG4zbENPQm9mRXhYMnlPY2EtMXpVcktHUFRPWTNZcGJKbE1LOXJFdjJJSGh3VVRkVjdjczVZSGpjbTdhRHMxR0RudHZoVGlmcGtXVkR4ZkczUnZCQ0Y2WFVETWfSAYQCQVVfeXFMUGYxOHNTSWZjSnZ5cUVQaTNSNGQ3amk2VmRnbDNBQWVGcmJOYk1xNTJoUWlTSi1EcE9fRkd5ajA1WlJub0theTk4Z2lMQ0stMWhuOVpBQUhMSm1VR3NYbVVESjhGWkpZLUZQWG9WOVh0bGZtRDJEM3VnQ0dTbVlURnhKZFRYZFNzUFZCUTFxeWtBUFlRYlphV2xOVUdEM2RLT2Nidm5iLV9VRWNYWTV6a1c3TjFSeVZwenM4cnBNUHRXb0pWQUxJOFlTcFA5TDl2LU1scXdqakVyamdpMW1tLU95Y3hRUm9BVU5nT294YWdtN0V3MDRVTEJwcU1PU2xuY1BSZGQ?oc=5",
         "publishedAt": "2026-11-25T08:00:00.000Z"
       }
     ],
@@ -435,20 +435,6 @@
         "publishedAt": "2026-12-10T18:49:11.000Z"
       },
       {
-        "title": "Falleció Jim Maelo: cantante de salsa y recordado actor cómico enluta a la farándula peruana - DSN Noticias",
-        "summary": "Falleció Jim Maelo: cantante de salsa y recordado actor cómico enluta a la farándula peruana &nbsp;&nbsp; DSN Noticias",
-        "source": "DSN Noticias",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVE1hRW1QLXZyV0dldHg4eEdCLUloSVhSR1JoWWNYb3VQZFdSY2RIMXpZYkp4MmozZ0hmN2xVNmo1QS1VWHZicDVCTHBHeTJreUtyMk1zelVxYm85eC1qWTNta3I0QmE5MFBHQkFSUWtYU1hIS2txdUFCNkRWdTR2eXJlaHhpUnIzdm1HNnBPdThtMXhBVVluN0hXdUJKWmpVT3hkVDVYX3RJTGs?oc=5",
-        "publishedAt": "2026-12-08T16:33:27.000Z"
-      },
-      {
-        "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
-        "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
-        "source": "El Men",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzNZcUp5RmY1MEd3eEluV01ENmNLMkczNVluRkkxLVFwbTJ1VTFQYTcyVEkyTGlVUHhNX052RHVlRHJiRVRzRDBtamRiVlpHckFtN2wwcVlzejN3T3dvNUhtU3IwMDVYU1hVVnZhNTZwVEppeWhXUkFMUXFZbFM1UkhlNEw1UEJqbVNNeFNSd0UyXzdvNHlsMVEzTTFVaXVBSlZKSDBKb013N01iMTBCdnc5OA?oc=5",
-        "publishedAt": "2026-12-08T05:06:38.000Z"
-      },
-      {
         "title": "¡Se acabó! Sheyla Rojas confirma su ruptura con Sir Winston tras larga permanencia en Perú: “Terminamos” - Trome.com",
         "summary": "¡Se acabó! Sheyla Rojas confirma su ruptura con Sir Winston tras larga permanencia en Perú: “Terminamos” &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
@@ -475,6 +461,20 @@
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbnVSVlBscEFFbVNCcFl3S1JyYUowNVBEV1JqNVU2WjF0RzZlckFXd2lPTXcyeWJ4cVFKSXVUeXNhN25IT3l1MTVYWFVhMkxhOVNuejRlaWpFeFZBeF92akkzWEhSOXBHVVBSZmxjaEVKMG84bFppbnZBVjI4QVB3Y0VBczBQUlA1dWt4aUJhLWFLb3lNRUwzNjlTVnFGOHF4Q3BnWG5fbVh1Ymw5WjFUQWJlVHd2bWtZUkVBWmJyYkk?oc=5",
         "publishedAt": "2026-10-21T07:00:00.000Z"
+      },
+      {
+        "title": "💥 #Expreso65Años | Milett Figueroa sobre Marcelo Tinelli: \"Cada uno hace su vida\" - Facebook",
+        "summary": "💥 #Expreso65Años | Milett Figueroa sobre Marcelo Tinelli: \"Cada uno hace su vida\" &nbsp;&nbsp; Facebook",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWFdxdDJ0dERBWHd6cW1YNjRxMkFqSVcySmYxcWZjRjAzckpLamt0ZTMzbWN3cDlpZWZHZWxlMVRURldEVVlLenhpM1lfUzk3cmRoVDlfX09DSGtWQnBQX0dGa0dkajY4WW9jN3JkRG15eUZ6TVJKeFV1RDdZbjlaSWVEdGZCNHVTX09MS1RFbk9IdXlYVjVnQWFEWUt4eXB4dzdOWkFoWlRTY0FIXzhPWFoyU190dG1nZExYU2VrU1RhbjZ6MlRrMW5QNG5xVDZTYmhxUXNZcDNVdw?oc=5",
+        "publishedAt": "2026-10-19T07:00:00.000Z"
+      },
+      {
+        "title": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conduct",
+        "summary": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conductora planteó la posibilidad de realizar una transmisión en vivo por YouTube, aunque aún no confirma el canal ni el formato definitivo. #Expre",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZExXbW1XdXJFcjlMc24xa244M0hta3lETG5aQTdfaU5mc0RDNmZQYWROclZxVFhmLUt5UlBwbmg4a0p2dTJyb3RMbWppVzg5UUthVHFOMGFBY1FLMHktUjRTdUE1MWZTUmpSMkJ6S0FJVXNaOGdrMkZIb2MwWUZwVXU1NlZfSWhiYU05MWprdHNpNURFYU5xYWhDUGVEdlAybFE0R1ltMEtyNUN3al9CZnVYUldKYkNRb2RIbC1BTmVKWE4tVmxQa0JqaTRkT1kyQXNXVEg5SlhNLVR4WllERjMxWnNkS1dsTmhfeGtyc2VadXJGREE?oc=5",
+        "publishedAt": "2026-10-14T07:00:00.000Z"
       }
     ],
     "cultura": [
