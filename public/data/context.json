@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T09:48:18.152Z",
+  "generatedAt": "2026-12-19T15:14:56.209Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -73,6 +73,13 @@
     ],
     "economia": [
       {
+        "title": "Los cinco bonos que entrega el Gobierno por el fenómeno El Niño: Los links activos - Infobae",
+        "summary": "Los cinco bonos que entrega el Gobierno por el fenómeno El Niño: Los links activos &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjliYzdrQ0tNcXBORDd3SkZxYTZUa2VqMGVqMWpidU51cEhGSUZ6N3lxZ2xpRUJ4M3RwazVlWDRLSlp3bVprLTZXNnBYWG1aUm5FVmFhTW1SS0FhcnY4bUpoWk5INUdpY29FZEttMURYc2NEeEk2UnREVVM1eHJXWGE2RDhadHdpdi1xQzBzSGZZVGk5cEtzNXJnTmlFTjFoMGlXOHpJMTZLUXlkaTZTVnRwQ1lLNFNnOXNxWlZUONIB2gFBVV95cUxPa295T1p1ZW02dUxkOVFkYnhvdHJrSXFFSVRPb0czaF9KOTVXRXRMaXRKVWNXRjJlancwOEZBbHlsWVRfTmk4U0NJS2RxVU1QMXd2N09hRktwYnl0eHVLRUdfa0l6ZmItUV9od01yMUJXYVpwbG9qaFFxbldKaVNDeFVmaXBKelBaOEpQajBfdmFKdlBhWVcwT0hCZEh6N3dZU1FVSTN0LWFmUEhfazAxcnVxeklubHpSNTZEd2NJeXBUTW9xcnE4VHktd1pRalZtMjJDZUFRLXhxQQ?oc=5",
+        "publishedAt": "2026-12-19T13:39:00.000Z"
+      },
+      {
         "title": "El Banco de la Nación tiene nuevo presidente: Erick Lahura entra por Germán Boza - Infobae",
         "summary": "El Banco de la Nación tiene nuevo presidente: Erick Lahura entra por Germán Boza &nbsp;&nbsp; Infobae",
         "source": "Infobae",
@@ -94,6 +101,13 @@
         "publishedAt": "2026-12-19T00:03:00.000Z"
       },
       {
+        "title": "BCR reduce a 3% el crecimiento de la economía peruana para este 2026 y el próximo año - El Comercio Perú",
+        "summary": "BCR reduce a 3% el crecimiento de la economía peruana para este 2026 y el próximo año &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVHM4ZHBQZWpzYUtDWjJLYzhlUFdXaVdXSnJOTkNMaDdsZ2o4XzBGMWRSSWNEcXVVTGlzZU8wb1F5RzRDZ1FEaEY3dWRRbEJ6WW5MejBFMkhFcFBUV1dueDFyNDRaZHF3NkFhX3pIaUtEWk1CT2dNclg3alN2eFFsOWtWUHNSRHNyb1NMd3lGbS1oRTUxRWFuMnZYTWRzOUFYNmdHYnlCcDhPd21RUGR1MzVKWGpqM3dTcVlrV0ttQ1FYU3FRYlFtRWYzSWR3SzBKdm1DQjVn0gHqAUFVX3lxTE5yVERUcFh2YmxHdG9CWWtma1FubXBJTG1pcno1aThEZGRJODliWEwyWXFlS0x2NmJ2SGh0Wm1FbkZGUE1OM0lOMzRjUnd2QmpYMXctX0JQM25zVUVuY2FBNDRVZmlOZ2lBT3Jrbm5tR1R3dm5rWU8zT2l5VTJYd3V6cVA0bE9DM1Rid1pqVEJXM0Yxb1J4RFJPNUxMWDB5blNNQ1RZRFQ3SjBQUXJDYno1UnFMa2psVHFJeFVXRlI2WEZfOEVxWENZMmNSRTV1QmhVUE04QVhCNE9sMnJHRWZIWXE1YVZQM0pVUQ?oc=5",
+        "publishedAt": "2026-12-18T21:41:36.000Z"
+      },
+      {
         "title": "Jóvenes ninis en el Perú: 1,45 millones no estudian ni trabajan, según REDES - Serperuano",
         "summary": "Jóvenes ninis en el Perú: 1,45 millones no estudian ni trabajan, según REDES &nbsp;&nbsp; Serperuano",
         "source": "Serperuano",
@@ -113,20 +127,6 @@
         "source": "América Económica",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRHhfZXpUSEhvYVgtaTJqeGhIQ1BYb2ZUcWx4ZDhueTVZZUIwQ2lCOWUtbUVBVTduSmFQbzFyVVZEUHJxTERKXy1mQnM4VmZWYzNTa19femlNcjlEYWlBZmFPYzVSUXZKNzBCRGRsRm9yZUNfdkZfeUczQ2F3NDdpTnFxR3ZMR1JHWWE2TDlTTS0tNFFZeURfbk9paDFWVFQ2UjJCRzRnYkHSAa4BQVVfeXFMUGl0NGtud18yV0hzZFFodUhBSV9GMFc5YktjWGZNTlRUc3gyNVBvTHJWLTI0M1lhdWpaakQ3MFFwMnVwM3ZUZTRwOWVaX0Z0Z0pLeFd6WjRDVHZnajJGczZmSUJkblFDNDhESjJmRDBHVzl6a092V2VkTnlKLXZ2NEpydVJqV2RsWXJpYkp6VTJXRi14Ml92MWRLN3l2R1dHSkxxb2cwQzNMZ0hHOWJR?oc=5",
         "publishedAt": "2026-12-18T19:19:26.000Z"
-      },
-      {
-        "title": "Precio del dólar hoy subió en Perú: Así cerró el tipo de cambio este 18 de diciembre - Infobae",
-        "summary": "Precio del dólar hoy subió en Perú: Así cerró el tipo de cambio este 18 de diciembre &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGptMHZITVFFSE8wbS0zRWsxYmpkWkdyVzNYdDNvaDBueGwyWS1LQy1LckpRY3IzWnQtOEppaFZ4Rmg4ZURtbVBjOXB5Q1JtZU5sVUdOWUdWdmxwVzM0dE5GM2VEdlBWalVpNHVseVBuZUxEMGZQNGNtOEhwbm5vMEZiUTVwM1FYTDlFTlFwTkNDektwY0FnNzFRS1R6QkZESW4xSDZWS2VjSURZOWdtV2pB0gHMAUFVX3lxTFBtQ0cxLXFuQ2ZNR19oaXBVbVpnZlhYbE4ybWQ2UXhkLVRRYUtzVl93NGM4a0wzU3FBWXRXRVdIVmR4VE0yZE0waVNaRlN5VHdNYU95LXhUNjJmbWVXTG13bElNSXFQclVGczNIeEw2WjB2Z1U3UmdBZEh0Snh1NmNHWkk0b2hXQzhQZVl3bnFZeTVfZ3RmN052U3lrX3hHenFGTFBNYlUxSHROWEg5RmVLY1FEYlBGcW1mZ09zV0ZqZEF2RjFvUnhpb1hmVQ?oc=5",
-        "publishedAt": "2026-12-18T19:19:00.000Z"
-      },
-      {
-        "title": "Banco Central de Perú baja dos décimas previsión de crecimiento de economía, a 3 % en 2026 - Infobae",
-        "summary": "Banco Central de Perú baja dos décimas previsión de crecimiento de economía, a 3 % en 2026 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3lzSW00cHMtSU1mSklmWEVhaEFXakFIdG1tQnI1Q05pYkxmWml5OUR0RmE2alRPUlpvQno0NGxNNmxBT1VoRFo0TjNzcUhxVjVHMERHSW9nWVN4ODAyTU10UUVXbzRPN2hneUFQRXgxb3hhdTBOOFEwSUh3U19nQXVGeWxxUzNaeGZ6aUVKaS1mWVppR1QzNWJUeXhGRDlTZm1rMUszWXc2ZTBMbTNmV19FdFNleXhrSjZvTzJ1bFNsQUhNSnNRRDBBZk1TNFhrMDdRUGpEa9IB8gFBVV95cUxPc2htenJDcUtCb3JpWnFNX0hYVUxuUGY3UHVUdVVBRTFxLW9yTjJiOU1DWEg0N0tyOElDdHZibG5FYVBra1JmSTB2MWpmREs5VFNRbHBPUnFBRHFEZW5XNDBjOFJMbnpvZ283dW9PRTFNc1JrS1Q5TTBUelYtQnJzZ2hxcDhtdlhwT3o2aHE5VV9VbzFTak4zYlQtX0syZWtHbWk1WjlhNjBUUUwwVFNkTE51VFJQXzl5T1R0TllUdjRqM3Qwb2ZmSXZaZl9XR0JTVmxNaEJzS0pFb3hmOGFDVkp6eGpuXy1UaVNZZWNEYy0wZw?oc=5",
-        "publishedAt": "2026-12-18T18:02:00.000Z"
       }
     ],
     "sociedad": [
@@ -180,11 +180,11 @@
         "publishedAt": "2026-09-20T07:00:00.000Z"
       },
       {
-        "title": "Voz Universitaria abre un diálogo inédito entre jóvenes y el Congreso de la República en la PUCP - PuntoEdu PUCP",
-        "summary": "Voz Universitaria abre un diálogo inédito entre jóvenes y el Congreso de la República en la PUCP &nbsp;&nbsp; PuntoEdu PUCP",
-        "source": "PuntoEdu PUCP",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXdMd3dYSHNqOVFWMzd5SURHRlVaUHVFQTFYaC1TWEItOG4wRll1Nm94eF9sbEpPcGtkTmJESnowMFB2SzNBZEpXX29LSEFPbHh6ZkdUM25oYWFRdDN3dkt1VUJhOGh4ejZqZHkwdFBTdHJyUmRuUDMtUjNKSVpTSThIRlo5QWluWEJtVi02Qi1IYXBxd1E2VUpLUnJTcjQ2MElRZV9KbkU4dDZqZFhyYS1RNWw4SVVtYW5DWlVkYUJGYjJHOGc?oc=5",
-        "publishedAt": "2026-09-11T07:00:00.000Z"
+        "title": "Minería ilegal: un tema de derechos humanos - ComexPerú",
+        "summary": "Minería ilegal: un tema de derechos humanos &nbsp;&nbsp; ComexPerú",
+        "source": "ComexPerú",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTG9xVGxWRmg2R1BwNlFscFlBM0lfZGlSRzZpXy1BVHF4UHNseS1GYlA4Y3VNOFJ3NGo0VXFYNnZTZGl3NUliQUdJMmVNQkRta25zWFA3UmNBNHI4TXF0UEx2Y2hNYlNPVFl4Q1pQbEN2cHhmUzAzUlB1MklNTGhZUHBZSkRUQ0k?oc=5",
+        "publishedAt": "2026-09-18T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -419,64 +419,7 @@
         "publishedAt": "2026-09-09T07:00:00.000Z"
       }
     ],
-    "farandula": [
-      {
-        "title": "🔴 Natalie Vértiz: \"No sé si quiero tener otro hijo\" - Facebook",
-        "summary": "🔴 Natalie Vértiz: \"No sé si quiero tener otro hijo\" &nbsp;&nbsp; Facebook",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzBSOWhIQUllVG1qdVRYbkczYXJzWHZNbjlFNGNaYTJHQnJvMHBaQU9yR3M3OEtNZEZjTzhkM1BJWU9BMXIwVmx1ck51QjRfU0NZeW04QUNNaC1mMXpFam9tV1oxY1hvYkJ6ZmxEVjJ0QW9kSmdsVGNncDU1OXdLM04ycWx1U0g3M2xoM0Jjbm0wamRnakVFR3A3dHF2dkNudk5rVmhNSnAtdjVuN1ZiaDA2bjFNbm1Iek5RVw?oc=5",
-        "publishedAt": "2026-12-12T14:17:19.000Z"
-      },
-      {
-        "title": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" - El Popular",
-        "summary": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" &nbsp;&nbsp; El Popular",
-        "source": "El Popular",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVXZ1OHc2VzljWC1WMDh3eEhtdkV5U0ktOVN1R2JvZ3gxaVRCY1JkZThfZHhKZU8yN3AtX1c5Wl9jUmhjc3BjM1dONTdlZGpyb1Z5a1d1b3VueFo4Ykc1TUZmem5PX3htb0pqYk9jeXR1MGxSZmd6VXlkMUZOQ3ZHN0JvaVhZd3FfTzFlLTBQVFAxaC14YnJIQ2UwbDlPb2ZxajZKTXhSbVVMdUtWWFFWSEJLZ3AzZVNiUVRtWlB4NndNZlJFSFkzb3pKSk9sZFBUdG4xcHdVMGdJb25EV3dvUGVBVWUwYnNqd1piMHhacUZfVTNGM0HSAfsBQVVfeXFMT1BKRDJoSzByQ3JuSVZmRVpvYTB1YktFYjAweEFLeFloREUtSk45VGVwWUtuRHAzZFZTdFVPeEd0SmFYb1QzT2hJQ29RMVJtcERFekw3UUFrN3o4RU5pV0p6VmVyMW54MlpfV04yWHMxcVo5RTNxeUM4eUlyN2ZwREUxMHE4NHkyTlJkZjNPUXhxM0x3YTFpdnNmR1dYa1pnaktLeVpGZFpMWnpyeE81NEJXbHVZUXdnOGhMTlBiMUhyQ2JHU1JzbjdsVHQ4UE5zNXJPdHhzN21jVE5oSXhzcE5lTzlHQU9Yb2lVb05xYS02OTdLWU9ELVktWk0?oc=5",
-        "publishedAt": "2026-12-10T18:49:11.000Z"
-      },
-      {
-        "title": "¡De las pantallas a los conciertos de BTS! Conocido actor peruano sorprendió con su talento detrás de cámaras - Trome.com",
-        "summary": "¡De las pantallas a los conciertos de BTS! Conocido actor peruano sorprendió con su talento detrás de cámaras &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaFVKR3lPUm5HSTFySUVvUmVvMzFQSktELTZFaHVSN1JBdmlreHZIeC1vX3FBNDRpSXJPTHFIaXd3UUFjOW5TdnJvYXMxTlp0azdEUElvVEdrVEJRSHZ0RFp6UW03ai1rMVlTbXlaUUhqWFJJVGxBS1VDdHRDUVA0TmotWVNlQnN2TFoySTQzU0xXYUpZRW5RMjJIeVhZcFl0bmdWeDNNNU1WWmtUalQwdTV0TmltVWpZVTBmSVdUb01BbVVwZmNFbXpEOXNsa2JLcElxTEV3MDI4bTQxNlZqQktfLVI4VWViM2RqRGFzX0Nyc1MxcTlLZHd3YXJELWNTUnJF0gGXAkFVX3lxTE9JdFE0ZnRwejZSNm9DcUMySHE0U0tNZ3ltMDE0d0RFakhHYV90aHFSUDlnbDFMcXZiM0g4T1ZEUVMxN2lyUndfUlZDOVVZVFlQdm5xQ1Z2WjlEc3ZITW9vd2pkYjdhb3RIUXhNVUc2NUk1X3MtejAtN0VvNl93UERNX1JQT3R3dlUyOW85cHFnRTItMlU2dnozTFpHYkRmWXlBWHVoRzFIUUlreHhsYnZaaE9UX01WX2tyUExtYkpYZjgzSm9wWmtuTmFqbE5TT2YzQ0F3YWpEZHVwVk80RXhsOGxQNmlrN2dUb01yTG5fWlBYcWdMY0YtbVlWalljQ09jcERWM2Q0SG9iLXNRMTdicktBV3ZsQQ?oc=5",
-        "publishedAt": "2026-12-10T08:00:00.000Z"
-      },
-      {
-        "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
-        "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
-        "source": "El Men",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzNZcUp5RmY1MEd3eEluV01ENmNLMkczNVluRkkxLVFwbTJ1VTFQYTcyVEkyTGlVUHhNX052RHVlRHJiRVRzRDBtamRiVlpHckFtN2wwcVlzejN3T3dvNUhtU3IwMDVYU1hVVnZhNTZwVEppeWhXUkFMUXFZbFM1UkhlNEw1UEJqbVNNeFNSd0UyXzdvNHlsMVEzTTFVaXVBSlZKSDBKb013N01iMTBCdnc5OA?oc=5",
-        "publishedAt": "2026-12-08T05:06:38.000Z"
-      },
-      {
-        "title": "¡Se acabó! Sheyla Rojas confirma su ruptura con Sir Winston tras larga permanencia en Perú: “Terminamos” - Trome.com",
-        "summary": "¡Se acabó! Sheyla Rojas confirma su ruptura con Sir Winston tras larga permanencia en Perú: “Terminamos” &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSEstT2tDMnBuZDRXd01zVlZhV3JNTWh5blV3eXdVaGVDUmt4YmpFWElEVHVwQjJjcnF3LWJYMnVqenBhX3dsUzczU2xwUl83U1hxZXVsd1c1Rm5pMktCVW5vRkU4RUladzN4NXBrc2ZydjQtdW1EUm0yT2hvdE8tcHRmLUFYUEdqUHdnZGZ4WUZCV1JWMF9jb0xRdWpNX2ZiMGVYbWdxeUR3cEx6RkE1ZU0wX1BYUW9HUGp5Y0stSTFBa3dsZThjMU5TbDBLcWVlMTdmSWRTdktJZUluRFRJZEUyRGFtTDlsd1HSAf4BQVVfeXFMTVhpUFprMVd5Yi10UTBEU2FFckY4MlNTNHRCa0g1NERLSFBWMG5USlpYSUowZ2J3UERTRE5hZmNrWWJLQWRjeGhEaEJ1ZlZ4TkhaT18yY2NWSmx4M2JJUklhTXU0QVFPOF91a2lVaEhIbXJFaG9LQmFWS1U0VGtWWi0yTFdBNlFBVEZVakw3NzFiNlhaLW9MNjBYOUhRdFRVeWpnS0pESDB4YUliU2dndzVieVlKVVB6SU56LUxGaXN0TWtaQmNwMXQ0SjAtYThKdzJVanNiczY5RmkxRVdHUDA2QzctRWtPSVJMdDZXTk13ZVRwVks3d2FnZlZxSWc?oc=5",
-        "publishedAt": "2026-12-07T08:00:00.000Z"
-      },
-      {
-        "title": "¡Orgullo peruano! Camila Domínguez conquista Colombia y se corona Miss Teen Supreme 2026 - Trome.com",
-        "summary": "¡Orgullo peruano! Camila Domínguez conquista Colombia y se corona Miss Teen Supreme 2026 &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEU5bEtFdy1mSXNjajRkS1hhdkN4NjRsVkQ4dC1hZDY1alZaY3daMjBlYWZscVZvVEdvNDhuYl9VYThScFhlS2xmTTgyWFNJUjRTRFRNcFVTZ1ZLRk5fR29oVk50WmVqLTN1aVk1OEgta0NfWEN3c1NiX2l1LWdZOEJRVUdKMTBtamF3Q3U1d3UtNnhXRmlKdG4wQXM4WDRUVENXaGZFbkMxQjBlLUEwUWFnNNIBxwFBVV95cUxQeWxmMXlVMFNRYjZsTV83Uk5VbkdfTTE4NUJZcXVGcDV2T1FxTXZ4ZmIycWdxVjNRU0I1SDNVdGZWYlhzdmNCaGdhdTFmVUtxMzhKMVdldFlEeURuLVhkejlxRnZRS1lLZXVuRGh6M3NYQ2RfVkMtRFB5aWl6YVF5X3BUa2xmU2lIczNic1h4VTRNeGlYek5SNzVNX0F2bHVfRGdJNnAwakxpMEdvaHFYUzBmUHRFRUxGXzJNQWFSX1p1aW1BMjlJ?oc=5",
-        "publishedAt": "2026-12-01T08:00:00.000Z"
-      },
-      {
-        "title": "Un reality de adultos mayores, un concurso para Corazón Serrano y más: América anuncia sus nuevos programas y los espacios que seguirán en 2027 - Infobae",
-        "summary": "Un reality de adultos mayores, un concurso para Corazón Serrano y más: América anuncia sus nuevos programas y los espacios que seguirán en 2027 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWENnNXFWWWQyYUJtMllDN0YzUzRSQWIxbndhSTJieHhfeUhyRzM0RGRlXzhEcjliMF84REdIMXBwbXVEck1FRm1vS0otQWt3WjluZENSRTBSZmZCQTFFOWcxTGNXT3pDcEZUQm1JcmFqdUtweWN6NHlIbExJYnExZ3FXaUl4WHJBZ0F5VkV6SU9aam1IaVp0NGVnZ2djSHlOWEJiLWtLbE5mai1OQmphS0FBUWxYb1lwbTV4a3VtV3lkV01VMXk3MVoza3llSDNfZVBfYVVSczhmM3JVdlludXFQdUJDaTdIM3kyRDFfNzFfcmd3OEpfNEdmQUlLTGh4Vm5JeVJjUXJjOEhRSnpR0gGqAkFVX3lxTFBQM2ZCMlJEekUyNFF3dHkyVEtteFZlVVNveWtqT2NFU3phTXMwZE5HTkYwVHlvekJyanU2S3UydTRHamltX0xNVHh6SzlkZjc3ajREQmt0YjZBdkM2WFVvNGZfbXM1TFNJWkw4bWpOR2M0RmsxdTd0S3pEdU5DZHNDV1dNeUl4VVZneG9kdUpLNHhxY2RVQS1yMEdpek9TalVuWHFiVUdVelJReHBfNVdQU2k3QWVNaDM4MGd0Q2hLRFBGaklVTGYyTDNWeEdOQW5EbVRVb2tYN0VZY2ZMZWJwem9VMUhJVHZ2MzZOOVctZnFfcUY2VUpBUkw5b3pJWFVyaUk3TWhuaWtJWlMyck94eGJrZ25tLXlwZTF0Z2VpanhmRkNuQ25NNlE?oc=5",
-        "publishedAt": "2026-11-28T08:00:00.000Z"
-      },
-      {
-        "title": "🔴 Milett Figueroa sorprende al hablar de Marcelo Tinelli: “Lo admiro hasta el día de hoy” - Facebook",
-        "summary": "🔴 Milett Figueroa sorprende al hablar de Marcelo Tinelli: “Lo admiro hasta el día de hoy” &nbsp;&nbsp; Facebook",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOWxiNGw4N1RfcmZ4ZFcxSFZYM0JOM0NBRndjYnV5bVZfejI2dktWZ1hBQ0h1MlVTLVE5bnNjMWZDdG44LVpMd3RueDdBYlFZb3c0SkYtTnFGU2U1YmdMUzNyeXRTUi1WX2xDR0gwdnc1bWhPeW41ZERuX09QakVjRVlnLS16YmliU2Z6NEZxYk41NTJJYlA3UDR1N0tnaGEtZzdmS0dZYlkxYl9sc0REOVNhV0plWTVPTXV5aVg2Q2VZS2ZGejBKOFJJdUU5X1pJRC1vYXBsZjN0dUZEWVYwRFpmRQ?oc=5",
-        "publishedAt": "2026-11-20T08:00:00.000Z"
-      }
-    ],
+    "farandula": [],
     "cultura": [
       {
         "title": "Marissi Campos inaugura nuevo espacio en Lima y consolida su proyección internacional - Serperuano",
@@ -583,8 +526,8 @@
     {
       "id": "farandula",
       "label": "Farándula y espectáculos",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "cultura",
