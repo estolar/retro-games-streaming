@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T13:54:34.291Z",
+  "generatedAt": "2026-12-20T18:02:43.827Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -73,6 +73,20 @@
     ],
     "economia": [
       {
+        "title": "Banco Central de Perú baja dos décimas la previsión de crecimiento de la economía - Banca y Negocios",
+        "summary": "Banco Central de Perú baja dos décimas la previsión de crecimiento de la economía &nbsp;&nbsp; Banca y Negocios",
+        "source": "Banca y Negocios",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDBHZGlDTGVqUkZqTkFkZExoVG9SZzJrYk5TTlExejJ5OThKaWUyVXI2SE9aV1NHNlhTZXZsTG0xbTdGQWZfTTIwRG55cUJBVkgyejFSQzJtd3pkdnpmSEhBUE5EN0MzeC02bGE1UkFjX1liQ194UVNlZnJ2QllVclJlMGh2dm5oYlRPR1JOamh6cTlqWC1Id1ZOY2cxc0dPZ2ZCZFZRN3VQc190a1FFWlMwQQ?oc=5",
+        "publishedAt": "2026-12-20T16:03:13.000Z"
+      },
+      {
+        "title": "La economía peruana crecería 3% anual este 2026 y el 2027 - El Comercio Perú",
+        "summary": "La economía peruana crecería 3% anual este 2026 y el 2027 &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkQ4dmMxTVUtNm1zOGtXYW1ibGRDZW1oZ2xmYmc4aGtfQ2ZoV2s3LVpDRDYwc3NiMjRoOExLUGRTVXZlVGpfcVp6QjZZN2VmOTJlRFhsU29KU1pOTzFxemxoZmlENEdFLXJwVXgxVURyS2pLc2FydF84a08xVUZaNkR5UF9SQWJtNlgtNUN6X1lQTzFCUlFMMURKYWXSAbABQVVfeXFMTkxmUDNNMnZuc2hodUl4REowS196TThxbzQ0aFpwLUcxaXBZLU9vaE9hNUR0eUwtWE05RHQ1TF8tY2lSSGUtY2tUeWdXd2didFRya0VyS1N3Z1JPVHlJWXlGLVFrbE9RSEhpMnlqUzFYQVlvOUgtOElNWEZlOEJzNURSNU4zWXp1YjRIMlpMb1VHTGZHZUVia3d3RnlGajBwS2tvd3ctOVI5SDg1OVRtUlk?oc=5",
+        "publishedAt": "2026-12-20T12:00:00.000Z"
+      },
+      {
         "title": "Backus anuncia más de 400 millones de dólares de inversión para impulsar el crecimiento del Perú durante los próximos cinco años - Revista Economía",
         "summary": "Backus anuncia más de 400 millones de dólares de inversión para impulsar el crecimiento del Perú durante los próximos cinco años &nbsp;&nbsp; Revista Economía",
         "source": "Revista Economía",
@@ -101,13 +115,6 @@
         "publishedAt": "2026-12-19T00:03:00.000Z"
       },
       {
-        "title": "Jóvenes ninis en el Perú: 1,45 millones no estudian ni trabajan, según REDES - Serperuano",
-        "summary": "Jóvenes ninis en el Perú: 1,45 millones no estudian ni trabajan, según REDES &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVp5WXl2bGMxejU1TC0xejBRRkNKTUVUZDVIQ251WTVvSUhXZkdyYmxqLVh3ekxwWjdBZEpJN29EWHRSZWtxM08yemZEMDFEVEFGYng1NWg4M3BwT3YzTlVOb1FGcTdWeEZJdFlGRE42OURrVHRvUGtxNkZNY0MzaDVKQkZScHotUWNwMUdQMDlOOXprZ2tpWmxYXzBzN1ZIZVpGNUNUOWg?oc=5",
-        "publishedAt": "2026-12-18T20:30:02.000Z"
-      },
-      {
         "title": "BCRP ubica el PBI en 3,0% para 2026: ¿En qué sectores está cayendo más la economía? - Infobae",
         "summary": "BCRP ubica el PBI en 3,0% para 2026: ¿En qué sectores está cayendo más la economía? &nbsp;&nbsp; Infobae",
         "source": "Infobae",
@@ -120,29 +127,22 @@
         "source": "América Económica",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRHhfZXpUSEhvYVgtaTJqeGhIQ1BYb2ZUcWx4ZDhueTVZZUIwQ2lCOWUtbUVBVTduSmFQbzFyVVZEUHJxTERKXy1mQnM4VmZWYzNTa19femlNcjlEYWlBZmFPYzVSUXZKNzBCRGRsRm9yZUNfdkZfeUczQ2F3NDdpTnFxR3ZMR1JHWWE2TDlTTS0tNFFZeURfbk9paDFWVFQ2UjJCRzRnYkHSAa4BQVVfeXFMUGl0NGtud18yV0hzZFFodUhBSV9GMFc5YktjWGZNTlRUc3gyNVBvTHJWLTI0M1lhdWpaakQ3MFFwMnVwM3ZUZTRwOWVaX0Z0Z0pLeFd6WjRDVHZnajJGczZmSUJkblFDNDhESjJmRDBHVzl6a092V2VkTnlKLXZ2NEpydVJqV2RsWXJpYkp6VTJXRi14Ml92MWRLN3l2R1dHSkxxb2cwQzNMZ0hHOWJR?oc=5",
         "publishedAt": "2026-12-18T19:19:26.000Z"
-      },
-      {
-        "title": "Banco Central de Perú baja dos décimas previsión de crecimiento de economía, a 3 % en 2026 - Infobae",
-        "summary": "Banco Central de Perú baja dos décimas previsión de crecimiento de economía, a 3 % en 2026 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3lzSW00cHMtSU1mSklmWEVhaEFXakFIdG1tQnI1Q05pYkxmWml5OUR0RmE2alRPUlpvQno0NGxNNmxBT1VoRFo0TjNzcUhxVjVHMERHSW9nWVN4ODAyTU10UUVXbzRPN2hneUFQRXgxb3hhdTBOOFEwSUh3U19nQXVGeWxxUzNaeGZ6aUVKaS1mWVppR1QzNWJUeXhGRDlTZm1rMUszWXc2ZTBMbTNmV19FdFNleXhrSjZvTzJ1bFNsQUhNSnNRRDBBZk1TNFhrMDdRUGpEa9IB8gFBVV95cUxPc2htenJDcUtCb3JpWnFNX0hYVUxuUGY3UHVUdVVBRTFxLW9yTjJiOU1DWEg0N0tyOElDdHZibG5FYVBra1JmSTB2MWpmREs5VFNRbHBPUnFBRHFEZW5XNDBjOFJMbnpvZ283dW9PRTFNc1JrS1Q5TTBUelYtQnJzZ2hxcDhtdlhwT3o2aHE5VV9VbzFTak4zYlQtX0syZWtHbWk1WjlhNjBUUUwwVFNkTE51VFJQXzl5T1R0TllUdjRqM3Qwb2ZmSXZaZl9XR0JTVmxNaEJzS0pFb3hmOGFDVkp6eGpuXy1UaVNZZWNEYy0wZw?oc=5",
-        "publishedAt": "2026-12-18T18:02:00.000Z"
       }
     ],
     "sociedad": [
+      {
+        "title": "Olancho tendrá fuerte impulso en salud, educación, infraestructura y seguridad - Diario La Tribuna",
+        "summary": "Olancho tendrá fuerte impulso en salud, educación, infraestructura y seguridad &nbsp;&nbsp; Diario La Tribuna",
+        "source": "Diario La Tribuna",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWZhd0RZYmtMeC1yOEJEVFNNSk5iZWk0LTRldXdKTm1nZ29rck5WWnJaR0swSFVUYzFhNHNoOHN5NjU1RFVELTNQekdLeDNOeDNoS04tU2JpRGdDY2FOaS10MnFhMU5aTHRMam5ybmk5dGl2Vk14N1Uyd0R0TzRCaTlvcmUxcXg3S05xeG50czlMZVlyRS1vaXZPN2dBdmZ5bmkwZGxxRV8xZWVpdXJhNVFqZw?oc=5",
+        "publishedAt": "2026-12-20T08:33:03.000Z"
+      },
       {
         "title": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] - LP | Pasión por el Derecho",
         "summary": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] &nbsp;&nbsp; LP | Pasión por el Derecho",
         "source": "LP | Pasión por el Derecho",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUtGUDA1VU9FZzdpYWN3WXBRVEFuemtPQUhWTW5GMFBpb2F2dFhxOU95WTc0WU94VDgxSWc5S3liYV9RLUl3aWhyWGJ6eTM3V2w1TEtYNWJ2eDZEMTN6RS1iX0tKOFUzbEJhRlhKeEZSczhpeUJIdHhkVjdQSGFTc3d1MDlNZGIxaGg0MlMxcUFUUQ?oc=5",
         "publishedAt": "2026-12-19T23:52:02.000Z"
-      },
-      {
-        "title": "El presupuesto de Honduras para el 2027 aumenta un 2,5 % con prioridad en el gasto social - Infobae",
-        "summary": "El presupuesto de Honduras para el 2027 aumenta un 2,5 % con prioridad en el gasto social &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHVxd0FoNWd5LS1mdWlkRzJZbGdFeHlXSTJ5YnNkRmJpZVAtOHhsWThJU0JpcFg0WllwSWxNTVJlbTRURGdlV1V5THh4U1kzYTJMVXk4NmlMNThJVUpGcG1vTkFvR0M3b0J4R3lnUG9aSlZFWUJuN0dlWFJwVklBVVpldHhnNkxaeEluWU9ONFJPeklHSjljeDByYWJldDR0bEJ4LWU2SGs1eGFTTmctSkxvTVp0QUVCNnhvTmpsUU9QNVBfbWtGRnVFYTg2S05OVU5za0pR0gHwAUFVX3lxTE9sQTdkNmh6VDQ0LXNyR0syVGxrZE5aMUx3N0NMLUMtTVd3M1l0d0szd2Q5cDZpU3NnU2hNLXU3T3VWakJ3cVVxaWc4UkdlUVVTcXRISGdTREJmM3BmanE0dVNlZ3FPWXZBUDhMTFdmMHRuOXJSWFNsTTEzUVE4REx6RGxveDdqcWV3QmxyaktDY0RlYzJ1VHc2UDhEVHB6bDB4Z0hkXzFOUVl2UWhTZnVvQk9yUFduejJlTGNaTmF3a3F2bWg4SV9RY1NELVV3MUQ2WUV2NTZIZkVQMldtMkE4ODUwYjBOY0lKNHB2LVRuRg?oc=5",
-        "publishedAt": "2026-12-18T14:32:00.000Z"
       },
       {
         "title": "Latinoamérica y la seguridad social - Rebelión",
