@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T22:38:22.958Z",
+  "generatedAt": "2026-12-20T01:31:32.237Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -27,13 +27,6 @@
         "source": "tvperu.gob.pe",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMW5yRlU3TFJVWVdsd044WmF3RHhUVlVFRVBORXk3Q29kNTVxbU5GMXpNcm9UNEZKbDkyX0V2akw4T05qWldfT1JUMDByTFJXU1lPeGVyaGFTWDJlbHdBeUc1WmxMazZQTDZ4WnItbXo0ZnNHZ0U1eFZ2SW90SGFycEc1SXNxRXJWTnJwVGdSY25YbDgxRmZIdk1mUXFwWG1DWFh3QWFhckZXc25pcExyMEVR?oc=5",
         "publishedAt": "2026-11-25T02:58:30.000Z"
-      },
-      {
-        "title": "Gobierno de Fujimori recicla a José Williams: ex presidente del Congreso ahora dirigirá el CAEN - La República",
-        "summary": "Gobierno de Fujimori recicla a José Williams: ex presidente del Congreso ahora dirigirá el CAEN &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV3BPN2ZzMm5KM2dPWVg2MU5ScXhEVEk1UzZXVmR6dUo1eGhmTXJZVW5TQlM0aHgwYWxxbnM5MFpYZkMtZVRrUlJBVWVhMmwyRlFhOW5DZXJfeVd2V29BMWtyazBPZHNLRV9VWGsyVE9FRTB1MzNRZzdiRHlUbGoxMGc0bE90SjlKTEpvZHEzQXp3ZmZJNTJGQ3ZRM29YMTBlOXBEdlpHaWk5cjhxa2JZSDl2TzRDSGVKckM0X0hfR0NjU1RFMkg2OHktdmdQb2ZfMXFIR2trcWpBeDJTVUVmMEc0ZG8xQdIB6wFBVV95cUxOWUh0Z3h0ZVlZUUZwUUtLWW12RWw5dzdYZ2lVZmh1RjdFMnFmLXVWcFZrOWZiZG1lbXdtU0dlR3ZlY3RyNk5ZU250N1BaUDdvVzN6MDkxTFNZcjBxWEo0ZEMtV1g1ODZtU3lEblpjeEJlNUFFQ0RKaG1leWhNTE1MNDFlS2RiczNpd01fMXRjaW9tNGlkWXo2RU9yZGdWa05sNU9tQjR5MGk0RGRPRVctcFpvWjNMVk5kOHFmbGJzS3gxOHFCd2pMdHVFRXJNeFNEcEhLVTJvVmc1NktMLWZBRkJLVHZYZUhqNDhN?oc=5",
-        "publishedAt": "2026-11-24T08:00:00.000Z"
       },
       {
         "title": "Ministro Sheput responde a críticas al Gobierno de Fujimori: Hablan por consignas y lemas - Gestión",
@@ -69,6 +62,13 @@
         "source": "tvperu.gob.pe",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMjBqTVNtWWc0RlBQaXF0NWdDWlNPY1V1QnJoNkc0R0JJS2VkS3NrTFgxdmZ0dEhmLWhPYkJXalpJX3dJOG43eVB2ZDBkZm03clplYUVnY3RROWJjWThyVEdDcHd5NnZQWl95alcyWU00VjZqSFNaRnJLMXJJcVczenMycTcxd1V3T0NidzROLW9iczhid25RNVJlS0UwOEQyV2owaFVEbVRVRUtRaVloRlQ1Z2RaY0UwVkNuYXl2VDZ1aEFJY3Nyd2VyS094UQ?oc=5",
         "publishedAt": "2026-09-29T21:13:05.000Z"
+      },
+      {
+        "title": "Luis Galarreta amenaza al Congreso: “Ojalá recapaciten, porque hasta ahora hemos mantenido paciencia y actitud republicana” - Infobae",
+        "summary": "Luis Galarreta amenaza al Congreso: “Ojalá recapaciten, porque hasta ahora hemos mantenido paciencia y actitud republicana” &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX0hKaW5YdzRsejZCbkU2cENkajZQRGQxZ0x2cjF3ZFc2Y3dqbkhkMjU3TjBFSHFLZG5Fc1E2ZjJNd0pfSjRKT2s4UFY1cGdrRWx5ZExCOUZuYjZjYzRIZl9LbHM1Z19ldU1jNHJSZXc0bU94MHdOYzVsclY3QmtMYk84bF9tZm41eG1PYVhwY3B0ZFhqQ1QtNlRMSW9RLUEyc0E0N1hUWUtBZ1dWUFhHVmJYX3FEUlVpdUNvZlpZZF81MlhKYzA4RnZLYXV0SUpJWFpVQVk0aWlEdVNlRkxrZVFQWUMtNzTSAYICQVVfeXFMUDBVeV9hSzg0Mm1sS2JZQzcwdW5OelJaMmtEY2tDNDRvajdSbDRvS2NRSTI1X3k3am8xTzlSMEp4Ui14RHhFa2JqZF9DVnFsSzhrWkFPM050Tm9qa2RHY2VrM0Y5ZGpVeUtOaHJLMXFLNjNMVklkMThkZ05iaHRhUGFzTU1GUWFyTDRWbHQ4Y0xxdmtuQjd0anhPMGhLQ3pQdHl2ODBJVjNkY05PRHZPLW1veEdGTFFMX2dXT29faURHT0hYRnp2bExMRXZmVGQxQnJ2Z3VUZUFjUTZRSnNVM3BmOC03X0hnOTlHQ2ppR3VQSEJrQUY4Q2ltU2JXcF91b1FB?oc=5",
+        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "economia": [
@@ -78,13 +78,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaDl4TktaNWVFeGY5R05aZnJpMThvODRoazNRNTJNT3hVbDhpWVBETnh1S2hEZG5HeHZBR2YwX0UxbVhtaXNrVWMycW5fY2RJRGNVNS1MQ0hGVEJxYTNJRnFOZ1dIcjhOTEstWXVSZXNrV0diX1Vpa212QTZyT0ZKa0ozeDZrMkhqaDl6Ynp6VHF0M0Z1SU5pcGRBazB5dFN3cGEyUFQ2TDQ1NUJLTHV0a2lRT3NHVUMxOHItT1R4QUNQVFdHcXYzMWpCRXFFbTBPM3pHYWNlMjhQQdIB9AFBVV95cUxOOENWWUVnN19XaEY4THRLLWRsc1F2VHROVnN4dngtMW1tY29WUUVsNUtvTTJMbDFxSU1acDQwVzdVY0RSaUZTMzRZV3FkR1JZSHJGZUVMRnlfeTRZSlNDbURxcWZWMHhEWFlKVDRMQW93ZGM1dVZYZ1l2QUJ3d19taGozSFV2R1NDU1pPZXhiWWNHYlFWSnRhcEVoWkdqdnFkNUxuamYzVFVuNmhVY3hBdWFpU2w0aG1RakZkRjhWWVJGbXJpRGtrSV9OUDJXRFJjeVg0cmNYa0hjTWhnTlY1R1dDRkY2THBZR3VLZHRibk0zeWt4?oc=5",
         "publishedAt": "2026-12-19T16:09:00.000Z"
-      },
-      {
-        "title": "Los cinco bonos que entrega el Gobierno por el fenómeno El Niño: Los links activos - Infobae",
-        "summary": "Los cinco bonos que entrega el Gobierno por el fenómeno El Niño: Los links activos &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMjliYzdrQ0tNcXBORDd3SkZxYTZUa2VqMGVqMWpidU51cEhGSUZ6N3lxZ2xpRUJ4M3RwazVlWDRLSlp3bVprLTZXNnBYWG1aUm5FVmFhTW1SS0FhcnY4bUpoWk5INUdpY29FZEttMURYc2NEeEk2UnREVVM1eHJXWGE2RDhadHdpdi1xQzBzSGZZVGk5cEtzNXJnTmlFTjFoMGlXOHpJMTZLUXlkaTZTVnRwQ1lLNFNnOXNxWlZUONIB2gFBVV95cUxPa295T1p1ZW02dUxkOVFkYnhvdHJrSXFFSVRPb0czaF9KOTVXRXRMaXRKVWNXRjJlancwOEZBbHlsWVRfTmk4U0NJS2RxVU1QMXd2N09hRktwYnl0eHVLRUdfa0l6ZmItUV9od01yMUJXYVpwbG9qaFFxbldKaVNDeFVmaXBKelBaOEpQajBfdmFKdlBhWVcwT0hCZEh6N3dZU1FVSTN0LWFmUEhfazAxcnVxeklubHpSNTZEd2NJeXBUTW9xcnE4VHktd1pRalZtMjJDZUFRLXhxQQ?oc=5",
-        "publishedAt": "2026-12-19T13:39:00.000Z"
       },
       {
         "title": "BCR reduce a 3% el crecimiento de la economía peruana para este 2026 y el próximo año - El Comercio Perú",
@@ -115,6 +108,13 @@
         "publishedAt": "2026-12-19T00:03:00.000Z"
       },
       {
+        "title": "Jóvenes ninis en el Perú: 1,45 millones no estudian ni trabajan, según REDES - Serperuano",
+        "summary": "Jóvenes ninis en el Perú: 1,45 millones no estudian ni trabajan, según REDES &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVp5WXl2bGMxejU1TC0xejBRRkNKTUVUZDVIQ251WTVvSUhXZkdyYmxqLVh3ekxwWjdBZEpJN29EWHRSZWtxM08yemZEMDFEVEFGYng1NWg4M3BwT3YzTlVOb1FGcTdWeEZJdFlGRE42OURrVHRvUGtxNkZNY0MzaDVKQkZScHotUWNwMUdQMDlOOXprZ2tpWmxYXzBzN1ZIZVpGNUNUOWg?oc=5",
+        "publishedAt": "2026-12-18T20:30:02.000Z"
+      },
+      {
         "title": "BCRP ubica el PBI en 3,0% para 2026: ¿En qué sectores está cayendo más la economía? - Infobae",
         "summary": "BCRP ubica el PBI en 3,0% para 2026: ¿En qué sectores está cayendo más la economía? &nbsp;&nbsp; Infobae",
         "source": "Infobae",
@@ -136,6 +136,13 @@
         "source": "LP | Pasión por el Derecho",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUtGUDA1VU9FZzdpYWN3WXBRVEFuemtPQUhWTW5GMFBpb2F2dFhxOU95WTc0WU94VDgxSWc5S3liYV9RLUl3aWhyWGJ6eTM3V2w1TEtYNWJ2eDZEMTN6RS1iX0tKOFUzbEJhRlhKeEZSczhpeUJIdHhkVjdQSGFTc3d1MDlNZGIxaGg0MlMxcUFUUQ?oc=5",
         "publishedAt": "2026-12-19T17:55:57.000Z"
+      },
+      {
+        "title": "Latinoamérica y la seguridad social - Rebelion",
+        "summary": "Latinoamérica y la seguridad social &nbsp;&nbsp; Rebelion",
+        "source": "Rebelion",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SGNzYVdJem8zWmg0VURrS3BjTUVxTGZkNGVtMHVsbXM1MGIzeUxlOXlRU2daMDg0NHhVYkpKSEh4TDVYbzA4VWxWeGhPODJOUHROaHVpdmVOQ2cyLVpJa2Y3eDhtdE5s?oc=5",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
       },
       {
         "title": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social - LP | Pasión por el Derecho",
@@ -178,13 +185,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
         "publishedAt": "2026-09-21T07:00:00.000Z"
-      },
-      {
-        "title": "Minería ilegal: un tema de derechos humanos - ComexPerú",
-        "summary": "Minería ilegal: un tema de derechos humanos &nbsp;&nbsp; ComexPerú",
-        "source": "ComexPerú",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTG9xVGxWRmg2R1BwNlFscFlBM0lfZGlSRzZpXy1BVHF4UHNseS1GYlA4Y3VNOFJ3NGo0VXFYNnZTZGl3NUliQUdJMmVNQkRta25zWFA3UmNBNHI4TXF0UEx2Y2hNYlNPVFl4Q1pQbEN2cHhmUzAzUlB1MklNTGhZUHBZSkRUQ0k?oc=5",
-        "publishedAt": "2026-09-18T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -319,13 +319,6 @@
         "publishedAt": "2026-12-17T23:00:00.000Z"
       },
       {
-        "title": "Startup peruana desarrolla IA espacial para una minería autónoma en la Tierra (Exclusivo | Video) - Revista ProActivo",
-        "summary": "Startup peruana desarrolla IA espacial para una minería autónoma en la Tierra (Exclusivo | Video) &nbsp;&nbsp; Revista ProActivo",
-        "source": "Revista ProActivo",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWlGaWcwU2c5ZHJUMHNNeHpOdnBidUJ3WHRTYTRQU0F3YUk3NjY4UWlYU1NSZlBQRXgxOGlnQ3lKQnVqaV9OTl96R0ZieUQ4TW5sR3RzYjkxMjhaWVFCclpEb3Fndk50UzQtbE1nelpVLXZJOFNtaEJBeHQ0YVJwRmVRRUEtM21jYWVpLUo3OTJ3c0Fp?oc=5",
-        "publishedAt": "2026-12-16T17:37:28.000Z"
-      },
-      {
         "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
         "summary": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas demandas del mercado laboral. Asimismo, planteó implementar un plan piloto en una institución educativa",
         "source": "Facebook",
@@ -359,6 +352,13 @@
         "source": "La República",
         "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOa05wZ3ZnNlRtZlhBUEp3M3RrNU12SnVRNDBjYzhPNGM3Q2xqWE1yeFpDb2VPc05yY3h0ME5SSU1yNkJnakpQSG84MHZaaWdkSjNaZkoxUzVFY3ZDWk15MFBlTXh2d1RrREloUU9NdThMRldxOTJ3RmFXcVQtb2hvbXNwM0p6M2RJMEFkSzd4ZjFtNmNfQ1lzRzk1aFR5d3pyVy02TEQ5UWdMVDhXNTBwcVRaOURwUE5yTjg2OGkwdHZJdmxMQl83MXE0Y2JDRm1qME9uV2pQOVN5UHo2QWZNY1VlTGpjOXF0MWd1NXlKV041T0pkSGtpV0tNUmVZa2JzS2U2QnY5TTZybVBuRFNXZV93VC1Pbm4xdEtRN3NLOGp3WkFV?oc=5",
         "publishedAt": "2026-12-10T19:28:50.000Z"
+      },
+      {
+        "title": "Inteligencia artificial para resistir | Marcelo Cornejo - Perú 21",
+        "summary": "Inteligencia artificial para resistir | Marcelo Cornejo &nbsp;&nbsp; Perú 21",
+        "source": "Perú 21",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSnRMYzFIbk9JQmI5Vmktc2dDS29MVnJTZkJFdEZsLWNuaXplNUNDU3JsZ3VoUmNmNGlCbkUwOUFwMERHdzlibWIxWmExSjNfdjJ0U0dfS1piXzBWTmZ3TDQ1ZkxlOTJtQld0QmNmZ2NkbVA2bHN2TURlWFhjU2s2cldSTTJOSEHSAYwBQVVfeXFMUEpGRjBXUHBjaWE4aTdTelNMWVFibnU2Tk4yeHBxT09QWDVJSlYzejJ1WDEzMVJuNWJGQjVubWd5Z0VWQ1hvOTV3ZEFiQ0JiV2RTcXJROXg4S3VocU9MWjlkTGJwcUl2VlNiN3RPYjZKU0stanRPV1BKMm1YUURfQkpMVGN5LU43RFBGNlM?oc=5",
+        "publishedAt": "2026-12-09T23:01:36.000Z"
       }
     ],
     "tendencias": [
