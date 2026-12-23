@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T19:44:04.497Z",
+  "generatedAt": "2026-12-23T00:01:25.461Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -13,65 +13,43 @@
     }
   ],
   "topics": {
-    "politica": [
-      {
-        "title": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú - Infobae",
-        "summary": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGM0TXRNUjM4Sjl4dDdMc01GTFE1OEphd0d0NWh3emppUmxKSWY4cWxHTVRQeXRza0RJSGhxR3ZzWHNMNTJvSXkxeGJQNVBSMWx1SnBXeHNaLUlYYVVFZzJDbnV6dHdyRXdBeTJnVnFkRE1ySnU2SmxfNWlNWmMzMDBKeHZpOXVTUl9sX0JTdkRCUjN2a3MzSjJVNlp2OU1SRWlMLWM0SGJIVmlMd2lhbjZ0blo4UEZkMjhXTXFtMGU2ZlU2RUM4TWVrclVqU1hlTldKNlhJdjdSM2NpMTUyX0Eyd9IB_gFBVV95cUxQNmhISUJMN0pVb3NidkxHTkw4SVFPLS1HX0sxVFFDREdNXy03bzFWTi1nVDZIUF9sNDdjSzkwV3J4aVZPNHE0S085cDdvQUVzOFRJZW04VlFrSDRlWjViYnpkNFBFcmpfQ3N5OG5Bay1jdzRnQUxOT1RURGctTGpXOXZmcDkxM1VjQWdoWmY3V3JtclJjZTNubWRqTEhqWENKeUpsQTZUN0xiT0RBY25uVHhNaW15aHVoY0hOdEJLb3o3TGgwanREaWVIX3hYbnlXcFpFLUFzY19OSVh2SVR1TkxNOFpfcWxydWxZQXdPN3dUQnhVUEwzYmJRLWtPUQ?oc=5",
-        "publishedAt": "2026-12-01T08:00:00.000Z"
-      },
-      {
-        "title": "Papa León XIV llega a Palacio de Gobierno: Keiko Fujimori y sus ministros lo reciben en su visita al Perú - La República",
-        "summary": "Papa León XIV llega a Palacio de Gobierno: Keiko Fujimori y sus ministros lo reciben en su visita al Perú &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWk1YVERwNC1IbzB6Zk9jWG11d2o1allHdTN0LU1mWWtQOHRVY1lsdUo5SUNyaDF0VGQtSXJzZTl3a1gtZDFpdG1pWXQtVHpTazFaRG9wWTBkNU52YkhKSHVxbF9xUGotZTVrX2hNbWdzNmdGTG9vNHJDV0VOamhIeVFiRnZ3V3VCQnU4ODlsQnJ2UXkycXZQUWNLMWZwTnhieWhGRXVTc09wLW1Mam80b0VJMzJ6aThpVFRnb3l6VmVjckpfRWltU2pQdVhpWGRQcXR4b2t3T3VDM25MbW5MaFRxMFNfQ19jdzlBSG0xSTRhZ9IB9wFBVV95cUxPeVdxOWdxRVMzSlY0eHF4TzJDdUc1cm0xR0JqNHhNY051azIzdF82WExiVHJvQTlkN3ByTXBPU2pKRXlVZ1Q1N2lzXzhTUDF5a3g0eXFoMlNTaHpMLV9VaWNqMTczU0I0cm5ReG9xRXR4QldsQkM5X0wwbDVsMXJtdDFaSjBaaTlwN1B5Z244bE0yYngxaVgtczhlQzJnX1oxUnBkdWNOb1ZhUmMwVGtIU2QtVFBnblBTRVN5cS1QdXdHcXRhc0VzVFhDUkJKdjJVdW5uN09pR3B3cGJnM3FPb2E0Q21GVVo5RXZ1cG1GRGl1cFJDaE1J?oc=5",
-        "publishedAt": "2026-11-11T08:00:00.000Z"
-      },
-      {
-        "title": "Ministro Sheput responde a críticas al Gobierno de Fujimori: Hablan por consignas y lemas - Gestión",
-        "summary": "Ministro Sheput responde a críticas al Gobierno de Fujimori: Hablan por consignas y lemas &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT0VQTWJyQ0tVZWdYVUpWY3BDbGpYQldBQUlZZTVyYXF6SE5JaFRCYjJpUnpIdjV4c3lKdzI5WDRfN3hXa3c3dERNZW5ZRFUxYVhxUkIwTF9HaG5rYnhfWk9nZDM2THNVaFVUSkFnNUdqRjlDcGVSZVRqMDlBYXU3THBLRGhqX3I3MWY4WlpSY0RBQ014N3ZfN3pvM0cwdFpYYkRpbVJBWjVtWFY4RjdsX29zRVZkN2gxY3JPdXBHNHd6UXNNSDVoTHNrQUduRnpzeHdjRGlqVURKc2JhaG1MUU1ZR3BFLWRqb2c?oc=5",
-        "publishedAt": "2026-11-04T08:00:00.000Z"
-      },
-      {
-        "title": "\"Son una tira de inútiles\", criticó Jaime Quito a los ministros designados por Keiko Fujimori en los 100 días de gobierno - La República",
-        "summary": "\"Son una tira de inútiles\", criticó Jaime Quito a los ministros designados por Keiko Fujimori en los 100 días de gobierno &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUE16Sm1ZaFBJQW9oVUVxR01qd3Q2bmZuWDhWZDN6Ui1VcDh4N1JFN3hKUHRHeGVManNSUVF4SmNYaFNYRDBOZ2ItVXMxd3Z5RUR0ZWxOSXhCeE5odG5kWGdCdUdZbVNCd2VxbFBQaDdxTVNjUmxaQmx4ajdtRGFaa3RQTEwyb3pwMzBfQ0JfcjBGVWc5ZWxONjMxWWRjUkF0R0c0MDJuQklQMmJDVFB3RTNRRldJUGFiaWlEcHNSTzk1UkI2aFc5Ull1Y2d0c1U3N19aVnhteG5JcTNCRGtTVFdVbVNPOUJteDVvc1hCdG1tVU1hOXFRWmIyUDZDQWN5bldheNIBigJBVV95cUxPbWYySUNEaVNSaXF0N3loMER0WkRZZVctY2lYNFZiVXZTb0NoSm9qVFJiUllzbV9nM0VrVk44MXNkQkhxQnNzTGx1TmZQX0FQWjFiY1Q0bkF2RlpMeUZOZ0V0ekxzTHVJOURmZmhvUVZPZGt0U0xfWlhDeW1DT1YwZ1pxeEhQQlk0ZjVrcDRabHNmWFotR1RJVEVyVHZ5MVozektpUkpOZ19xNG51MTFWVm5QS21zbE5haUhMZloxVDJkc29qWFVNcXVnOFNIOS1PYmlrdGRldmFmY24zdFMzTWtZTnh1em5iRU1KUy1ELTRqVW4zWEVTQzFDX1lER25vVDVaWnVaUVZzdw?oc=5",
-        "publishedAt": "2026-11-04T08:00:00.000Z"
-      },
-      {
-        "title": "Keiko Fujimori evalúa sacar a Galarreta de la PCM - La República",
-        "summary": "Keiko Fujimori evalúa sacar a Galarreta de la PCM &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1pKcWtNZVc4blg0N0lPdkk3bjQ5V3VXZkRfV2RRNm91T3V6bkZGNnc4d2N6ZmZtLVMyM2VsMi1Tb2paM0pTLU1NUUdFc0tXNTVKdjA1b3ZpYV9aUFduUENwQWl2VFZ4c1dzV29ySU9vOXVPOV8xM3cxNVJaMHhsQlhNU29xcWFIcE1rYzdxY0pDdmdfNWZOX3hGMkkySnBBSE5nMEpUcTNUUdIBrwFBVV95cUxPVXpjZnJFMFNJMjlOVE5WeVpYbTVKQnFLVncza3VCdmxsVXY3elVnbDRTTXJTMEN4T0hXdkd4ZExUVmJtclEzaVhIVGpnQjhBN1JseGptVmxSZ2p0X3ZfQlFodkhZLW91WHJwWExuNF9HQ3JTVm9FMUIzVDlTb0V3Sm5leUwwdS1vRDBRQV9SU1JxaVNaWjNULUNzX2NkRThKX1RCLVh4SUt4cHZTdzJr?oc=5",
-        "publishedAt": "2026-10-27T07:00:00.000Z"
-      },
-      {
-        "title": "Ahora Nación cuestiona a Fujimori por respaldar al ministro Astudillo: \"Debe rectificarse y pedir respeto para el Congreso\" - La República",
-        "summary": "Ahora Nación cuestiona a Fujimori por respaldar al ministro Astudillo: \"Debe rectificarse y pedir respeto para el Congreso\" &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQem5Lc2FiS2djUWdBUGlaWDgxdEZfeHRkcTNXZkV5S2djU095X2ExSHltZ0pzaHJUVWRoTDdFRTBEYk1zZnRMbkJObWh4cDF2NDJKTEY5ME1GdHpiTzBoeEN3dXpudkIxZ2dsWmVwRVgzdGNPVUQ1MkxHemowaXQ5NHRCeWlMbXFyYUpjOVVjMzcwbTRQaWZoVEtEV2lZcWhZUldzWDFHQ09lbVR5eUZZQ2ZQV1daVFdER3R6MmxtaEw5TFNWWnl2SWRKZ2gybjBmZVJpU0xqMTlzVlljQ0xWNFYxMERzVGxzclFNOFR5R285dHdNcWZ2Zy1adG1lYnNNaUNPUmN30gGLAkFVX3lxTFB2LXprR1FaVUdoZkE4NUg1QkY5dFgwNGl2enhEZHJfam5IRkY1WFAzQ3FPOE9lenlnX3pWTGk0V1ZSd3R2SFVNWDNBMENoRkw1NXc2Nzl2SXMyd3FmR0N0MmxHY1ZmSk51QzJGY2hUM2FtaUJmUnRYaU9UVi1sMXpQMGp6MEdwTWZrTElMSC11a0lpc1hsazlETjlfSHBaMFI5T0V5eVlZSFg1bVh1enFhdUtDcUwwd1ZGUmhBZXAwWURiZU1QRHJyV2Nad1BzOU5zWGJpNmtuR1ZiQkRHSVJjc1JKN2RTTjY0Z0ZNTnVFV0FhLUFHTEFMa2JWOVhsamZjbVUwZklpRVFWVQ?oc=5",
-        "publishedAt": "2026-10-12T07:00:00.000Z"
-      },
-      {
-        "title": "Keiko Fujimori advierte al Congreso ante posible negación de facultades: \"Están poniendo a prueba nuestra paciencia\" - La República",
-        "summary": "Keiko Fujimori advierte al Congreso ante posible negación de facultades: \"Están poniendo a prueba nuestra paciencia\" &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUW9CRGQxUjE5aDVCU0Y1UHBkb1NXdkk2ZWJBLWNvOG5fNEtZLUt3elZRSk1pemJzVXJLcVpFZXNrMjlIckV5WEJLZEdtWTBncnozbVFFbnVvcWYtUldGbjV4bURESEVRcDIyeE5BRG5EV1MtZkZYcFVWek9EbmJyRE40S1dDMTlYSGU3ek9RaWRPQnR6bkg3VmRTVTZRN2FDeDBBWlIzYXpOWko4cmtzWkhKZUJLQS1OcldjUTRjcTJqbU5pSGpSOWNXd1VHTk5LaVdjM3RMZlY1M3hfQXNxYmFxNzRFOEF2UG1qT2J5QlB0NGVCT2VNcEZicWNmRHPSAYQCQVVfeXFMTmc1Yk5jZ29kMFM0VWcwRGh0TkJoa2FMOTNueXdiaVhCTlAtUFg4N3BVNjltUXYtRElCSWVKbG9YMGh5V2dfcDFZNzlxNjh2a0xJS0QxRHFPdU4tdXh4OUJuZExhZnlEc2RNWE8xc3dlS3Y2WFA4V1Z6anBhckNscDNJYWFsOFctUVF6S3d3QXd2RlJ2ZzluLWc3czJ6RXQxWVI5bEZXNmo2bGlERjYxSXpUQUw1REY4TnR3SHE5aFZWeUlfbmpad1p2bUhvSXhKQks2T3JiU1JnQ21aM2RpRHdlV1hzQU1vU1VEc2FaMFp5Sml4X1lGVTJXU3FrVk92aXVSRm8?oc=5",
-        "publishedAt": "2026-09-30T07:00:00.000Z"
-      },
-      {
-        "title": "Presidenta Fujimori respalda a ministro del Interior ante eventual censura en el Congreso - tvperu.gob.pe",
-        "summary": "Presidenta Fujimori respalda a ministro del Interior ante eventual censura en el Congreso &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMjBqTVNtWWc0RlBQaXF0NWdDWlNPY1V1QnJoNkc0R0JJS2VkS3NrTFgxdmZ0dEhmLWhPYkJXalpJX3dJOG43eVB2ZDBkZm03clplYUVnY3RROWJjWThyVEdDcHd5NnZQWl95alcyWU00VjZqSFNaRnJLMXJJcVczenMycTcxd1V3T0NidzROLW9iczhid25RNVJlS0UwOEQyV2owaFVEbVRVRUtRaVloRlQ1Z2RaY0UwVkNuYXl2VDZ1aEFJY3Nyd2VyS094UQ?oc=5",
-        "publishedAt": "2026-09-29T21:13:05.000Z"
-      }
-    ],
+    "politica": [],
     "economia": [
+      {
+        "title": "¿Momento de invertir? Ocho acciones de la BVL tendrían potencial de retorno de hasta 48% hacia el 2027 - Infobae",
+        "summary": "¿Momento de invertir? Ocho acciones de la BVL tendrían potencial de retorno de hasta 48% hacia el 2027 &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZlhoZFVqWXdzTDEtMVlmdmZrYXh2cGhTRTJSNWxSbGwtTDRUSU5CM0lPMGlsMEJ5SkVIQmY0NDhXYWZyNmhnSXdULTR1QmpFUnFIR2J5Q2N4ZXR2bHpVc0l1Si11aUctUmhoQmh6M3BoWGRfMU41N3hHNFdJX3FZZFlqMTJGb2VXdnJJU3ZHbElCNk9OenRaU0tBRGVTUTFFaTRMdmt2QVk0akJZbV8xMC1KcUxXVUdNQmpEXzBiZHhEUVFIWVJDU21Va2xJTkRVVHdpZVZCWdIB8gFBVV95cUxQNXFEWGk3WlExOWFlZTE5Z2dReVk0akpQU1pHclNLN1JzQ0RUd1dlUlVGRlFQZEltUnEtbTRYeE10S0pJZEdjYjdacEZvLUg3T0FKZTRJLW5JVmhUXzl4a2ZlQWRfZHhSUnRWYzBRMzNBMnJ3V21Xdkk0Mk5aOWtMU2JxU1Bub3owc3RiNU5VNDV3TWxrd3pfS2xUQWhLZGZnYVR1eXJLanJ2LTNDWW5WbDNCMVZLN1U3TnY2WnJWY2ZmbFR5VGM4WlM5b3Y3WUJUZGJ3andIaEc4LUc0LU02RXR2X3o1RFUwV1NOcVJFTmdFUQ?oc=5",
+        "publishedAt": "2026-12-22T23:45:00.000Z"
+      },
+      {
+        "title": "El Niño en Perú: el ministro de Economía advierte por 100 días críticos y pérdida de 1,2 puntos del PBI - EL PAÍS Uruguay",
+        "summary": "El Niño en Perú: el ministro de Economía advierte por 100 días críticos y pérdida de 1,2 puntos del PBI &nbsp;&nbsp; EL PAÍS Uruguay",
+        "source": "EL PAÍS Uruguay",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbEdqeWI3Y0tNeTMtNHZrblQtWXMxLXRxRWdjZFp5Y1Q3WGNiM1Bic3ZTdTYyaUxockFCNlA1ZDlXRUpoV2F6YUZkc1d4Z3lBaWkzTjdnbjFreWhkQzlTc2FNZE1tSjhNbTdqbGhqLXN2a2cyTXkySm5FX1RRbVZqeDE3RGxNUjdSVnQwN3M4TWd4cmQtLVQ0UkJGRzdLZEdvNmhnc0tzVU9HaURSZEJ1NGhkSVhsaUh1S0JEUTJjcWR2ZDNUbEZobk5HQUh5bDg?oc=5",
+        "publishedAt": "2026-12-22T22:01:42.000Z"
+      },
+      {
+        "title": "Perú supera a Italia en consumo de panetón: receta es originaria de Milán y los peruanos comen 1,1 kg. per cápita - Infobae",
+        "summary": "Perú supera a Italia en consumo de panetón: receta es originaria de Milán y los peruanos comen 1,1 kg. per cápita &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNWpSbEFDd0k1N2VBSVpHWHRuVktDdWNnVjdDRGFBUTdCSS01MUZlc052dGp4R3hrMkNGMXNUZ2plNmllSF9hYUF5dFhQZnlHeVlicUsxUUNVV3Njd1N1dGZPWlplM2hybjVHUDRpaF8ybllEZHYwaXI1NDNIeTZjbHMxdlBRazU4U0tUM1gtS2wyLVkycE5VUXdpaU1TSFB3UHEwcWNKWGpLNjg5YVRlMnZiM2dZeDJBRmZTb2ZYZ0N6R09aNWZCQ2RLMlUtX2ZTRjNDU0hnSlJCWnA5TVZtMG5VNDExZ9IBgAJBVV95cUxNSmZ3ei1WWGJTbTUydlpaM1dwaHc2R2pqZGcwSTNick9hbGNsOWhQVG9waEVyQ2cyU2pCcEZOMjJCQ3FtOGpFQzhDQWcxTGhlNDJkbnBOY3JOMldmTmVPX3c0QVo5M1E4WDJMdkhKaUs5X1YzdHlIOWJxcmJta0ViSERhVHNJT2ZOTXJUdGVvaGdkNW9LT3EyR3hZRnJDUjQ4R3A3bi05a1QwNmxOM2tXcThUaVFyQmo3SFdRS2pjUWlZaWgzUHpBdHVrMk5YdlVWclktM2VMMTNwT2ZwcHN1aXVMaGVYVHJJVnpaVGs5aWxQamI2MUp4a1UwSURNU1U0?oc=5",
+        "publishedAt": "2026-12-22T21:52:00.000Z"
+      },
+      {
+        "title": "Bono de S/ 500 por Fenómeno El Niño: Midis confirma subsidio económico para familias damnificadas - Infobae",
+        "summary": "Bono de S/ 500 por Fenómeno El Niño: Midis confirma subsidio económico para familias damnificadas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmJXYl9TMkJjczlIOW1jcVJoeXdROS1YaWQtQk8wUHdhNWxGbjJHaUoxV2hTUTR4X1J5T2VWeFFLSW5FbjdQWmM0ZXZxSDBfZmV0Nmw4TGJNNTYyd1NGb0xnOW5wVGJmTndadkJoNExCQ2hfVFhRX1pseUJ2SjhEYW9WWGx6SWUyUl9yeUxSVWZwb2ptYXZUTVd4eUlFelVURUVBQ2VkODJvOTl1aEVhdkJqdWJyX0llUTRWSmVxSExBWHktX091RkJiZW15Y0psS2fSAewBQVVfeXFMTjZzaWd6YWxOY1VobTlOWnpyMTd2Z0VhVHhWUXFEWHdBZnhMb1ZyMFI4a3A5SG9oallEUGNvRWluQWtkNWY1Uzk3S0xHeWxaUThyRlRDTmhGUlFEZFBsQ180aXRTMzRveF9mRW9RVXdMZDVIZXhHNGd4Mm1Idk05YlUxZV9YN3FpMVM2Y2F6cFRLMUFibXlrYWNnY3lmZERvQ2d4d05ZVVBOTkx3eTBwTjBLX2ttYlZ3eFpWSXNLcU5IalZhQVBKcG9kTkVIc3k5bVY0MjlKNDlla3ZoYlRpYXViTmNoTlZhWFlFR0o?oc=5",
+        "publishedAt": "2026-12-22T20:55:00.000Z"
+      },
+      {
+        "title": "Impacto económico no solo en Chile: la pesca en Perú sufre desplome histórico por El Niño - BioBioChile",
+        "summary": "Impacto económico no solo en Chile: la pesca en Perú sufre desplome histórico por El Niño &nbsp;&nbsp; BioBioChile",
+        "source": "BioBioChile",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaktRcFFpNkpJTEhEX0FKY042dWZGOUs0V2tmWFZRYlhxcW9QUlNPeEdHQVhVanNTSkpzYTRTQnpFcDd2U0tjWkFxSmhKMnVXSkg0TzFWY0tqWE1heUJGeWtBekZZTDI1LUlMdEgtd1JFZGJFSmxqVE1TSjkxaTNScU1hVlNVbjUta19RUnBQM1NzT3B2TWh3WmFhX3paZGVUYjdOQjFVZEE5MWN3ZUJrX1o4cnhJLTBxREhYTDJ3WmZBTjE0eWpQaTdqMlVnYWxCckJWX1k3QkJWX2RfNmRBclpyQ3g3OTBOQUpiVGRfdWpEU3pkY0lpUWpwVFR1bUNB?oc=5",
+        "publishedAt": "2026-12-22T19:47:51.000Z"
+      },
       {
         "title": "🔴🔵El ministro de Economía y Finanzas, Elmer Cuba, sostuvo que la economía peruana habría alcanzado un crecimiento de 4% este año si no hubiera sido afectada por el Fenómeno El Ni",
         "summary": "🔴🔵El ministro de Economía y Finanzas, Elmer Cuba, sostuvo que la economía peruana habría alcanzado un crecimiento de 4% este año si no hubiera sido afectada por el Fenómeno El Niño. Asimismo, la autoridad descartó que el país atraviese actualmente un proceso de sobrecalentamiento económico. 🌐Más información en: exit",
@@ -80,11 +58,11 @@
         "publishedAt": "2026-12-22T19:31:52.000Z"
       },
       {
-        "title": "Perú y Corea del Sur acuerdan ampliar su cooperación en defensa, economía y tecnología - ABC",
-        "summary": "Perú y Corea del Sur acuerdan ampliar su cooperación en defensa, economía y tecnología &nbsp;&nbsp; ABC",
-        "source": "ABC",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeW4xbmlhZzRKVXBvSzByWFBVRGRSa2hMWFFSLVgtOXJ4ZVE2bEZHbE55eklXNU9XV1NRcGxqX0JiZEs5WEctLVhMUjYwRVFDcTl6V3NUbWJ4RlJPclJZUS00ZVFtTS1pdk9xUFgxNUktZjdBVUlQR3FLQnNUSXNJQ0l1WW4yb1pDMzBBblpqY1RaR2RrNFFjME55Xzd3UzF6UXFkUklYdEZFM0HSAbABQVVfeXFMT3hMZDFnSXMwTFpwbDJqdXgtcDZRaGdLUFR1TXFqbzBqVUZiMElSRVNrRGpHRWV3TFBmbFYxWUJsdGtmTXdKWXJDWmltdWR6aTZOcGdUWk1fX0phang5YTFyUGVub2ltZVotRC1NSExvWE02cHhibms2QVU0QjFESkJvMXJMTnhPd3o5M0t5QzJMVlR6YlJkd19SU1JfcWdtWXBxUE9BVmJVMlhFTzNkaUQ?oc=5",
-        "publishedAt": "2026-12-22T19:06:46.000Z"
+        "title": "MEF: en abril se espera fuerte rebote de economía con normalización de patrones de consumo - notiperú",
+        "summary": "MEF: en abril se espera fuerte rebote de economía con normalización de patrones de consumo &nbsp;&nbsp; notiperú",
+        "source": "notiperú",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNDZ5MUU2cURSU3FJQ0MtcEpPNXdscDhjLV9uZHp3bE5yOW0wZ3ZHaVdyaDljdXNlT1pZbTNIR0JsT1FXaEo0dFJQMHo0VjJkbkdlamp2ekhHV2dkOFJHNWxkdW1xSjlucUUwSWFtdWZlLUpBNFUteklFNWU2SmFhWUY4TXpRTVFyME9ublBjZk5RaTYxUjBwMlZmQU54QjZ6MnVmSFFKVThvY0Zwdko0Vlltcm9CcWpNYXNZMFFrTXFVNlFaSHpmSHVCR29uTFRwcHRYR0VXaw?oc=5",
+        "publishedAt": "2026-12-22T19:01:36.000Z"
       },
       {
         "title": "Perú y Corea del Sur fortalecen relaciones en defensa, economía, minerales y tecnología - ABC",
@@ -92,101 +70,9 @@
         "source": "ABC",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmhFZXBCc0RIRGpxZHNyc01DWVVZLUY0OGp2Y3ZnX2tmeGpIOGFsaENjdmJDbXlIbktFd29UZDFaR3lVR1BUX2hRaFhtTmxiN2V2bHh5dHhseWZtSkY4SzQyQ0M2VEVCLVhOcGxGcDc3Vm0tVDRWdmlhUDVtWHh2NXd0N0tuam9QMnc2YzEtdE8weTN3SlRJQVdsYkhIWVlPYV94aVhjSWlsQzVLUFE?oc=5",
         "publishedAt": "2026-12-22T17:57:48.000Z"
-      },
-      {
-        "title": "MEF actualiza impacto de El Niño: restará 2,7 puntos a la economía peruana hasta el 2027, más que lo previsto por el BCR - RPP Noticias",
-        "summary": "MEF actualiza impacto de El Niño: restará 2,7 puntos a la economía peruana hasta el 2027, más que lo previsto por el BCR &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT0tmT2o1RHlSelhicGVGdUEyNVZ3VmhIejRGeXB0cU4tTTJxbGxTM3l3ZGg3WTF3NjJjNFFBZ0lSREdWQXVPZmExbWZLdVBCdkQzS0RlMGhDXzlfSUhvUWVrR2R3b0xGcVVxaXhtNWN6UzBobEE3d1V0c1hUdFpQMlFwREszR1VGUU1RRFhCemk0RzZtcTh1MFZJS2NFSXNwTnVLUWFITXVEeFQzc3lwV19wc3poUDVYcl9HUktERU9ZV083TFNxUmx0OWNPS1NsNUd0SUw2ckRlQkMxaWJHejR0cGwyN3lHT3ZVQkpVWHc5eDdBQ081NGpn?oc=5",
-        "publishedAt": "2026-12-22T17:45:17.000Z"
-      },
-      {
-        "title": "🔴🔵🚨 #AHORA | El ministro de Economía y Finanzas, Elmer Cuba, sostuvo que la economía peruana habría alcanzado un crecimiento 4 puntos mayor si no hubiera sido afectada por el fe",
-        "summary": "🔴🔵🚨 #AHORA | El ministro de Economía y Finanzas, Elmer Cuba, sostuvo que la economía peruana habría alcanzado un crecimiento 4 puntos mayor si no hubiera sido afectada por el fenómeno El Niño. Asimismo, aseguró que el país no atraviesa un sobrecalentamiento de la economía. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 ",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM2luMWRHUEdra1hiYWhQMmFGN3JYRzhybEUzNnE4QzNpWVpHZkkxaExmbXFka1c4MXB1b3ozRDZHM3Z5Nkd3b0ZnTnFtQXFSaEZxLXVzMHluUzNyZWlqdGlmU1pUVDZiWERoclp0RlI0TXBSaU1mTTZFN0djUDczOGZJWGFtUXl0eFg5QnlFXzNYckJVbkM3NW5ZMnJhNHVVdlhJWG96UzhGWG1iLVlnSm5vUE5hWDlURnFMLUZUTjktYV9ubWUwczAxd1gzclluYXN6UnB6Mmt0LVlPZjFjVzhWcHhaTExQQWhIOQ?oc=5",
-        "publishedAt": "2026-12-22T17:05:06.000Z"
-      },
-      {
-        "title": "Ministro Economía Perú espera crecimiento por encima estimación banco central pese a efectos El Niño - MarketScreener España",
-        "summary": "Ministro Economía Perú espera crecimiento por encima estimación banco central pese a efectos El Niño &nbsp;&nbsp; MarketScreener España",
-        "source": "MarketScreener España",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa2hUc29hVXBlVTZFcEpoeWd0emFkYi1QOXc4WlZsSFl4UDRSR3FKTjRCLUJsY1ltamxrSF81aTd1d0NFZnQ5MFoyOW1JWEhTa2U0M3ZwRlZGaXpFaTdTLXFhbzZGOGFzelFRc0J5YjFQSHBscGxCQ2ZuWTA3VS1MY2VaXzhwMHQ0eGRCMVY2d2xxeG92TFIzMmlsMzZVVlZFeE8yNHJiZXNmZUpvaFR0REE5aXh0V1FrdHBhRkdZdVhkZmlHUWdWcmE1VVltcFU1b3dOdnpvTS0zcDh1cUlvTjZ3eVNLREtkU2gw?oc=5",
-        "publishedAt": "2026-12-22T15:54:14.000Z"
-      },
-      {
-        "title": "Paola Herrera: Fenómeno El Niño restaría hasta 2.5 puntos al crecimiento económico del Perú entre el 2026 y 2027 - Rumbo Minero",
-        "summary": "Paola Herrera: Fenómeno El Niño restaría hasta 2.5 puntos al crecimiento económico del Perú entre el 2026 y 2027 &nbsp;&nbsp; Rumbo Minero",
-        "source": "Rumbo Minero",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEE0OW1PSEhiQy1kMGE4RjJmMjEwcWFHbTZTS2dsQlhCWnRENzF0SWNTUUdxQm9WS3dlcVQzYmQtRWc2ZGN0R200aDlCSmo0Mm9wVXJjOXhlS2E3bG1lNE5BaEtEcGYxNlVaTzJzbGtBNjNtWThhRm1lM0hjcnBLOWZmbGVibll5U01rY1kzcFh2U0tlQWZLZ0JZUFREdjNhVGRqUktMZEs?oc=5",
-        "publishedAt": "2026-12-22T12:28:00.000Z"
-      },
-      {
-        "title": "Gobierno alista bono FEN de S/500: ¿Cuándo se aprueba el primer padrón de beneficiarios? - Infobae",
-        "summary": "Gobierno alista bono FEN de S/500: ¿Cuándo se aprueba el primer padrón de beneficiarios? &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb05MLUxvcUhKd01jQjB5cC1VUGUtWGl0a2Z4Vjg2clB6V09YLW13SnRCZWVGQ0lvdTZyZEl0UGlXS25Zd1FNZmZCMWRCdWNYZ3BaUEc5dm5nREZOQjdlVE1Ncm5Jb281YW9xWWh1aDl2eHJ2QzBIenZBSjE1QUZicFNYd2ZmVEtQaTdjSlRRUWlWc240ZHVJVnpsSERsWG5uT0VsR0hRZkU3U052SHctV09WbDNQWjV5NFpsYmVEU0E0bknSAd4BQVVfeXFMTWNHZE5WNnp6RU5vbnY2am5ka1UzRk9OMEFBdDhFM21odk9mN1Z0MWdrUE13MGNMVC1ySEZ4U1IxbzJnZW9ibWtHbkJnRDljbkFwRUM1cmVLeW5SdXZabS1lSkw5Q0NuNzRubmp0UzQyRmRXUi1sV1pxTFI2ZU12OUozZjBqS0NWT2ZNb3k5WmVRYXlMSnM5b3R3QTFrSjRWRHY4UkthNFFleTFjQU94SFRBTnJ2c2c1elg3eWtFaUZUb1Y0UnpiU2VYM0o4Z0ZUMmp6ZlA5amJIRzBndEFn?oc=5",
-        "publishedAt": "2026-12-22T12:08:00.000Z"
       }
     ],
-    "sociedad": [
-      {
-        "title": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] - LP | Pasión por el Derecho",
-        "summary": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] &nbsp;&nbsp; LP | Pasión por el Derecho",
-        "source": "LP | Pasión por el Derecho",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUtGUDA1VU9FZzdpYWN3WXBRVEFuemtPQUhWTW5GMFBpb2F2dFhxOU95WTc0WU94VDgxSWc5S3liYV9RLUl3aWhyWGJ6eTM3V2w1TEtYNWJ2eDZEMTN6RS1iX0tKOFUzbEJhRlhKeEZSczhpeUJIdHhkVjdQSGFTc3d1MDlNZGIxaGg0MlMxcUFUUQ?oc=5",
-        "publishedAt": "2026-12-19T08:00:00.000Z"
-      },
-      {
-        "title": "El presupuesto de Honduras para el 2027 aumenta un 2,5 % con prioridad en el gasto social - Infobae",
-        "summary": "El presupuesto de Honduras para el 2027 aumenta un 2,5 % con prioridad en el gasto social &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHVxd0FoNWd5LS1mdWlkRzJZbGdFeHlXSTJ5YnNkRmJpZVAtOHhsWThJU0JpcFg0WllwSWxNTVJlbTRURGdlV1V5THh4U1kzYTJMVXk4NmlMNThJVUpGcG1vTkFvR0M3b0J4R3lnUG9aSlZFWUJuN0dlWFJwVklBVVpldHhnNkxaeEluWU9ONFJPeklHSjljeDByYWJldDR0bEJ4LWU2SGs1eGFTTmctSkxvTVp0QUVCNnhvTmpsUU9QNVBfbWtGRnVFYTg2S05OVU5za0pR0gHwAUFVX3lxTE9sQTdkNmh6VDQ0LXNyR0syVGxrZE5aMUx3N0NMLUMtTVd3M1l0d0szd2Q5cDZpU3NnU2hNLXU3T3VWakJ3cVVxaWc4UkdlUVVTcXRISGdTREJmM3BmanE0dVNlZ3FPWXZBUDhMTFdmMHRuOXJSWFNsTTEzUVE4REx6RGxveDdqcWV3QmxyaktDY0RlYzJ1VHc2UDhEVHB6bDB4Z0hkXzFOUVl2UWhTZnVvQk9yUFduejJlTGNaTmF3a3F2bWg4SV9RY1NELVV3MUQ2WUV2NTZIZkVQMldtMkE4ODUwYjBOY0lKNHB2LVRuRg?oc=5",
-        "publishedAt": "2026-12-18T14:32:00.000Z"
-      },
-      {
-        "title": "Latinoamérica y la seguridad social - Rebelión",
-        "summary": "Latinoamérica y la seguridad social &nbsp;&nbsp; Rebelión",
-        "source": "Rebelión",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SGNzYVdJem8zWmg0VURrS3BjTUVxTGZkNGVtMHVsbXM1MGIzeUxlOXlRU2daMDg0NHhVYkpKSEh4TDVYbzA4VWxWeGhPODJOUHROaHVpdmVOQ2cyLVpJa2Y3eDhtdE5s?oc=5",
-        "publishedAt": "2026-12-08T08:00:00.000Z"
-      },
-      {
-        "title": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social - LP | Pasión por el Derecho",
-        "summary": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social &nbsp;&nbsp; LP | Pasión por el Derecho",
-        "source": "LP | Pasión por el Derecho",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2xPQzhVSy12MUlGczhQMkM0aXBjbVR6TWpxWkZBQ0l6OUxSRUpfajZQY0xnWWdpU0sySUxJNnhNeGRKRmpBcTFRNWRXYUMtRFhoLTUxcnpOYU0yb01tcFAwMV8zdHEtV2RCaUxlUU9NMElRekMzMXRHMW03aFF6YUJJVXVCWFlrRWhlTnFtT0hNamliZnRXMlhkZlBqXzdRREx5S3RxTE1ISUduWEFQSnNVX254bS1ybjlmN0pUejQ3dFQ0NEFYTUxQREtTSGluclYzNHlfMzY?oc=5",
-        "publishedAt": "2026-11-25T08:00:00.000Z"
-      },
-      {
-        "title": "Los coleros | Diego Macera - Instituto Peruano de Economía",
-        "summary": "Los coleros | Diego Macera &nbsp;&nbsp; Instituto Peruano de Economía",
-        "source": "Instituto Peruano de Economía",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DSGVsUjlWM2RzNVpkblQyMHhBS3ZVSUxZRkNadFM1UXc0d0d4VXhZbDJWWVU1bFBlSE00dmQ5VVFKY1MwR0E?oc=5",
-        "publishedAt": "2026-11-23T08:00:00.000Z"
-      },
-      {
-        "title": "Titular de la PCM destaca aprobación del Presupuesto 2027 antes del plazo señalado por la Constitución - El Peruano",
-        "summary": "Titular de la PCM destaca aprobación del Presupuesto 2027 antes del plazo señalado por la Constitución &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHlrWWJtaVEtdDFlNDZWRVhLM3ZNcE0tdG92RDU2OHN6SW9wMVJiczV4WGdJTWhaMEY2RTlJdmVOUHh2QnVTMWJxMWZSbGNYdTh1djhfTmJUMjNEVzhhV1NTdWNFbGx1bG15bjhRRUhjZHpudnNRQWc1RDgzS3hFM1B3N2ljaGR1M0RfWHlrbzJQZVNPRlF4RHREZG5ELXdGU3hKQU11ei1KdV9DYUVhVDY0S2ZVMmlJWm03U2VkVzZkWHZFZEt0Rks3OFFBVFZjVkQ5cg?oc=5",
-        "publishedAt": "2026-11-21T08:00:00.000Z"
-      },
-      {
-        "title": "Keiko Fujimori agradece invitación de Nayib Bukele y destaca agenda sobre seguridad, salud y educación - El Comercio Perú",
-        "summary": "Keiko Fujimori agradece invitación de Nayib Bukele y destaca agenda sobre seguridad, salud y educación &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOUdqY3h2WlZWdWJ0TXc5d2JveHZDOFF4SjRGclA5YUJBcmp4c3l4WkRkMUF5TlFCOG5UUWJPOHN4RXdGdEZVSWJiWjJSRXdxVUZzdVZLSVRrV2NwVmN2UkQ5X091eXFGam44TTZ0WmNmazJFVWJaODItWDVBMWdnNG9xZjJqQ2NrTDZHQzVrMnoxVks4NU1lOWYtX1N0SFBraW96WEJIb0Nxb1ZqMUREZnRFVER1b3NiZDI1WWcyemNRRmZvSEtpWFNnMEFCYkpGUnVXOXRzV2szSTNwQmNlRUhFNNIB9wFBVV95cUxQSUpjZ3A3XzB1Q01jcFo4NGViaEl5WnVadkpTZE1DRUNmMHQ3NGV1WlY5eEpDak05R3o4YjhiSmdwNXd3LVNJQmljVkZxa0hRM3BvcUN2SnBCYk9vYzhNZEUzckpxMkVpYWZTU1d0bUdJbVFZbEsyQnF3TUtaMTd2U29rcEwxWUVPSldCOTEtb0c2T1Q0Wll2OUhuN3ZNYy1MMFZNTUVUTEZRd3BkUzc3NlhqSDV1bHFOd082ZGl4ZjNQODY2T1RtSjZjZndra2pWWFllR2xDMTlTWlQ0UDFFQ05XZDAwSTkxcDRpbVVKRVFvZmViYTlB?oc=5",
-        "publishedAt": "2026-11-01T07:00:00.000Z"
-      },
-      {
-        "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
-        "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
-        "publishedAt": "2026-10-02T07:00:00.000Z"
-      }
-    ],
+    "sociedad": [],
     "negocios": [
       {
         "title": "Bold inaugura sus primeros dos hubs en Perú para acercar sus soluciones financieras a los emprendedores - Business Empresarial",
@@ -196,11 +82,11 @@
         "publishedAt": "2026-12-17T01:48:41.000Z"
       },
       {
-        "title": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas - Business Empresarial",
-        "summary": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas &nbsp;&nbsp; Business Empresarial",
-        "source": "Business Empresarial",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTZYN0VSSFNlOXpOUHB1VGpEZ3FXd1B5NDlJRUlxYWpwT3Rpd0Q2dEJHTGhLa2JLZExjVmVfWWdyV3c0N0ZncWJzVmM2LUVPRC1ZRGtBQ2VYb1NvN3Z2dE4xenVzV29Mc1FaNVpJczdBbGJPaFE3VktPQXA1eDA2ZmJCSXNWTEpObXZsVzhSb2ljMjNnU2RLNTExbHBudy1lcEhmZkZMWm01Ri00SjYxdzAyaERKYXlJMXpfSWlFaw?oc=5",
-        "publishedAt": "2026-11-18T08:00:00.000Z"
+        "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
+        "summary": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios &nbsp;&nbsp; Gestión",
+        "source": "Gestión",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDFlVmlNcU9PdDBlZTJUZlIyenU0RTdxU2RvbGFNcDFIRFdzTUJYdnRwRHNNYlZpNWpEd2RHTE4tZ0hXTm04TXFvOFM4REdTWldCbWVmUGNGNzU3bmR0Q2JhLXo4ZkM3MFNYUFpvWTkyMlNIcXV5S3hUSHRCRlJWS09PRWdxdWplSld5cVNUcHY4bkhIRXNVeGxmSFliUFRrWDVWRnN4SFd6YWlZdzhzQkNRWVByMjRjTzh1djIweDNmb2R6akVpbkpaTQ?oc=5",
+        "publishedAt": "2026-10-30T07:00:00.000Z"
       },
       {
         "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
@@ -312,13 +198,6 @@
         "publishedAt": "2026-12-22T17:00:18.000Z"
       },
       {
-        "title": "Tecnología e IA en 2027: cinco tendencias que priorizarán las empresas peruanas - Serperuano",
-        "summary": "Tecnología e IA en 2027: cinco tendencias que priorizarán las empresas peruanas &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObG5yY3h6Q1BVN21paVdpWTdPbHJ4b0RsNEFUeEl6YUtzeDRZY0ZSTzJPb0dBczFFVzRpd0lyQW5pVjVibHoyZVJqVkxrS1kzM0dVRTdFaDkzd2o3elpQaHVZTUZzXzB2VGk2YVVkN0c5bExuVFZYWFJrR1V3QzlHanJHU0FuNVBJd25LQ09Mc3RhTjNiVlhZcU9oTzhxMHY3TV93TWlDdURGcm1ubTVZ?oc=5",
-        "publishedAt": "2026-12-21T21:59:00.000Z"
-      },
-      {
         "title": "Claro Perú se prepara con IA y más de 27,500 baterías para El Niño - DPL News",
         "summary": "Claro Perú se prepara con IA y más de 27,500 baterías para El Niño &nbsp;&nbsp; DPL News",
         "source": "DPL News",
@@ -359,6 +238,13 @@
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZi1oRGJaTDdvOHJrMmwwUTh2a29RREhEbVREcGluc0FBVmxuLUt0TUFkTjNzdDZHUndqYk1CUkVUS3lBUnNLR2RLUUgzRjF6dEpKX3BaazB6NXpSanNXajlHTS1odmRBQmkyUlFOY21XaVhkQTVBTmM3eVB2eHowaEw1ck9lQXA0YXlqLTdVOVp2VERCVk1DSHpiNXV6NFBjd3llQ0VqQ2JTWTdKc1lMdi1YRTJNaktHUTZkYkk4MjVGX0I2MF90SEtOVmJkTjZxdmwzTEdITlF1MS1vQ004S3p3U1JEeU9R?oc=5",
         "publishedAt": "2026-12-16T16:07:45.000Z"
+      },
+      {
+        "title": "Inteligencia artificial en Perú: ¿qué sectores tienen mayor potencial para aprovechar esta tecnología? - El Peruano",
+        "summary": "Inteligencia artificial en Perú: ¿qué sectores tienen mayor potencial para aprovechar esta tecnología? &nbsp;&nbsp; El Peruano",
+        "source": "El Peruano",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDZjSC1DV2lIUzUzbEdwTTlJM2pKSjMxVUxsOTIxVHBPTFFrTERQVFgwUWIwUUN3aE9MTEdZQTJ0YS11SFFwZ3QtVVF3S094bEpaZ1pDS3hhbFc3R3FLR2JGTUtxVXI2eUEwQVdaZDFFanZXNlhsNUItTDc1N2Q3TlhLRVcwWEhXaHhuNEhobV9OT1JUVFcwUWplalZvejVyTDViaDdKNEdiUHJIRHNqY2RYZTNjUUZvQlpZc3NnMEh2QVBsdFlZZldmTWNZcDlq?oc=5",
+        "publishedAt": "2026-12-16T10:00:00.000Z"
       }
     ],
     "tendencias": [
@@ -541,8 +427,8 @@
     {
       "id": "politica",
       "label": "Política",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "economia",
@@ -553,8 +439,8 @@
     {
       "id": "sociedad",
       "label": "Sociedad",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "negocios",
