@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T15:12:58.577Z",
+  "generatedAt": "2026-12-24T20:55:56.847Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -43,6 +43,13 @@
         "publishedAt": "2026-11-04T08:00:00.000Z"
       },
       {
+        "title": "🔵⚪ Luis Dyer rechazó las versiones sobre una posible crisis ministerial y aseguró que el equipo de Gobierno se mantiene firme bajo el liderazgo de Keiko Fujimori y Luis Galarreta.",
+        "summary": "🔵⚪ Luis Dyer rechazó las versiones sobre una posible crisis ministerial y aseguró que el equipo de Gobierno se mantiene firme bajo el liderazgo de Keiko Fujimori y Luis Galarreta. “El gabinete está sólido”, afirmó, al descartar también que vaya a asumir la P &nbsp;&nbsp; Instagram",
+        "source": "Instagram",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WRVAyVVc1LUJBa2hoamN4Xy1YREhGaXE1Sk9QRm9VeEx3b0s3eVNoOVFQeG5TRU1ERVZFbk9IRWtGOUliMjVZeWZOeC1tWm4tUUE?oc=5",
+        "publishedAt": "2026-11-04T08:00:00.000Z"
+      },
+      {
         "title": "Keiko Fujimori evalúa sacar a Galarreta de la PCM - La República",
         "summary": "Keiko Fujimori evalúa sacar a Galarreta de la PCM &nbsp;&nbsp; La República",
         "source": "La República",
@@ -62,16 +69,30 @@
         "source": "tvperu.gob.pe",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMjBqTVNtWWc0RlBQaXF0NWdDWlNPY1V1QnJoNkc0R0JJS2VkS3NrTFgxdmZ0dEhmLWhPYkJXalpJX3dJOG43eVB2ZDBkZm03clplYUVnY3RROWJjWThyVEdDcHd5NnZQWl95alcyWU00VjZqSFNaRnJLMXJJcVczenMycTcxd1V3T0NidzROLW9iczhid25RNVJlS0UwOEQyV2owaFVEbVRVRUtRaVloRlQ1Z2RaY0UwVkNuYXl2VDZ1aEFJY3Nyd2VyS094UQ?oc=5",
         "publishedAt": "2026-09-29T21:13:05.000Z"
-      },
-      {
-        "title": "Luis Galarreta amenaza al Congreso: “Ojalá recapaciten, porque hasta ahora hemos mantenido paciencia y actitud republicana” - Infobae",
-        "summary": "Luis Galarreta amenaza al Congreso: “Ojalá recapaciten, porque hasta ahora hemos mantenido paciencia y actitud republicana” &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX0hKaW5YdzRsejZCbkU2cENkajZQRGQxZ0x2cjF3ZFc2Y3dqbkhkMjU3TjBFSHFLZG5Fc1E2ZjJNd0pfSjRKT2s4UFY1cGdrRWx5ZExCOUZuYjZjYzRIZl9LbHM1Z19ldU1jNHJSZXc0bU94MHdOYzVsclY3QmtMYk84bF9tZm41eG1PYVhwY3B0ZFhqQ1QtNlRMSW9RLUEyc0E0N1hUWUtBZ1dWUFhHVmJYX3FEUlVpdUNvZlpZZF81MlhKYzA4RnZLYXV0SUpJWFpVQVk0aWlEdVNlRkxrZVFQWUMtNzTSAYICQVVfeXFMUDBVeV9hSzg0Mm1sS2JZQzcwdW5OelJaMmtEY2tDNDRvajdSbDRvS2NRSTI1X3k3am8xTzlSMEp4Ui14RHhFa2JqZF9DVnFsSzhrWkFPM050Tm9qa2RHY2VrM0Y5ZGpVeUtOaHJLMXFLNjNMVklkMThkZ05iaHRhUGFzTU1GUWFyTDRWbHQ4Y0xxdmtuQjd0anhPMGhLQ3pQdHl2ODBJVjNkY05PRHZPLW1veEdGTFFMX2dXT29faURHT0hYRnp2bExMRXZmVGQxQnJ2Z3VUZUFjUTZRSnNVM3BmOC03X0hnOTlHQ2ppR3VQSEJrQUY4Q2ltU2JXcF91b1FB?oc=5",
-        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Peruanos recibirán bono FEN de S/200 también a través de Interbank, banco que fue amenazado con ciberataque - Infobae",
+        "summary": "Peruanos recibirán bono FEN de S/200 también a través de Interbank, banco que fue amenazado con ciberataque &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOHhlN1paZWI4aHp3NUlHZF9oek8yNXAyV0lSem1ieG52clV0MjdIempESWJxdHM1d3VCcnR2YjNHU1lGMGVKcGFhOWV5TmpnVFZZeFNCTGhfWmxsN0lhaTZEUGlQcV9vUF9SbXJVVWZ4S05vMjVqVWYzeEhOZjhIMVRuTXg5MFYzQ1ZIYWhQclFibml6V0hiRnBiV3d3T1g5UDN2NUw1ZHNLQW5YbHJ4UkZrR1dIdFIyelVDalNNT05GMTN4blZqWmtFbGtvbUJBMHdLdkJlb21DeFZlZlRF0gH6AUFVX3lxTE1ZV2VLaS1SeVJmaVI4dzRGSmEzN0FXNzJKZUdTd3JCaFB2akduaVhGc3AtbjViOWxxYUkwbzJSNnh1OE5zdUJWRVVIdGZFSnRkeHZnSU9FUERJcVRIVVpWZDZTaEdZOEFyYTZTODlXcFNGMjVyelNuWVBGdGMwTFZZRGJFbWxpYW1vY0t2eGxzZXhUUjd5ZUdDWW8wV1hGeHJGWDlCTmV1VmRkaFBvQVhmenh4YzctTnlVNk1QSnV1c1RlQUNqNUhXWHhJUlh6czBRMlFjQi1DQmZ6WXBmaW11NTR5alBGSjQxajVLTHlJVHFJMEpOajB5a3c?oc=5",
+        "publishedAt": "2026-12-24T18:59:00.000Z"
+      },
+      {
+        "title": "Precio del dólar cerca de S/3,50 hoy en Perú: Así abrió el tipo de cambio este 24 de diciembre - Infobae",
+        "summary": "Precio del dólar cerca de S/3,50 hoy en Perú: Así abrió el tipo de cambio este 24 de diciembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOczJ2QklsalVuSEZPQTN6NmtRbUEwc2FFbTVMNFpUczZkT3JyVzQ4OG8wNWpwanBpdnNYMy1ERXJnWk90RzFHLW9hbDBZUDZoRXVWaU9ySUl0cFd1S1dadmlhQTRyNFlwbGFCdWxwM0ltcEVsc01UOEhPREVMZEUyQTRKa0d3OFY3X2w3VUJFcTk3R0xDTS1SWi03b3FWVExWTG5kZU9yY20tT1RJYi1TNHJR0gHMAUFVX3lxTE1xaDF3VEQya1htbHNrSl83dWRhS1NWTGhIT2tSVFF1ZlBmNlJ1ZWstNm1IRmpQcUxreUZrZndxOXVmdXIwUnF1aWtsYm9kOERXMUxQTFJuVzRxeE9tWjFmNHluS1NoWmtwQ0F1NTJSdkxUXzJFUUs0UXUtQnhLVWdIa0tMTjdybE1OaEVVTGtoVlFvTkpEZjJHT210a0oxRm1aSi1uLUUxWEQ0UDFlSEhRUkQyWHdXckwwWG5NZS1SUzQ1M0pWa3Z1ME1xeg?oc=5",
+        "publishedAt": "2026-12-24T14:50:00.000Z"
+      },
+      {
+        "title": "Cronograma de pagos del Banco de la Nación para todo 2027: Las fechas de sueldos y pensiones - Infobae",
+        "summary": "Cronograma de pagos del Banco de la Nación para todo 2027: Las fechas de sueldos y pensiones &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZHp2ZEJvNlNlbVhZUXJtdlFGWEhtNEZmNUdaaHhNRjkzZWwxcW9MVXJxWkxNSUVuY3RxOU9KaEJPVWlnZjN0d0hORWxhOU9uemVKZ19GdXdGa3ZCZWVWb2tITG1KSHBpMm1rSWxsUEJjZnpCaTRkWlpCdGZkckdyLXdCNTB5RExNS2pTNmVMc1UzMTQtUXZSb2Z1QlNMbEVwRDhEYUk3ckdrVVJEcC1lQkFhMGFzVW5BX0MydWFjWFYzczFaUWxLUzREN19oRk10Zzlv0gHuAUFVX3lxTFBEOEM4aVhZMTJmLVFXVjUzNC1YeUQxN2Q4SnVxejZjZk9KZHZ6Vy1MMlZJeHpIUEw1V0IwM05wR2RvZTFuQWpOV0FTZVBPZ2tqX3dkWXhPNXA0NzlRX0tBYkNQTnp6cjRiT1k4Nmt4ZEEzUnRMWHhfQzBFa0ZxaEl1ZmVRLXg5UTVUQkp6bU9xajRTRDFGVWRPRzVuaUFTTWNOUmNFLVZBNFZuVjJUYnd3alpOTlNrQkl6NldpZUVGQWF2T3ctXzc5WTF5V0FWSkF1Q3JkVk1RU3dVM0xQSHhtNFFjdEVRSmVqNVY2Tmc?oc=5",
+        "publishedAt": "2026-12-24T14:27:00.000Z"
+      },
       {
         "title": "Emergencia eléctrica en Perú: La demanda crece en Perú y eleva los riesgos para las empresas - Infobae",
         "summary": "Emergencia eléctrica en Perú: La demanda crece en Perú y eleva los riesgos para las empresas &nbsp;&nbsp; Infobae",
@@ -85,13 +106,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeTFadnpSWnJ0dVRfZ1ZhT2k3WUJZLUQyMlo1MlJQeEhDN2dWMUdDQmJXWlBieWV5ZGkyTEFCVjRsbGd6RDNsLUlBYy13UlZxUGRhVTVHVVo1ZFp6RlFfbmFUNGRQdGR5ODc5Z0ZRRldrMUJzcGszU2t5dFJGZnVIRS1vY3NTNFVhbV9fQlUxM1NfaEJBYjE4LVhCQUZ0ajAxX2N4eWRXVlFLemgwMDR1dFZpYXVvT3NkV01kbkhsNUpBTk1SWWszZ29mNVdiX3hTQWs1eHF0S0QtSXo4REtHZ29SY0E5RlNK0gGDAkFVX3lxTE94SGJTRk82UjRveGZLVlZBTS1LdV9QQlF5V1NHa2l2VnAzakZQc1dYQkZtV3cxSVd1c3lwel9wNXVLd21nU1JVWFhtMnVKM0FJVEwyYjBadEpaaTNMcUIzNTBsMnRaeUljQWpTTVJYQUxtR1NNVTc2UFNTc2dxQm40Rjlnd1NrYVlxdnNoODNQNkE3STlKR2xGeEhmUTV0NTJSQXhuMlZmb2lJekwyakJOalVYeHNnOXdqVWxfWGtrOVBkaEhTaXVrUjAtcnZ5Q1paS3hzSlNhNUpYSmpEQmZtemFVMTQyQlg3TVRScFNLd01pbHhOQXZvdVFEQ0ZDaGw2Q0E?oc=5",
         "publishedAt": "2026-12-23T19:56:00.000Z"
-      },
-      {
-        "title": "Precio del dólar se acerca a los S/3,50 hoy en Perú: Así cerró el tipo de cambio este 23 de diciembre - Infobae",
-        "summary": "Precio del dólar se acerca a los S/3,50 hoy en Perú: Así cerró el tipo de cambio este 23 de diciembre &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOczJ2QklsalVuSEZPQTN6NmtRbUEwc2FFbTVMNFpUczZkT3JyVzQ4OG8wNWpwanBpdnNYMy1ERXJnWk90RzFHLW9hbDBZUDZoRXVWaU9ySUl0cFd1S1dadmlhQTRyNFlwbGFCdWxwM0ltcEVsc01UOEhPREVMZEUyQTRKa0d3OFY3X2w3VUJFcTk3R0xDTS1SWi03b3FWVExWTG5kZU9yY20tT1RJYi1TNHJR0gHMAUFVX3lxTE1xaDF3VEQya1htbHNrSl83dWRhS1NWTGhIT2tSVFF1ZlBmNlJ1ZWstNm1IRmpQcUxreUZrZndxOXVmdXIwUnF1aWtsYm9kOERXMUxQTFJuVzRxeE9tWjFmNHluS1NoWmtwQ0F1NTJSdkxUXzJFUUs0UXUtQnhLVWdIa0tMTjdybE1OaEVVTGtoVlFvTkpEZjJHT210a0oxRm1aSi1uLUUxWEQ0UDFlSEhRUkQyWHdXckwwWG5NZS1SUzQ1M0pWa3Z1ME1xeg?oc=5",
-        "publishedAt": "2026-12-23T19:07:00.000Z"
       },
       {
         "title": "BCRP subiría su tasa clave una vez más: ¿la economía peruana se sobrecalienta? - Gestión",
@@ -113,20 +127,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQejVfTG9sRFlXZk8tMGNCbEUtX2ZKdVYyOXA5a2VGd254czV2SUxVT0p0SDAxSnpwbGxzR3UxUjR0bDZidGhnX1pId2RnSUJaNXJ6RGdzNVpNcGdyS21kZVMzX0pJRjNON2xKSElnMG10NEpydmpUSGl5TFh1SVFrQ05aZ0wteWdMbjZpVXFzWVNIdUppZk84UHhObnRDQk1sNllmdjlVT2VpSVJ3SVVqQ1dlcU9STUtrMDJmMU1UemdsaHZZQWV0SWkzVkFpQdIB6AFBVV95cUxOWGtVNXQxeEZOSXlENTJxeWdqbmhaVXVzQ3ZPbzZ4ZUhTMUpXNll0dGlkQ29rdEMyNkNhUlBUNk9qdGFXUWFlZUpsTUlJa3BDVkgxRUZObk5nd2Y3U3VOdmxoUHVYX3I4RGhoOE9KaHRhVTduOTZvWWFpRFJ0bmpQTXVlb0ExcmpvbHpzeFZ1c3hjUlJyUUI5aFQ2cGdOU1pYbDZQQmdBM1F3ZDJSQUhHb3ItVlFiV0gxanh4aUlaOVZ2aDJTSEhVUFpuekk5SFhNckh3cmc0emJJeDkwTC1PbHdyQ2JueFBm?oc=5",
         "publishedAt": "2026-12-23T14:49:00.000Z"
-      },
-      {
-        "title": "Pensión 65 cambia de directora ejecutiva mientras peruanos esperan link del bono de S/200 - Infobae",
-        "summary": "Pensión 65 cambia de directora ejecutiva mientras peruanos esperan link del bono de S/200 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYVpZQXVJVmEzRkZkaTluU3MtcWFJVGpMWEFDZDdvNlJqa1VjcnVvOWFLUHRzVkJmVTk0OUc1QUZDVnd0eVBOUFZPNW82aDd3ME9ma045MHcwMUpNZ1RWLURfVlkydFZmb1JUME5pVE9LUUNZWFFuekdxbV9ON1AwbGM1TlN6S2ROTEdNQlNFYVpuRnd0dzVHamprbVBmNTYzWGVHWEZXdlZFVUl5dEJKU05uNXM5YjFpcUFMRU1WUHo3QWVUbXloRNIB4wFBVV95cUxONnNUUWRpSFZ2UnFEOUpTc3BzRkgzUktsZ0lqYTlraXRzeVBDbEwxeXVMakJxbDBBT3BzY2pUUlk4cEFFNENBcUI5a2JuTTJVWnBMdDFQc19hRnlnQVJYRllZR25renVpWXRSd3ZZOUMxME1OMVR5NXFmZW43TFlFdU5IQ0tiX2dzZnhRVzI2VTFNd3A5R0Z6MFZVMjY0NzdxcnJZVmpQWFlmT0NrSDFIRXl1TWNLamJmdU9wR0p5R1VWS3F6X0lDWUNURVdNSVVFcDBLbGloR0l1VUJFaDFjOVdSSQ?oc=5",
-        "publishedAt": "2026-12-23T12:16:00.000Z"
-      },
-      {
-        "title": "Perú cerrará 2026 con un récord exportador apoyado en el oro y el cobre, pero El Niño y la precariedad laboral amenazan 2027 - Infobae",
-        "summary": "Perú cerrará 2026 con un récord exportador apoyado en el oro y el cobre, pero El Niño y la precariedad laboral amenazan 2027 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNEJwYWVYMTNDYmtxVjBNanlzbkxCc05YVWNWRVZjcXhxSTlRclJWWjBwbkp4dXd0b19VTWE1SHlfM0g0bjJnUGpMYjZNM0xyQTJoaE9vZTRiTzJwU3lZbUJjUlJJTHBiVUQtdjRsOEpMZ01JcEM3QXI1cHN2R2xVdzJ3SUJOcUNyV1g2LXZQdlI1X0VocFVrbkJSMkUxd25hODNZRWE2akJDODhMVi1ESTBDazNFUkhydk1DTFhDZGkyVmVOVE9vNjJpTG1ibnoxRW1HNGtxdzVMQmlfODNRY2RVUXJZeVlkNm1DdEFKZElTQ3FSN2dN0gGSAkFVX3lxTE80WE9zVm1WNHU1NUhsdU1fRlJsVG9SdjdqWWNwU3lEOUlUTDMxVng2Vkc3VmZZZlo5RW41Y0o2bTN5TloxQWd2U3ptNWlybUJBWWIwbGFyMk4tdG5tNm04N19lY0FWUmZlaGFFdmFyQ29mak45R2duZmFuZDJFUFZkVkdzSGxwUlBDbmtpMF8yTlAwNjNjV1FhVlZYeWZ6VWljTjV3WVRHVjctWXBZcTd6M3oyRjczR2UwRnBVOUp3aGRLSGM3d0FJeC1FeDhsZFFFekNHM1JCMWdrVDQ1X2xjUEllcmpBU3ZBSFVDcm9URFVxa1gxOXdlS28yc21WVDk1TXktVmdEUHZqNG1DaVFFLVE?oc=5",
-        "publishedAt": "2026-12-23T11:57:00.000Z"
       }
     ],
     "sociedad": [
@@ -143,13 +143,6 @@
         "source": "Rebelión",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SGNzYVdJem8zWmg0VURrS3BjTUVxTGZkNGVtMHVsbXM1MGIzeUxlOXlRU2daMDg0NHhVYkpKSEh4TDVYbzA4VWxWeGhPODJOUHROaHVpdmVOQ2cyLVpJa2Y3eDhtdE5s?oc=5",
         "publishedAt": "2026-12-08T08:00:00.000Z"
-      },
-      {
-        "title": "México alcanza récord en progreso social, pero cae en educación, salud y seguridad - La Prensa - El Sol de México",
-        "summary": "México alcanza récord en progreso social, pero cae en educación, salud y seguridad - La Prensa &nbsp;&nbsp; El Sol de México",
-        "source": "El Sol de México",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaWlUbVhoWVFDWE9OT1pYd1VKa2Rnam15SGJHMkVWTE5sVFVibFZZMWhkVjJTRzYxR0tVZkxCRUVwTDI1UllCYzhtRTlTQTdWaVpBdWtJT2tmR192bzJXaDc4Vkl1ejIyc1hnSkhwMUJCRi1mWnE1cERoaE5NR0JiRWV6RV9uYXpSRjFJQTRVa01kN2dIcjBvLVJtY1FrYlhOM3pVMlRLZkV6LUdmc0hyRGlwWkgwZDRRRFNsb29neUZ0cHc?oc=5",
-        "publishedAt": "2026-12-02T08:00:00.000Z"
       },
       {
         "title": "Gobierno dispone que municipios hagan seguimiento e identifiquen a menores de 17 años sin acceso a salud y educación - Infobae",
@@ -180,11 +173,18 @@
         "publishedAt": "2026-11-21T08:00:00.000Z"
       },
       {
-        "title": "Keiko Fujimori agradece invitación de Nayib Bukele y destaca agenda sobre seguridad, salud y educación - El Comercio Perú",
-        "summary": "Keiko Fujimori agradece invitación de Nayib Bukele y destaca agenda sobre seguridad, salud y educación &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOUdqY3h2WlZWdWJ0TXc5d2JveHZDOFF4SjRGclA5YUJBcmp4c3l4WkRkMUF5TlFCOG5UUWJPOHN4RXdGdEZVSWJiWjJSRXdxVUZzdVZLSVRrV2NwVmN2UkQ5X091eXFGam44TTZ0WmNmazJFVWJaODItWDVBMWdnNG9xZjJqQ2NrTDZHQzVrMnoxVks4NU1lOWYtX1N0SFBraW96WEJIb0Nxb1ZqMUREZnRFVER1b3NiZDI1WWcyemNRRmZvSEtpWFNnMEFCYkpGUnVXOXRzV2szSTNwQmNlRUhFNNIB9wFBVV95cUxQSUpjZ3A3XzB1Q01jcFo4NGViaEl5WnVadkpTZE1DRUNmMHQ3NGV1WlY5eEpDak05R3o4YjhiSmdwNXd3LVNJQmljVkZxa0hRM3BvcUN2SnBCYk9vYzhNZEUzckpxMkVpYWZTU1d0bUdJbVFZbEsyQnF3TUtaMTd2U29rcEwxWUVPSldCOTEtb0c2T1Q0Wll2OUhuN3ZNYy1MMFZNTUVUTEZRd3BkUzc3NlhqSDV1bHFOd082ZGl4ZjNQODY2T1RtSjZjZndra2pWWFllR2xDMTlTWlQ0UDFFQ05XZDAwSTkxcDRpbVVKRVFvZmViYTlB?oc=5",
-        "publishedAt": "2026-11-01T07:00:00.000Z"
+        "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
+        "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
+        "publishedAt": "2026-10-02T07:00:00.000Z"
+      },
+      {
+        "title": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? - Infobae",
+        "summary": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
+        "publishedAt": "2026-09-21T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -217,9 +217,9 @@
         "publishedAt": "2026-10-13T07:00:00.000Z"
       },
       {
-        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - latinanoticias.pe",
-        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; latinanoticias.pe",
-        "source": "latinanoticias.pe",
+        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - Latina Noticias",
+        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; Latina Noticias",
+        "source": "Latina Noticias",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFJjYzhEVGVBdGJDdUdsaGMwa2FmT3RNeDdyanh2UVI5VG5Scko0ay0weGFwY1FnZGpPOGxOYTk5UXRFWHd2ZnRjWmJYOHRBTUdSWjd4TFdZenI4Nkd0ZEYtSW9yM3F3Vi1rRDV5MXZydW1nb2FnTVBac0lqWWRQbkFCX0RXUkczcFNoamtfWXFRVndkWDUwUDFQOHRVUWdDNVJTNGlwb1RSNDR0VUd6d29ScHh3R25MNEZraHl4alUzb0dXVFpxaXNGMThCV2dlQVh2WWpyY0FVbU9wb2c?oc=5",
         "publishedAt": "2026-10-13T07:00:00.000Z"
       },
@@ -305,6 +305,13 @@
     ],
     "ia": [
       {
+        "title": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian - Serperuano",
+        "summary": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVXFHWVhFem52R0ZmdHB2WURBOTVaNVBPZWZBYVF2RHpxamdyZnpOWVBPLTZnYWgzVk1nWGZBM203S2lnM056U1dwTk83UTk5Z01Rc01WZGIzME54enJrRy01bm1TYnNDdEttRlpMTzdkdC1rMWFTUnZOVTJFRE15SlIzVGpUYnp1ei0wcmpYRmJQUy1SZDNiT3pMNG5INUF6OWNtRm14REhFQVd6WmVaT3FZRzBIUVNKclpJUkZ4a1hTU1VrU3RBNXhNQXg5SlRaaWpPYWx6V0lFLWVOdmFPcVVR?oc=5",
+        "publishedAt": "2026-12-24T14:20:58.000Z"
+      },
+      {
         "title": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 - El Peruano",
         "summary": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 &nbsp;&nbsp; El Peruano",
         "source": "El Peruano",
@@ -317,13 +324,6 @@
         "source": "RPP Noticias",
         "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeEMya2pBNmZlVk1FdDJrVUJ5M0lJTlM2VWFzNGxQcEszZzJ5ZXU4Ukp4MGJXWVBBT1VHalZBU21hcmgzbWdVbUgxaE1Nb1JacFVoNU1jd29IQW9fQXNGdXh0Rms0ZE5aSUdaRWxTOFBoVXVGSHZmVFlIT1ZpX0tucFRscU1wMlpLTEs1ME1BWEtYSjNEVHBKeGVTMGtldGdrZUJNeFVFbWJLWTN2SUgwTktLUFA1SWRFWTZMQVhmdnd3YUpseFYySGFmaVVMWHpsdTA4b1AyYU14bG93RUo4R2hiZmVXN3lzMGVwY0xqbzlHOEJzcnpoZVJZa29SNC1TTHBaY3ZEQk41eXc?oc=5",
         "publishedAt": "2026-12-22T17:00:18.000Z"
-      },
-      {
-        "title": "Tecnología e IA en 2027: cinco tendencias que priorizarán las empresas peruanas - Serperuano",
-        "summary": "Tecnología e IA en 2027: cinco tendencias que priorizarán las empresas peruanas &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObG5yY3h6Q1BVN21paVdpWTdPbHJ4b0RsNEFUeEl6YUtzeDRZY0ZSTzJPb0dBczFFVzRpd0lyQW5pVjVibHoyZVJqVkxrS1kzM0dVRTdFaDkzd2o3elpQaHVZTUZzXzB2VGk2YVVkN0c5bExuVFZYWFJrR1V3QzlHanJHU0FuNVBJd25LQ09Mc3RhTjNiVlhZcU9oTzhxMHY3TV93TWlDdURGcm1ubTVZ?oc=5",
-        "publishedAt": "2026-12-21T21:59:00.000Z"
       },
       {
         "title": "Claro Perú se prepara con IA y más de 27,500 baterías para El Niño - DPL News",
@@ -370,6 +370,13 @@
         "publishedAt": "2026-12-24T00:19:00.000Z"
       },
       {
+        "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
+        "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
+        "source": "Gastrolab",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BGSE1CV1hzTHhVVUE1bFlheThWekJzSnlVZ05SUDRTdXhNOU9UZ3lKaHJ4XzRIREczX090eUhqUlRPYmhTcHZmVjd6Ung0V0V3VEpuckJYdkNsY2xadGhzWG9UWHFZMDJROFRTWnVWVVVOY1pWMzFGdkFpWDhXcXhhbmdLbmlEMS1peHdjbEhFd2Y3YjhfazVUNDlaU2c2dHZyNGVXdkZuUkIyU1lEdU42Q2o1TXpuUXZWazE3Tk0tQQ?oc=5",
+        "publishedAt": "2026-10-26T07:00:00.000Z"
+      },
+      {
         "title": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? - Perú 21",
         "summary": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? &nbsp;&nbsp; Perú 21",
         "source": "Perú 21",
@@ -410,13 +417,6 @@
         "source": "El Comercio Perú",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTlFMnQ1b1pJM1dEbTJaWnpNVGZ0T1g4SWpXZ25rWHBsN1hTdmRVTUVfdG9mQXhQOFZZU3F6X3BkQzRXMnFaejgzcmgzdDZZOFk1VEhBZzJsTmQxS3k3aDRBeHRLRnZBTzR0WFU0cjhNal9QUHVoNHY3czFrNGlxN1NpckM1bGVpSFJfVVdNTlp6YnJsRUxURVh2UXZValZzcEJqSkxxSGI4MjdUN3lFNFg0QzlFUmVWc0lCN3A2VzgyN0d6UXZwSG5Bc0xPejhQYkgycDZlblczUlhzekRGTmVEVDFxU2fSAfsBQVVfeXFMT1BhMjJ1RDBTRjF4WnRMdGxmYm90ZUVBWlVLMVRtVDFvc2tkOTdrbUM0UG54OWNMbHJJTmZ2ZHBHZmVmek1EMkVNeFhaZnJtOEZQdlNVME16WW5KbnJvOFBoUzhOU0tzX0Z3WFN1UG5POEFzZ1ppdGEwcE9ZQ21mYWk5RjA5anNPR0RuSk5sZzFHdmNUdlV1V2VGS2Z3UHpSb21TTDZNRU9KRy03cDd1bGFfbWxQWmRsZTQxX2d5LXJVTzAzRmt2N0xQME9sdkdKNVBhbXVMdGRwMUpTZlZfZXVSdEpvVG1LQ1BtMExkdGtLOHZQeWhGV2dVU0E?oc=5",
         "publishedAt": "2026-09-12T07:00:00.000Z"
-      },
-      {
-        "title": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar - La República",
-        "summary": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
-        "publishedAt": "2026-09-10T07:00:00.000Z"
       }
     ],
     "farandula": [
