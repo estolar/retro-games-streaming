@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T07:05:44.557Z",
+  "generatedAt": "2026-12-24T15:12:58.577Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -50,13 +50,6 @@
         "publishedAt": "2026-10-27T07:00:00.000Z"
       },
       {
-        "title": "Ahora Nación cuestiona a Fujimori por respaldar al ministro Astudillo: \"Debe rectificarse y pedir respeto para el Congreso\" - La República",
-        "summary": "Ahora Nación cuestiona a Fujimori por respaldar al ministro Astudillo: \"Debe rectificarse y pedir respeto para el Congreso\" &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQem5Lc2FiS2djUWdBUGlaWDgxdEZfeHRkcTNXZkV5S2djU095X2ExSHltZ0pzaHJUVWRoTDdFRTBEYk1zZnRMbkJObWh4cDF2NDJKTEY5ME1GdHpiTzBoeEN3dXpudkIxZ2dsWmVwRVgzdGNPVUQ1MkxHemowaXQ5NHRCeWlMbXFyYUpjOVVjMzcwbTRQaWZoVEtEV2lZcWhZUldzWDFHQ09lbVR5eUZZQ2ZQV1daVFdER3R6MmxtaEw5TFNWWnl2SWRKZ2gybjBmZVJpU0xqMTlzVlljQ0xWNFYxMERzVGxzclFNOFR5R285dHdNcWZ2Zy1adG1lYnNNaUNPUmN30gGLAkFVX3lxTFB2LXprR1FaVUdoZkE4NUg1QkY5dFgwNGl2enhEZHJfam5IRkY1WFAzQ3FPOE9lenlnX3pWTGk0V1ZSd3R2SFVNWDNBMENoRkw1NXc2Nzl2SXMyd3FmR0N0MmxHY1ZmSk51QzJGY2hUM2FtaUJmUnRYaU9UVi1sMXpQMGp6MEdwTWZrTElMSC11a0lpc1hsazlETjlfSHBaMFI5T0V5eVlZSFg1bVh1enFhdUtDcUwwd1ZGUmhBZXAwWURiZU1QRHJyV2Nad1BzOU5zWGJpNmtuR1ZiQkRHSVJjc1JKN2RTTjY0Z0ZNTnVFV0FhLUFHTEFMa2JWOVhsamZjbVUwZklpRVFWVQ?oc=5",
-        "publishedAt": "2026-10-12T07:00:00.000Z"
-      },
-      {
         "title": "Keiko Fujimori advierte al Congreso ante posible negación de facultades: \"Están poniendo a prueba nuestra paciencia\" - La República",
         "summary": "Keiko Fujimori advierte al Congreso ante posible negación de facultades: \"Están poniendo a prueba nuestra paciencia\" &nbsp;&nbsp; La República",
         "source": "La República",
@@ -69,9 +62,23 @@
         "source": "tvperu.gob.pe",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMjBqTVNtWWc0RlBQaXF0NWdDWlNPY1V1QnJoNkc0R0JJS2VkS3NrTFgxdmZ0dEhmLWhPYkJXalpJX3dJOG43eVB2ZDBkZm03clplYUVnY3RROWJjWThyVEdDcHd5NnZQWl95alcyWU00VjZqSFNaRnJLMXJJcVczenMycTcxd1V3T0NidzROLW9iczhid25RNVJlS0UwOEQyV2owaFVEbVRVRUtRaVloRlQ1Z2RaY0UwVkNuYXl2VDZ1aEFJY3Nyd2VyS094UQ?oc=5",
         "publishedAt": "2026-09-29T21:13:05.000Z"
+      },
+      {
+        "title": "Luis Galarreta amenaza al Congreso: “Ojalá recapaciten, porque hasta ahora hemos mantenido paciencia y actitud republicana” - Infobae",
+        "summary": "Luis Galarreta amenaza al Congreso: “Ojalá recapaciten, porque hasta ahora hemos mantenido paciencia y actitud republicana” &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX0hKaW5YdzRsejZCbkU2cENkajZQRGQxZ0x2cjF3ZFc2Y3dqbkhkMjU3TjBFSHFLZG5Fc1E2ZjJNd0pfSjRKT2s4UFY1cGdrRWx5ZExCOUZuYjZjYzRIZl9LbHM1Z19ldU1jNHJSZXc0bU94MHdOYzVsclY3QmtMYk84bF9tZm41eG1PYVhwY3B0ZFhqQ1QtNlRMSW9RLUEyc0E0N1hUWUtBZ1dWUFhHVmJYX3FEUlVpdUNvZlpZZF81MlhKYzA4RnZLYXV0SUpJWFpVQVk0aWlEdVNlRkxrZVFQWUMtNzTSAYICQVVfeXFMUDBVeV9hSzg0Mm1sS2JZQzcwdW5OelJaMmtEY2tDNDRvajdSbDRvS2NRSTI1X3k3am8xTzlSMEp4Ui14RHhFa2JqZF9DVnFsSzhrWkFPM050Tm9qa2RHY2VrM0Y5ZGpVeUtOaHJLMXFLNjNMVklkMThkZ05iaHRhUGFzTU1GUWFyTDRWbHQ4Y0xxdmtuQjd0anhPMGhLQ3pQdHl2ODBJVjNkY05PRHZPLW1veEdGTFFMX2dXT29faURHT0hYRnp2bExMRXZmVGQxQnJ2Z3VUZUFjUTZRSnNVM3BmOC03X0hnOTlHQ2ppR3VQSEJrQUY4Q2ltU2JXcF91b1FB?oc=5",
+        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Emergencia eléctrica en Perú: La demanda crece en Perú y eleva los riesgos para las empresas - Infobae",
+        "summary": "Emergencia eléctrica en Perú: La demanda crece en Perú y eleva los riesgos para las empresas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOTBiZDB4cHgxXzZaUjcyOUFxbWFieFFiSDFIR3Nsd1JlZEhPNnlFdjBFdVRyM2RSTDJwUXFZT2cyazlRdThIRmhjZ3pXZlI1Y1RnbHhMdjhGdE5iMkZJMVVTYmo0aVZQdjRwZThQckl1SXkxMG5mcjJadmFHTFIxVFJDems4RmRJYTlIa3ZaNUlfbmlpdkFubnNPU1F4WDFLc0VjYldKdHFyVWl0NHljWDN0Z1ZseG44MkFMelVLTURoRWYyZ0Z5a0xFR1nSAecBQVVfeXFMTk51R2U3Q3VpRmZ2Y2lodmdFcE1iZ0xYOHdrS1ZmOGNETndjZjNRM3VDZS0wcF96TXk3RDdGUzZMWVphbDk5UkJqSW9mNFR0bGdMb3F4c2c0UVBHTjlnckxVdHVIa1VBQ0VEY0Q4WG1IOGRfUzh2N0xEdEZteU55WlFjSV93Yzg4d1cxNXBiNjA5RTFwSUIxZUtmV210R1pfWnBZa0ltUWxiRndCM1ZyeTg2bWdseWVqSnZleHZ4VEFVLXJ3R0VRMHJmNkx5QjNoZmRGQlZsbWhNdTVtQ2NNd2xhRnN4X19z?oc=5",
+        "publishedAt": "2026-12-24T11:32:00.000Z"
+      },
       {
         "title": "Sociedad Peruana de Energías Renovables: “La emergencia revela los retrasos en inversión y planificación eléctrica” - Infobae",
         "summary": "Sociedad Peruana de Energías Renovables: “La emergencia revela los retrasos en inversión y planificación eléctrica” &nbsp;&nbsp; Infobae",
@@ -99,13 +106,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGtHeDNna1JraXVZUjlVaFFnVTQ2cVhIUkdTNDNKN3RsbXRZc2tlQk1rckVDY0h5aHprWlJWU3dvZnNvWDBKeERURGFCUW5KYlFSRjRwcWJ4cFM2aGcyVWE4M3Z4MGlqRHJsREVzQUdjOXV3WDBKT0VuRFZwRmV4dDlXbTJKN1A5TnMtblZsTUU1LVZ6Y3d2RGFyT0NYUTB1aXFxWVpSZ1ZJRnVoQkpBd2gzMXhNTk9nZUVmWWpNeEV3RTZIb1NxWXdR0gHkAUFVX3lxTE1ZRFRpWVRKVU95MFNqa3dnZWVlb1I0NktPRlVIdEEtYmRFUDY0YV9pNWpLU1NieXBHYWgxZUtiVWdLd1pfd1p4LVZERzd2ZHlaYUdVR213WFF2aWhXY21FTjJtOEdLbkhzSWlTUm0ySFFBX1ZNMzFGc0JLbG9DZXNfcGVvX283Q3FFaGwxZk5sSDJEQ2pMT191VGJ1SmVHVng1NmdMa0F2R2pCXzllNGt3NFQyRkZMY3ZiQnBRMWVvdWZQWmlKRXZwNnhoOU9GSjExRWstNDNXWFNxblVTQUswdnNxdg?oc=5",
         "publishedAt": "2026-12-23T16:44:00.000Z"
-      },
-      {
-        "title": "IPE: El Perú crecería 3% en 2026 y la pobreza se estancaría por El Niño e inflación - Serperuano",
-        "summary": "IPE: El Perú crecería 3% en 2026 y la pobreza se estancaría por El Niño e inflación &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNC1xUVJkcC1wb2kySDlpUUpBaXlHNnNoS25BM3pvOUFrQ1VKOXZtcEhRRTZPSjJXTUVwNUMxRkdHTTBzUExBZi1GNkZFTGdIdGV2ZDd1d2JaWENiTW9yT2haWVF3MDNIcTlaUXhGQ1lULWxpTXZBaGs2c081NkZBVTc0SENjZU5kQkRJM2pUMkV4cmQxVmZUMl94allqa01rZ1V0TFI2UjVIQ3BwTlVvdU5wNA?oc=5",
-        "publishedAt": "2026-12-23T15:53:34.000Z"
       },
       {
         "title": "COES: “No existe la posibilidad de racionamiento eléctrico durante el fenómeno El Niño en Perú” - Infobae",
@@ -196,13 +196,6 @@
         "publishedAt": "2026-12-17T01:48:41.000Z"
       },
       {
-        "title": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas - Business Empresarial",
-        "summary": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas &nbsp;&nbsp; Business Empresarial",
-        "source": "Business Empresarial",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTZYN0VSSFNlOXpOUHB1VGpEZ3FXd1B5NDlJRUlxYWpwT3Rpd0Q2dEJHTGhLa2JLZExjVmVfWWdyV3c0N0ZncWJzVmM2LUVPRC1ZRGtBQ2VYb1NvN3Z2dE4xenVzV29Mc1FaNVpJczdBbGJPaFE3VktPQXA1eDA2ZmJCSXNWTEpObXZsVzhSb2ljMjNnU2RLNTExbHBudy1lcEhmZkZMWm01Ri00SjYxdzAyaERKYXlJMXpfSWlFaw?oc=5",
-        "publishedAt": "2026-11-18T08:00:00.000Z"
-      },
-      {
         "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
         "summary": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios &nbsp;&nbsp; Gestión",
         "source": "Gestión",
@@ -243,6 +236,13 @@
         "source": "Radio Oxigeno",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
         "publishedAt": "2026-09-30T07:00:00.000Z"
+      },
+      {
+        "title": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? - El Comercio Perú",
+        "summary": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUzdvYWJIdWZBNDhlVFBoU3VJUy1OaVA1bWowMGVGUUdVUllmMWVEbF9TbkZ6bnRzaU13czN1ZnNuSzdXYU1zWElWbjVRRVlEVnBBQlhWT0R4YVRKYkJmU2Q5ZFk3V3ZOTGhESmhEU2tXbDNmZHVqeERTcnBreElnQVNTMGRpRDVqVzRfQ0FhSkVydVpXQVRMLWl2TTVrZEExbEo1aGxfX3NPNmo1aVhvb0ZvcTBfZ0E2RnEyR0RZQ3NkTExJR09iV0g2N0lHWmJ5UkNCOHhmNGlUWDNNVFl0a1pUMDNBMDdES2NNU0V6bGxyUGhnU2NVYWRCQdIBjwJBVV95cUxON3R1b0k3a2M2TE8yZXVKUTFVM2xLMTNGRzFrN25PNGR5cVRWNi1RY3dDc0hmZW5PcHUzVldjOVlaOXk5RlE2d0QyVlF3TTZ3UzVBdERTSzg4QVFkZWk0b3B3dU9ISjdId3QzX1FYNGFyT1FISUVILUhnREJFdkJYMWNJR3RDX1k1YXJxNllWMnFKQ3MxMGdjX0RjQUdmVFF5T0VBTnlEWG9GZC1kVXliSFlVVG5oSzAxbkNpUHVfN2hPaWZSTG9JZS1vSTljN2R4RlZocEEycmt4MzczdGNYSmFiWmJVSW5RNEliRi1vMDk2NXNDMERfQmJRcHpQTlVLQ3d2UWg3VTdUUG9TeENR?oc=5",
+        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "ideas": [
@@ -442,6 +442,13 @@
         "publishedAt": "2026-12-10T08:00:00.000Z"
       },
       {
+        "title": "🔴🔵Dolor en la farándula peruana: fallece Jim Maelo tras permanecer varios días internado en UCI👇 - Facebook",
+        "summary": "🔴🔵Dolor en la farándula peruana: fallece Jim Maelo tras permanecer varios días internado en UCI👇 &nbsp;&nbsp; Facebook",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSDdBaU9OczNqNXlTN0djaHVuMjgxdXpVNlpzMmxzSG45WXdIb1FkRnQ5UGhUV2VnVFk4ak9CbHdYclYzVW9yd3ZMRVhDS3BmRDVkSEFUMDJfazJyV0lWTGU1VzNXQ3l5dHF6REkwRThLMzhGZndNNk1qZlk5WG1VTDBZakdTVUJSdmlYT0M0R2RvbGNmMDlDalhoVFNPZjB0YkFDNG80VHJuWWxqdnZUMFEtRmJnYlRnRDBkdXktQ2ZETXYyNDFGSzVSbGxlVVdNcG9hYWV1UEh1SDdhcEl6LWg3UTYxZ3FRSTY0?oc=5",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
+      },
+      {
         "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
         "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
         "source": "El Men",
@@ -468,13 +475,6 @@
         "source": "Trome.com",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb05Ub0h3aEhwODg1TWEwbkhPZS1mQXczb3VUOG9EaWs4M285c29DaUxxVkkyUmU5blI5RzJXWGJUYk9oN2d1Y0VOX2tNaGVHMWo4MTZXMFlfUTZDc295T3JuMllZRU13SXN6Qk5FdXEzZmtxUXR5bmxnMjlwZ01RTS1WMFFBVUJnUUNla3dTREVkb19HWXY3aXM1VDdZV1FzRURnNFFpWmFQWGZJTUc1NXBVbGJnVXQ1TmfSAc4BQVVfeXFMT3lVWGo2bVNHX3pkN1JQLTB4SzZtTHhoWUhFNEFJelJFNGUzS3V3TlhUMkpYZ2NJWVZSWVhSaXduT1ZadWpmNWtiWEZPbElna09rTUtWbWV4a2lRaTdMSi14OGpaTTYzMHo1aFFzc0pYWmkwQ1l0RFRRRldueWZYNlUwVTlGZDlzUnNGMmxJNWZybGFra1U5dFpkTDd4VXA4NVJLOWZ1R0dqekoxQWdYOXdRN0JkUVFQM0V1N1NweEpTR3duSFM4VVJ3MU1QUnc?oc=5",
         "publishedAt": "2026-11-19T08:00:00.000Z"
-      },
-      {
-        "title": "Conciertos en Perú 2026: fechas, artistas, lugares y precios de entradas - La República",
-        "summary": "Conciertos en Perú 2026: fechas, artistas, lugares y precios de entradas &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNkhLSXNGS3ZXcWUzcFh5eGpQM3h0ZUxDYXVtRXlXc0pVeVM3c19IU2E2cmdvZ2llZmVXQkxKME9HUkJyMmRsUEdlb3I5dmk0UGhuWWJPRVlSRGlIZGFGVFpSWWxRN2hJazdaaWxXbHpWQjVjNkh1eGFEYm1udEFEWkVTUFR3ZXgxWEVIdUd1QlVPSTZUa3VjREhQUDJ4OE1wS2V3RGxsbHVQWTdRX1gtNV9ibzB5Yk15RkZPZlF0cUlpMF9jcTFKRTdidEtjNXdkOTFvM3p0Z2NyUFI5UEQzcGtPWEJHak13UTRLRWFwVE1NMWdxVEUwWDZ1WnJVY2k2WllXT2U2RlhQbXlYLWYyQlZIQVpPbC05b2wwWUUzb01CYTDSAagCQVVfeXFMTlUyQXAxei13aVQwbmNabDBUdU9QSWM3Tm5CSmNvZVJTRDFzZUxpb3E2M1R5OUFyNXNudDhka2RHNVJ5bE1YS0dWNmFZWVgtSnlWUWR5enRUOTJxaHIzNkNMNkU3Z0llUy1Yb25YOGloZnJCOU5YbmlvMFlwSDA1UUVpLTNUR1NHS3psZzNYenM0NFNrVkotVWtlNWVXekV6Ty02Qngxcy1QX29hMTFPMTBqMkY0VEsyVU9pVl8tMlNNVVByOTR3V2N0YXB3eXdKbjc3cHFHX1hsdWhEYVQ4S0oxdVUtdDk0dlE4SVI3NW5PUzcyUzVSUWhrOVl1a19yWGdlUE9iS3RibHk2REpKNHp6TEdXZUN6aU1pcml3V2dnd2VyTVNPaXg?oc=5",
-        "publishedAt": "2026-11-05T08:00:00.000Z"
       }
     ],
     "cultura": [
