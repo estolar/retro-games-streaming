@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T13:20:16.117Z",
+  "generatedAt": "2026-12-30T20:29:04.817Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -73,18 +73,46 @@
     ],
     "economia": [
       {
-        "title": "Retiro de AFP 2027: El monto de las 4 UIT sube a S/22.800, por actualización del MEF - Infobae",
-        "summary": "Retiro de AFP 2027: El monto de las 4 UIT sube a S/22.800, por actualización del MEF &nbsp;&nbsp; Infobae",
+        "title": "¿Cuánto podría aporta la inteligencia artificial a la economía del Perú? AWS nos da algunos alcances - El Comercio Perú",
+        "summary": "¿Cuánto podría aporta la inteligencia artificial a la economía del Perú? AWS nos da algunos alcances &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNUpkQk9JRE1pd0w4QjZ5QzJnOWFSNjJFVy1pRDhWa0M5TjNVYkVCQjJRQkM2OU5xWkFnbkQ4WjJibmR4Y1c3WnRoSVZiSHNfX2dpdlFtWHRoeS1wMTZ2T244aGtGRWJHWXBLWHFtMWNUVDRVTW44SVlyX1BfVEZBem5QQ0QzT0JhRlE3MHlxTnZnNDc3MTJHOXRwcnV2Uko3bWx3cndFYUZyX2ppS08xQ01FNFJDcFJicFZBbnAyQnlBd0hXMWcyeGxvdUdrNTE4NHlEZ1prRE8ybEpPaGZqQTdrMHBTTnYyVEItTkt6czc1TkRyUmpv0gGLAkFVX3lxTE0zaGJzaTNLZ00tRlFtRV9aSUhUNVl6TktJeVoyY25sZGNqNzlLSXE3X1hnTG9TSjRWbnljWF9xbWpSUnlkSDN4cDNKUU8wRHZFeEp1MlBwSFFJMU1IajBxaTVod0ZNMjBOY1djTENkcUdHZmo0Z2RoVXlMbDZBQkhVdVpLYy1WTV9lY1d0LU9RSW5jOXZZdm9NSXE0M1RZMS11MWJzVVRITDVOeFMyRWQ0TDYyMkxkd3ZLWXBsWVBGZUN0MWxUNVZFNmN5RF9RcUNHTU04WFRfVUZTczFxZ2t2dnJ5SE9KbmhHZEVPcWJMUzlxNGFKX2l2c2xGMkRWTTdqQlFwbEhlZWprRQ?oc=5",
+        "publishedAt": "2026-12-30T19:26:21.000Z"
+      },
+      {
+        "title": "Bono FEN de S/200: ¿Por qué no salí elegido para recibir el apoyo al consultar con DNI? - Infobae",
+        "summary": "Bono FEN de S/200: ¿Por qué no salí elegido para recibir el apoyo al consultar con DNI? &nbsp;&nbsp; Infobae",
         "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmdsTEV1eFplbGRoUGRac2ZVQjdxMmlOdURPQUthZ2NKdThTRVZSN3RWT3RjYVMwd245THpZd3UzUVFYRXg5MTQwbGNOYmlqYTZCVlJxZ2hPeU9JS1lVZHRfb1RMSEVSUVdZU2lmVGQyVDNUbHRMN2NMT2dhdUhJNWV1dmdMaGtEWmlXWDNTU2xKdzNvMm53eGNPejRDMUI3SDVqZUR3bkZnTmlxZWc3X3hwcGlZOGt0SXFZNTd30gHYAUFVX3lxTE1RTE50YkhlUkVzaDlVbE1rZk5EQmh1YVFqLUFTVnBiQXRVM3l5M1RuNm4wNndLSnU2THVFaTNIMEp2ckU5Z3lRU29QZnh4enBuR3RrSE1NWThIMUR0c1otUnViX3hsNWhPOU1JNmZ5NWNSUnZKLUlDRHo5NFBKSnk2UjlKbzhiYjZqNWxwZS1KN1hFUi1waWR6YkVBdHlsUzNiV1V2Q2c5aFJESlBjZE9ubUYxMnFCVXc5Q1ZvXzRyWFRfNm00QnJRbTk0YnZXc1lEUEo4YnZZWQ?oc=5",
-        "publishedAt": "2026-12-30T11:53:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOczk2aElVMmJpUjhzOUpjSWt1UnQtaEdMbHFQQVI5MzlOSWZoNWRUWXl2Zjl1bi13T2FSTklFSzJwRzJVWUNQY1FYcjM5ckxQX1N6NjJ1OC1HMXhHVTlfbGt4NkFfdDZ2SXRnaUFCeDBvMmNqTF9BTEkyMU4xSXBaa3dyUGI1YWlmcXNFRTh3aW9oTllveVVmX2VLY25ldlp5YTdPeTVxRjhQQ1duUFJlVUhoY0Z5WVF1bkFvZ0JXS09DQdIB3AFBVV95cUxQbnZmWXBzREw0dmxyMnJvZ0k1VEU4TE5qajBMWGd4ZGFWNm5JY3BmVW0zSnB5eTZMeUIwN0UwRU5MVkNleTAtb3NXOF9zNzhQOEdfV3JEVjAtbkZBVkNjTkdkSXRBRG1MWFlPR2hIb1ZyRE10WVRXemlBcXM4UGlWYW1VTWI0SkJVcWc3OGNsNEJCVjZud3VkekNxMWtSS2FNUE5LMWY2RUhRTTN6TnZPaEpPc3hiU0pYVWtxLWdoM3hWV01XbnRqYU9PWE8xREVmdEUyZGRVY2ZMMXZo?oc=5",
+        "publishedAt": "2026-12-30T18:16:00.000Z"
+      },
+      {
+        "title": "Precio del dólar hoy en Perú: Así se cotiza el tipo de cambio este 30 de diciembre - Infobae",
+        "summary": "Precio del dólar hoy en Perú: Así se cotiza el tipo de cambio este 30 de diciembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQm40S3hsOUJzS0JkZ0llNjZVX0dqZEpOa0w3U3dvWnZMM3lkWmVseHJJc05xUUI0U2Q0alUwalo4RkxSRjRKNDdBZVF0TWhZWFhOU2VJLUpaRUNZREFzeTE0SFNTbmFxTUE0cWtnY2dtSEZkczNBMzV5MVhvcDI5VkR3c0xFVEFLUGVpQ1hvSG1HNy1zWUJ6MlBBdjFXbm9oWXhJ0gG-AUFVX3lxTFBfd2VOb2xuYVloVW1HTmtwQ1VOSkNOMDR2OC1jUlh2eFNXUVVtUnp1REVjYUlfLWs4dmZheUNmemlPZm1uMGJuNWo2REYzM1gwRnYxeXR1YzY3aFd0bWhBbndHNmcxcFZ0RjdvaDE0SXZYQXk5dzhlTzMycHRjS3FXc19LcW85d3UyZzc3YzYtc3Bzd0lvNUtYeDhNZks3cUlJbjNyYW9rMTRlbTdYU0Q5emxuWkNRQVQ2MnhNclE?oc=5",
+        "publishedAt": "2026-12-30T17:37:00.000Z"
+      },
+      {
+        "title": "Bono FEN de S/200 comenzó a pagarse: revisa con tu DNI si eres beneficiario - Infobae",
+        "summary": "Bono FEN de S/200 comenzó a pagarse: revisa con tu DNI si eres beneficiario &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTkFKTGliRDlEYjBBWktUUW5NcUF0bnN2TTViVzJ2YWVqa3VRNzA2OG9yRDA1X2NYeFBWdi1ZN2ZONEI5c0Nzc0FjZUZNR0lLQVp0UGZ3cGhSLTVZX3dwblB0b3d5RVpnNTdFdENjd1o5SHZobEF3cXUyME91bVNuSXpyUVZBc19PYlQ4V2JhTjJaZWRrMHZBdmljN2Q3NVEtOU9vX0ZaZlljdW9XYmRCdk1RVkV0QWl3YUdHOE9jQ2ZMVE1KQ0V0TWl3eGNGX2RXVlpOc2ZqZFppRVpSNUo4TUZn0gH8AUFVX3lxTE5CSjc0WXRINmVwWVZuY0hmZHdYZkxzZEZCNlZjX1NnZ1Vnd201MVdCek5HaEVLeWtucjFTSEh2MEt4Ql82bzVrbzJwUk4wT3lPZVNfaFNBSlRVRmNLY0V6b0FjaDlkNkwtYnRFNm9mQ0J3c2ZCVlRyX0xGek9HZHVUN3gtXzhmMjFoRmRzX2JxdzBaYWFWa2Y3MnZKbjFQakNuQmF4dkZURlRGR2lhSWVIRHFxTXpSYjZCMnJ4NmpIeVMzS0NpYXQwY3ZtZUdsejFTZXEwbmtOQWptdWI0NzZ3ZnplOEpHTzdxbTVFSEhVVnZKQTFvOXFVWXN3UQ?oc=5",
+        "publishedAt": "2026-12-30T17:08:00.000Z"
       },
       {
         "title": "UIT 2027: Gobierno fija en S/5.700 la Unidad Impositiva Tributaria, ¿qué pagos subirán desde enero? - Infobae",
         "summary": "UIT 2027: Gobierno fija en S/5.700 la Unidad Impositiva Tributaria, ¿qué pagos subirán desde enero? &nbsp;&nbsp; Infobae",
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdHF2ajlQT0FRMHlsdVFtMXFhS0lVYlVKcUFrUHI5eWg4MDlTQ2doS3BuSTVPUVRudkYySU5xOGlETlVTcUFXMHFOQ3RQYXZJQ3JkMXl4WVpfeDA3Y2xsQ2xlMkYwaWZzN2phS3Rya3IyVlRKWFBaUHBVeEx6cHlmZ3UyQzE5SGh6NE9WNGNFNTNXS3ZoalVETFVqZE5kSlhnSHJkSm55cFJ6NkVTVnh4V3JyN0NuWG5SRGRlc0NiVnA5VkNfdHN5M1FCendTMDDSAeoBQVVfeXFMTWp1cjJHTkNuTzh2ZWFXTk1qdm1sNDZlS2k3THBiWXA1UUEzWHI5aXdUZGJzcmdOMEdIeW8wOFBDV0V5eVRzNEIwZGNkdl9fN1pQazE4aVhWZGNaVnI1TE1KX01EcC00N2k0ZzlrbGhqa3BocGl0am13YmtVRExyWkx3M180NzRvS2R3b2pycjdzY2lLVVp6RXBXdF8wcDk1c2NvME9zVjdISE0zdThOaU5wdHlkWEZMLUtwcE1nZ2tPMC15aVBXb2pMamdzeVZGSTlIRU5MdXVqcmJyNFpnc2UzaVlDbmlPZmZ3?oc=5",
-        "publishedAt": "2026-12-30T11:09:00.000Z"
+        "publishedAt": "2026-12-30T12:11:28.000Z"
+      },
+      {
+        "title": "Retiro de AFP 2027: El monto de las 4 UIT sube a S/22.800, por actualización del MEF - Infobae",
+        "summary": "Retiro de AFP 2027: El monto de las 4 UIT sube a S/22.800, por actualización del MEF &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmdsTEV1eFplbGRoUGRac2ZVQjdxMmlOdURPQUthZ2NKdThTRVZSN3RWT3RjYVMwd245THpZd3UzUVFYRXg5MTQwbGNOYmlqYTZCVlJxZ2hPeU9JS1lVZHRfb1RMSEVSUVdZU2lmVGQyVDNUbHRMN2NMT2dhdUhJNWV1dmdMaGtEWmlXWDNTU2xKdzNvMm53eGNPejRDMUI3SDVqZUR3bkZnTmlxZWc3X3hwcGlZOGt0SXFZNTd30gHYAUFVX3lxTE1RTE50YkhlUkVzaDlVbE1rZk5EQmh1YVFqLUFTVnBiQXRVM3l5M1RuNm4wNndLSnU2THVFaTNIMEp2ckU5Z3lRU29QZnh4enBuR3RrSE1NWThIMUR0c1otUnViX3hsNWhPOU1JNmZ5NWNSUnZKLUlDRHo5NFBKSnk2UjlKbzhiYjZqNWxwZS1KN1hFUi1waWR6YkVBdHlsUzNiV1V2Q2c5aFJESlBjZE9ubUYxMnFCVXc5Q1ZvXzRyWFRfNm00QnJRbTk0YnZXc1lEUEo4YnZZWQ?oc=5",
+        "publishedAt": "2026-12-30T11:53:00.000Z"
       },
       {
         "title": "Educación financiera en Perú: el 70,3% de los hogares apenas logra equilibrar sus ingresos y gastos - Infobae",
@@ -99,34 +127,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ09scDZoM01xNVFHemVRTTZkT1g1Sk5BdTVxUjBxSTNVSC1UQTJwLVV5aFB2UUZmaGxpMHprejhFLWVqM3B1V25YTFJscTE4RzRuZnFjZG1jZ0tyODU2Y3hlbHVJY2R4UjRiQnU1MkVTTUNDdnhLVURLOGNXWDd4bUE3WVFuODFQX2dTVmhtSlV1Smx4YVRqQXVVSDNfQjRjU19OQ29KZ3d4U1E2cHfSAcgBQVVfeXFMTnlnSUtxVWJ4X0oxdzdxUFJLRld1NExBdW9ld2pKYmNIMVBVbkNmUm1BcnhzM1pTZWRuaGx4emJ4eWRYMk02R1o5Qjk1M2w1VDdELTVzRG9IMlRUYnJuaWZlWGJYQXhhVDZhNGdRbFI4aVk4cGUyOTdPMDJ5TzQyV2xZSnkydW1mLVhFSnRaMnh5NnU1Tldqd05DRk85VEt5YnNDYVlzUE1LZWxrVk1FcHdSUmNsVDdjcFB2aFJrTzZNZmJDdTVtSDA?oc=5",
         "publishedAt": "2026-12-29T23:46:00.000Z"
-      },
-      {
-        "title": "Perú ratifica el acuerdo de economía digital: ¿qué ganarán las pymes? - La República",
-        "summary": "Perú ratifica el acuerdo de economía digital: ¿qué ganarán las pymes? &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVEJ0cFZJU213VlVkOHR1UkRMMzNPcm81TlFReVFhRDZSMnc1bWFvSXNzWHdwZHJmRGdjV2RELVVuVFpCUzg3bFpwWHdSYzhkbi0yR3NwaG5BQjdlNHVuaEpKTEtoRGo0Y3ppNVF1MnZNU0JIM2ZzMl9yOWJLczEzM1ZxelJRdC1UQk1LaVZvdzVsWkx1OGsyUGxSUERYWWhxc3YxaFZxR0xmbWNTMnBnLUFYSHdmbzl2Wkk5TGxubmZ5SGx4aHFEZHBXblpWZzBsNnZQVEQ2YTZ2V21hZG5MQk4xUTd5QV92cHc?oc=5",
-        "publishedAt": "2026-12-29T21:46:52.000Z"
-      },
-      {
-        "title": "Construcción en Perú crecerá más de 9% en 2026 y alcanzará su mayor expansión desde 2012 - Infobae",
-        "summary": "Construcción en Perú crecerá más de 9% en 2026 y alcanzará su mayor expansión desde 2012 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUjdfU1BXN2xGbVl4UVd5amhFeWhOZTJzYUJrRXQ4SEFPMy1Ha0NOVlJzWHZNZVpvT0dyREF0eDlDMHg3SS1mU2U0YThMNnhITlhhc2hGYmRxTzRkNy1PdHYtbGdGZkt0STBrei1nN2NIUDAtRzVsOGRXank1T3hGNzZGUEs3b1BxMmF4a1BPMERkcnoxM0RwS1FESGI4NGlJYjQxWXVwUXZTOEVMaUcxN21hSnJKWnh4OFBxZmhGbFoxY081djVn0gHiAUFVX3lxTE1Od1NYMFg0S1ZHSWY4R1BHNk13VjBwbVRvaU9tRHlmeEtZQkJCMGhYLUJTcjFJbjNuMk8zWlBuNDB5MXdBZVFVZUFzVmxlTEptTGtIVzFlVkRkQndkM2Jza0pKX2dXem54ak11RUcyTUt1Z0M0T3U0djBvUWdONTBKS1hGZDFKWnJKQW92MVVyV204aEljNUtYLWNDdkR6bGdTSjJlcGJUU3djeXF0ZXVLYUJpZ2QtRTNBTXlUUWFXTjFVenZONER6eURHWm5NUDRnVFQ5dHZWN05YNGcySHFoNmc?oc=5",
-        "publishedAt": "2026-12-29T19:46:00.000Z"
-      },
-      {
-        "title": "Dólar en 2027: cinco factores que marcarán el tipo de cambio en el Perú - Revista Economía",
-        "summary": "Dólar en 2027: cinco factores que marcarán el tipo de cambio en el Perú &nbsp;&nbsp; Revista Economía",
-        "source": "Revista Economía",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1YxLU9vX3RQQld1OGV4VVBHYzQ0YTdjN29vTDlCNXdmYVFScmlhV3hQSVFsemhJMzVOMDVUM2J0U0k0ZzRERU1IaHh1MFQ1VHFPQlEybnVvQWExX1g5LXhKdmduaEJrc3p1VFRKbGlCRGp5LUN6NW5VWHFNX05DODRBdjNDZllXd1FNMzNZTldwdkgwUm92ZkVyS1VjYTFOVlItUzJ3?oc=5",
-        "publishedAt": "2026-12-29T18:02:10.000Z"
-      },
-      {
-        "title": "Dólar en 2027: Cinco factores que marcarán el Tipo de Cambio en el Perú - Serperuano",
-        "summary": "Dólar en 2027: Cinco factores que marcarán el Tipo de Cambio en el Perú &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMW5VLThZM0tQdVhhZ2p5Rl80a19MYkxNM0prSjdWRzlLd1dSd3JHYjlBbUdoUEtfb2s3Y19MODJRQVRuLU1idG05VFE4VUh1WFp1amNBMG9BN2xpeTc1bjVZaEtNUVF5YmxwQ0M0U0ZqVGotSkZUdGh4cVhJYV8zRXRVNENyV1ZTaS1Jd3pRcG45U3NZM0ozVzJ0Q1M4eXJDZEpfdg?oc=5",
-        "publishedAt": "2026-12-29T17:10:02.000Z"
       }
     ],
     "sociedad": [
@@ -238,34 +238,20 @@
         "publishedAt": "2026-10-09T07:00:00.000Z"
       },
       {
-        "title": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones - Radio Oxigeno",
-        "summary": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones &nbsp;&nbsp; Radio Oxigeno",
-        "source": "Radio Oxigeno",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
-        "publishedAt": "2026-09-30T07:00:00.000Z"
+        "title": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? - El Comercio Perú",
+        "summary": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUzdvYWJIdWZBNDhlVFBoU3VJUy1OaVA1bWowMGVGUUdVUllmMWVEbF9TbkZ6bnRzaU13czN1ZnNuSzdXYU1zWElWbjVRRVlEVnBBQlhWT0R4YVRKYkJmU2Q5ZFk3V3ZOTGhESmhEU2tXbDNmZHVqeERTcnBreElnQVNTMGRpRDVqVzRfQ0FhSkVydVpXQVRMLWl2TTVrZEExbEo1aGxfX3NPNmo1aVhvb0ZvcTBfZ0E2RnEyR0RZQ3NkTExJR09iV0g2N0lHWmJ5UkNCOHhmNGlUWDNNVFl0a1pUMDNBMDdES2NNU0V6bGxyUGhnU2NVYWRCQdIBjwJBVV95cUxON3R1b0k3a2M2TE8yZXVKUTFVM2xLMTNGRzFrN25PNGR5cVRWNi1RY3dDc0hmZW5PcHUzVldjOVlaOXk5RlE2d0QyVlF3TTZ3UzVBdERTSzg4QVFkZWk0b3B3dU9ISjdId3QzX1FYNGFyT1FISUVILUhnREJFdkJYMWNJR3RDX1k1YXJxNllWMnFKQ3MxMGdjX0RjQUdmVFF5T0VBTnlEWG9GZC1kVXliSFlVVG5oSzAxbkNpUHVfN2hPaWZSTG9JZS1vSTljN2R4RlZocEEycmt4MzczdGNYSmFiWmJVSW5RNEliRi1vMDk2NXNDMERfQmJRcHpQTlVLQ3d2UWg3VTdUUG9TeENR?oc=5",
+        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "ideas": [
-      {
-        "title": "Innovaciones tecnológicas y bioeconomía para la Amazonía de la UTP - Perú 21",
-        "summary": "Innovaciones tecnológicas y bioeconomía para la Amazonía de la UTP &nbsp;&nbsp; Perú 21",
-        "source": "Perú 21",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaXlZM0xVWVdHaW0xNjIyVFlYQWlsYm9OZHlPSDh5OFhteldfVFhleEhCblplOWVrSU9pcWgxSndPZ1Q5WGpObmJNbjFpeDU2ZjM2Sk9Bcjd4SVJsckVKN05KZm1FdjMtNmUzdjRGSk1fTkJfWE1vUEI3M2lRU3hBLWE3cjExa1YweDBKQmk4S043Rldv?oc=5",
-        "publishedAt": "2026-12-16T08:00:00.000Z"
-      },
       {
         "title": "¿Cómo impulsa ABB la igualdad de oportunidades en el agro peruano? - (VIDEO) - Agraria.pe",
         "summary": "¿Cómo impulsa ABB la igualdad de oportunidades en el agro peruano? - (VIDEO) &nbsp;&nbsp; Agraria.pe",
         "source": "Agraria.pe",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYV9fTnZaM3lMT3dkYUNJdl8yVFNIeWZfZjdaQVhfS0Yxb1I3ZnJmVFZsOHpLLTA0T29FQjlzUlM2Mlg0Yk9ORW5iYXpNSmhsNGhlMk92YUR2NjlxVGhTQ1lfNkxDME5TUG5JOE9BazZOeGhPS0tLaUNNSXNXc0xVVHFTZkxYNnZabFlWSDFnd2hSMHEtZ3loLVVR?oc=5",
         "publishedAt": "2026-12-14T08:00:00.000Z"
-      },
-      {
-        "title": "Plataforma educativa peruana que ha atendido a más de 100.000 estudiantes recibe reconocimiento internacional - Infobae",
-        "summary": "Plataforma educativa peruana que ha atendido a más de 100.000 estudiantes recibe reconocimiento internacional &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeW1vSVNBaWdzUHd5SnRmMEpQVzV1LTFoX2ZfNHBJTlBwQ1Jub1p6SThaWlg3TkZ2Y2dNTF8teGZVUjE1cThTQ1NMb2RKRW1PeFJobThROTFZRXVvcXd3TUJCTUN2Q0NIMTVZSFdzQUNDRkVmcFBHRW1pNlU4a1l5Mi10cUFudFZ2WlF0MmgtNjQ1cHFGLWF5ZG9ya2k1NU1MNWtYeWZ0TENLRGYxZVM1SUc3UmtlSm5mOFh3OUNnZEdBclFMNWpCS1NRTDRPbllhVG04OEgwRi1ZWEZMM25VelUxaWhWUHZIRExaTTR4SkhXd9IBjAJBVV95cUxPRG0xMkE0Nk9NcHJOaTZQWW1hSC1NaTRRUTYyUVF2T0I0XzdOcTBTb1RRdVNiMzlmMzJpcGpLX05tT0s0U3pnWXJuMHNRaEFiR2tpM0VPLUtjZWYzZHpzSEtfUF9GOEdrVGZzcGpURDRFR3JjOFdtN3ZHNjFwQTZyaUZLRFpJeFczXzV5cFdjYWhYT0c3ZjJuSEhsTXlGandxcVloYTJvWkhYWHA5b3JsSDRkYmpMejRRWGtPQlFZWEctZXFPX3FBbGlHZE5neXZuc1BmTDRGVUdjU2RHNkUyaWFKOUIwNnMyaWpTQmd4VzZ0bFhqT21ka1VwNzQ4ZHAycHBib1lGYXlwZm81?oc=5",
-        "publishedAt": "2026-12-11T08:00:00.000Z"
       },
       {
         "title": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica - La República",
@@ -280,6 +266,13 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPelFRYjVFaWJxZWhCbVI2enFIVUJaZ2ZENG9mSTdIdDlKa2U0aTNKWHY1VGdIVUFOWlllU25SX2poYjFjNFJUZEQwQkFfN2NrZGNvX2J5NllEOFZRbW1oUXYyZ25RMXRjY3VDTHJBMm9DY2NJaGEwRF8yU09yUnNQZmdoakZ1RXk3a1M0QUpoQk5nZkxhZVB1UHBNdkk4NEcwbTRIYzNaZHFFSmtfY1EwSTVtb3NxN1Q2YVp4dFdLSDlzTDl0TmlVVk9GNVR0R3ktSHJMUHJNNzY1RUdwRWNNcjQzVXQzZ9IBgAJBVV95cUxQYkdUV0ZHMlRwb0VFaGZ3OWFEQm0yRmN4NVBKbExDUFNibkcwWWFDR19pbnBsT1JGTkkwSDd3ZWRsYlN2VldCTFp4dllFNWQ2UVhta195cEJTa0NTMWVvV3BBckthS0FFZHRtLTBIZElETkZhcGxiaXhza216SFlhVW5JVnNLS3kxbHg3VFRJWXhDeDhXZ0wtLWdKNlJPaWQyZGgyRmNHdG5MTld3ekJpZXFxQjJzTktlVmJPZlJWTmpQT0tpR1JtazlNMjhqZFNQbVN5dHhUWlNZd3ZqUm5uTW42cjdzdUtJbGg5R2xhMWw4WVpoY2s0T0UzWTkxYUdM?oc=5",
         "publishedAt": "2026-12-07T08:00:00.000Z"
+      },
+      {
+        "title": "Universidad peruana lleva agentes de IA a sus cursos: 850 docentes ya están certificados y busca llegar a 4.000 - Infobae",
+        "summary": "Universidad peruana lleva agentes de IA a sus cursos: 850 docentes ya están certificados y busca llegar a 4.000 &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdXZZTmlOOXlpNHNIN2tfaXlPdE5JYWJRTktDR1YzWm5XamliUmFwOThYVDd5anlRREViYU1FSThiMzNVbHc4MURqNjVCc3daRFdwdkpwcUJFMENxdGRBQ2ZEdGFDR3pFZkN1eVlZUVhsbVFZWnVoOVhRTVNvSkNEcTZPRjZLX0lFWjRNc1RLSWh4RXllV19YR3FyZHlBZFYzYlVmZjN0eXpzX29sUzhLaWduNjdHSUZJdnNGUFdUMWZDMF8yRi11d1ljLWNMVVZUeHozUmdVMUdTWTRVdjlsOGx3azF2Q2ROVW52MVJFVk9TQjjSAY4CQVVfeXFMTmQtVENta2xVR3hhVTJzSGZIUWp5cmZFUXR2THpiajlnd0R3MDJiTDhBaTVlUnNYRGNwNzBBd1YyV3JPTDRrT3pxUWFLV1RvN1ZWajVNUks0bkhVa2IyUHNMRllmcWJYay03aE80bUdienpXWGstZWFCeTQ1am8xeW1SZGZ3aTZISmlJSmJSRDMwaE1ubGJubzNwR2dWRExyQ0F0dFlOb192OHp2RFJRLUhvcEZGdy05ajF1cnhrd3RSOHVYQmhPZ1RhaTVUQVQwTXhwcF9HLUJWYUkzNm5COWlTRXVIYjZ4R0wtRG0xMkpIbmdXM2JQRWhRT1pSaTIxZ2FScElnNWxkNi04SmxR?oc=5",
+        "publishedAt": "2026-10-28T07:00:00.000Z"
       },
       {
         "title": "De la contaminación de ríos a las biocápsulas regenerativas: escolares llevan soluciones para sus comunidades a una final nacional de innovación - Infobae",
@@ -301,22 +294,36 @@
         "source": "Revista ProActivo",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
         "publishedAt": "2026-10-16T07:00:00.000Z"
+      },
+      {
+        "title": "Competencias para liderar la innovación: 9 aprendizajes clave - Gestión",
+        "summary": "Competencias para liderar la innovación: 9 aprendizajes clave &nbsp;&nbsp; Gestión",
+        "source": "Gestión",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
+        "publishedAt": "2026-10-05T07:00:00.000Z"
       }
     ],
     "ia": [
       {
-        "title": "Respaldo energético y monitoreo 24/7: Claro Perú continúa reforzando su plan preventivo ante el Fenómeno El Niño - Noticias Trujillo",
-        "summary": "Respaldo energético y monitoreo 24/7: Claro Perú continúa reforzando su plan preventivo ante el Fenómeno El Niño &nbsp;&nbsp; Noticias Trujillo",
-        "source": "Noticias Trujillo",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUdlbGtLbTdkVDk0S3g2MkNqenZraWg4QU9zdEQ3NlVKdHRXMEJFdkdKOG9Wal8za0hQX1JGbDdwT0pWc2NoS1B6OTFGWlU2eUc1eUxtYm4tUnMwaG1YbFJEY3RGYk9KWWZkZW0wczNRZGtVQmNwclUteWZ0Z1JGOHZXTUY0dUR3blN6dXNOSHlOLXdmYkpZUW1qQkkzZlhFR2dzU2FsUlJCQVBpUkNoZ3l0Nm1iUEhENXNzdGNKdUNYcjQzRWROMjVKbS1JcUI5dzFwZEtDVmJ1aU5sUkU4?oc=5",
-        "publishedAt": "2026-12-30T00:07:32.000Z"
+        "title": "¿Quién es Alexandr Wang, el jefe de IA de Meta que llamó “estúpidos” a los humanos y predice que la tecnología los reemplazará? - El Comercio Perú",
+        "summary": "¿Quién es Alexandr Wang, el jefe de IA de Meta que llamó “estúpidos” a los humanos y predice que la tecnología los reemplazará? &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVTBPbHVINDZRRDF6R0tDY3lpeVlBQVFwZXZzM2tpQUZyWGkyQlQycEJJb3YzVm5peno5U053Ulpmcm80WHB4akJVd1ZXM0JrajZJSmJqS2JLUE1aaTZVQ2JaV2pDWWRzUWtoUXZ4NHhCVk5mVmJTcmFLRUhYODJsamRKb0FmM3FkY2NuVDItWVppMWR6ZEV5LWFjUm9lRDNYZW1YbEdBakRodVpuU3R6eVRSNE5XeTdfWHJJQlBTUWxuVkc2ektWajhrWTIxOHlfcUoxS2FBSFNFUU9GMG1LczNib053Rl9PVk44aktKMXdyZHpzcjhnQ0RILVpIMDhkbTE4VEVETHZIM0xsUFctSkhmMUNUQTDSAasCQVVfeXFMTURsR1hWNGtDSHk3OWNXOEc1YjdEQ3g0QlltcWczU2RRRE9JSHU2Mmx5ancxdnNMZFlCSnpJemFnRXA3TkdjOVFlQk9CemRJbmhYWVcwZnVrUExESEtpVmE2enBibnNPZlpCTEVmazlhalZpWVZQbWRvZ21QNVF3WW5xeHVET1RvbTRKU0JSYnJCN0FCVEQ5T2QwYklQdkppTlYwTjc1Rkx1bVNab3d5NG5lcG9ISFdwODl2UU5IcExySU5IYjU5UFBqNU1DWDl5OTRhRk1lemFwaXZIYTgzYWMtUXVSYUU4RmFTb2Q0UXpSVk5jQzVPSlFwVmFpS095Nml5RnprVTNCOW1UeXJkSzRtdUZtdkhqeTZqRGJIM2lwMU9iMmNHeWg4RG8?oc=5",
+        "publishedAt": "2026-12-30T15:08:20.000Z"
       },
       {
         "title": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales - El Comercio Perú",
         "summary": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales &nbsp;&nbsp; El Comercio Perú",
         "source": "El Comercio Perú",
         "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR3E0TFdvYl8yTXprY1FYd0hkMTFnaTZwcWo2dFY0QUh1d3FfLUk1bWJtbEZlTWRRQ2VpbUh2QXgxQWJ0MzVsdkl0N1o1Mm8ybzZpNlZ0SUt4WDJCRGlPZ3lLRENoVFhTWlBQV1lBWXRhYjZlWWZCZUgwdEhUeDluUnRtNFpRUm14aGVuVW42UWNFa0xyN1huaU5fcHNGdW10Sk52emIwTEpSWl9xbTVUV2NWaWR6eVlWTnAyclpIeHhadkNBaWgza0o0a0NSUXhKZHhhaFNwQkVIM180aVBMcE1tcjdyT2Z4YVRwTy1PeFZfbHVBVW5RWGV6UHJYcjZSeWdEeWpQWXYtYld6SnfSAaICQVVfeXFMTXRFVWV4d2l4a0ViaDdBQjFqTWUwOVZSSkxlWUN1N05FVFp3bUh2eG16S1l5bHN4NXVWRGktZUM2T0szRzUwUDg5X3hlVGZtbndTLWE0MEJuOHpqS3gyTUJaZTVteC1JS1llOXo2dnc2UVMtZGFscHdzakZLQ2w5WnJxZURWVmdEaWtLUTdPVlFxSVM4Q3N0X2syQ0pPamotbklRSjlpZm9QemRiOTBzUDBpWmU0UnJFTkZqVThCTlYxQVJyTE1UUFgxeEJUdUNIRHpYQk9MZmR2emstbjhldWxJN1NkWlVDSmxDUFZoX1BOMWU1SGZjOXJtVG1FNkNXTDJEYm1pVDFnMmRVQmNFd3EzMXB6ZTFoam9YYmpsbGRnb1E?oc=5",
-        "publishedAt": "2026-12-29T17:50:00.000Z"
+        "publishedAt": "2026-12-30T13:21:10.000Z"
+      },
+      {
+        "title": "Respaldo energético y monitoreo 24/7: Claro Perú continúa reforzando su plan preventivo ante el Fenómeno El Niño - Noticias Trujillo",
+        "summary": "Respaldo energético y monitoreo 24/7: Claro Perú continúa reforzando su plan preventivo ante el Fenómeno El Niño &nbsp;&nbsp; Noticias Trujillo",
+        "source": "Noticias Trujillo",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUdlbGtLbTdkVDk0S3g2MkNqenZraWg4QU9zdEQ3NlVKdHRXMEJFdkdKOG9Wal8za0hQX1JGbDdwT0pWc2NoS1B6OTFGWlU2eUc1eUxtYm4tUnMwaG1YbFJEY3RGYk9KWWZkZW0wczNRZGtVQmNwclUteWZ0Z1JGOHZXTUY0dUR3blN6dXNOSHlOLXdmYkpZUW1qQkkzZlhFR2dzU2FsUlJCQVBpUkNoZ3l0Nm1iUEhENXNzdGNKdUNYcjQzRWROMjVKbS1JcUI5dzFwZEtDVmJ1aU5sUkU4?oc=5",
+        "publishedAt": "2026-12-30T00:07:32.000Z"
       },
       {
         "title": "Tecnología e IA en el Perú 2026: lo que llegó y lo que viene en 2027 - Serperuano",
@@ -344,14 +351,7 @@
         "summary": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? &nbsp;&nbsp; RPP Noticias",
         "source": "RPP Noticias",
         "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeEMya2pBNmZlVk1FdDJrVUJ5M0lJTlM2VWFzNGxQcEszZzJ5ZXU4Ukp4MGJXWVBBT1VHalZBU21hcmgzbWdVbUgxaE1Nb1JacFVoNU1jd29IQW9fQXNGdXh0Rms0ZE5aSUdaRWxTOFBoVXVGSHZmVFlIT1ZpX0tucFRscU1wMlpLTEs1ME1BWEtYSjNEVHBKeGVTMGtldGdrZUJNeFVFbWJLWTN2SUgwTktLUFA1SWRFWTZMQVhmdnd3YUpseFYySGFmaVVMWHpsdTA4b1AyYU14bG93RUo4R2hiZmVXN3lzMGVwY0xqbzlHOEJzcnpoZVJZa29SNC1TTHBaY3ZEQk41eXc?oc=5",
-        "publishedAt": "2026-12-22T17:00:18.000Z"
-      },
-      {
-        "title": "Centros de datos en el Perú: ¿estamos preparados para la creciente demanda de inteligencia artificial y conectividad? - lacamara.pe",
-        "summary": "Centros de datos en el Perú: ¿estamos preparados para la creciente demanda de inteligencia artificial y conectividad? &nbsp;&nbsp; lacamara.pe",
-        "source": "lacamara.pe",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNTNuNmtNODJfS2ttTkh3bUpJbkp2clBXX0M3Y3dYUVRsQW5BUlNzMGIwUGRLSlUzelpQdnltZEhSbFhVR2h2N2pCV1IySEx2S0MzY0F4WGlYTUpMZVdqenVXZUM4SVRCNDdxU2Z0dTZYZktwRkFGQzNWektIcTRmaEZ2Zmx5RU1vR3NPQU56N2ctbDhtMDZma3NDOGl1YnVJcVJmTXBhbEx3TmIwQUd2bXNKSXNrUmx0TEFRcXREQWFETk5kenp6WV8tQnVoaFlC?oc=5",
-        "publishedAt": "2026-12-21T16:00:46.000Z"
+        "publishedAt": "2026-12-22T08:00:00.000Z"
       },
       {
         "title": "Inteligencia artificial: ¿por qué fracasan los proyectos de IA en las empresas? - El Peruano",
