@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T20:29:04.817Z",
+  "generatedAt": "2026-12-31T01:25:05.043Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -73,6 +73,27 @@
     ],
     "economia": [
       {
+        "title": "Perú sigue rezagado en turismo internacional: Chile y Colombia ya superaron sus cifras prepandemia - Infobae",
+        "summary": "Perú sigue rezagado en turismo internacional: Chile y Colombia ya superaron sus cifras prepandemia &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDg1eVo1WTVxM0FVM1E3NHpkbkgydnBCeE9ZVDVnNUs1b29VYkotTFF4SVFrUkNrc29CTXgzdkhjd3lrZGF2MmJqTFlfaFNMQUJfVm1BcGYzSk93b3VXQUpMZ3kwYnN6OVVjaGZYLUw0RExUN1hoQUdpeUFMbEF6Vl94ZkN2LXNNbzN2XzBCOGMyUURfTHRlSU02em01X1pOZ0JBTDZia1hROGVFUVdxd24zelEwRDZaMmlidVA2Uko0R2hNWi1OQjAtMUdxUEtoaFZIVdIB7wFBVV95cUxOZ2k2YU83NUpqdjJPUHYxNl9PVEhhLXNDSkJjY3IyWUI0LTdrQXQ4T016X1FPRnB0VzJVMHQ3MF9iOEw2WllSajFZejdSblRhaTNlQWxPQU5ueHNqUmhtMHhUSV92b1Rmc1lzNThkU1NGaVVrUm1CRFFObEdQaWdLSFVpWldnWnR1Z3BFT242ckxjN0VQMnZ4S3R6X3FWWkpleTNPZFVfUnhmWUYydUFLMEJEc2EzNHBzY1dfTk15dVc5OWx2ZHhlc2lfY19IaVRBMlVKa1BveU1NWXlQeHU1ZW0xZVM1RmpwVUtSMm45UQ?oc=5",
+        "publishedAt": "2026-12-31T00:32:00.000Z"
+      },
+      {
+        "title": "El Perú cierra el 2026 a dos velocidades: crece, pero todo cuesta más - Diario Altavoz",
+        "summary": "El Perú cierra el 2026 a dos velocidades: crece, pero todo cuesta más &nbsp;&nbsp; Diario Altavoz",
+        "source": "Diario Altavoz",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkVwdXZIMllHN0R1TGsyMHhxQ3JSQnhJZmpmSVluS0hxUW9LUVNhMGN2WmZtcXJuZFg5d1NGM1BnV2pjcGt4bEtXUUlQczdlNlRVX05lUkdQR3oxdVFkaS10ZFZEVGJldkxIT2d4OGlDZVIwZzNpVnEzWkdsd1NmVFhvSTRJR0MyZzVyU1BSX2VfaUtxc1ZBX3d6WEg?oc=5",
+        "publishedAt": "2026-12-30T20:44:19.000Z"
+      },
+      {
+        "title": "Perú no superará cifra de turistas internacionales prepandemia, según el IPE: las razones - Gestión",
+        "summary": "Perú no superará cifra de turistas internacionales prepandemia, según el IPE: las razones &nbsp;&nbsp; Gestión",
+        "source": "Gestión",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWQ5XzdvUVY1LW1DWUs0TlpXZkFQWUNjdFpLZXc1LTUtVF9peUpFV3VFNjA4OGtWdWNUakNkRV9qVk9fTVN0emxSdFlhMEI1OTk2aUFKaU12RGM5QWtGODdmZVdRelpkMEc1UzY1bkRGeUR1QVU5UkdnYXpySFNYc0syZjl0UUUwVnZkc1dEdl9IOTJDTFF1WXJNeEhpMzB1VDNuUW4zNDZoTnFqNHN1X2pB?oc=5",
+        "publishedAt": "2026-12-30T20:36:05.000Z"
+      },
+      {
         "title": "¿Cuánto podría aporta la inteligencia artificial a la economía del Perú? AWS nos da algunos alcances - El Comercio Perú",
         "summary": "¿Cuánto podría aporta la inteligencia artificial a la economía del Perú? AWS nos da algunos alcances &nbsp;&nbsp; El Comercio Perú",
         "source": "El Comercio Perú",
@@ -80,18 +101,18 @@
         "publishedAt": "2026-12-30T19:26:21.000Z"
       },
       {
+        "title": "Precio del dólar bajó hoy en Perú: Así cerró el tipo de cambio este 30 de diciembre - Infobae",
+        "summary": "Precio del dólar bajó hoy en Perú: Así cerró el tipo de cambio este 30 de diciembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQm40S3hsOUJzS0JkZ0llNjZVX0dqZEpOa0w3U3dvWnZMM3lkWmVseHJJc05xUUI0U2Q0alUwalo4RkxSRjRKNDdBZVF0TWhZWFhOU2VJLUpaRUNZREFzeTE0SFNTbmFxTUE0cWtnY2dtSEZkczNBMzV5MVhvcDI5VkR3c0xFVEFLUGVpQ1hvSG1HNy1zWUJ6MlBBdjFXbm9oWXhJ0gG-AUFVX3lxTFBfd2VOb2xuYVloVW1HTmtwQ1VOSkNOMDR2OC1jUlh2eFNXUVVtUnp1REVjYUlfLWs4dmZheUNmemlPZm1uMGJuNWo2REYzM1gwRnYxeXR1YzY3aFd0bWhBbndHNmcxcFZ0RjdvaDE0SXZYQXk5dzhlTzMycHRjS3FXc19LcW85d3UyZzc3YzYtc3Bzd0lvNUtYeDhNZks3cUlJbjNyYW9rMTRlbTdYU0Q5emxuWkNRQVQ2MnhNclE?oc=5",
+        "publishedAt": "2026-12-30T19:00:00.000Z"
+      },
+      {
         "title": "Bono FEN de S/200: ¿Por qué no salí elegido para recibir el apoyo al consultar con DNI? - Infobae",
         "summary": "Bono FEN de S/200: ¿Por qué no salí elegido para recibir el apoyo al consultar con DNI? &nbsp;&nbsp; Infobae",
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOczk2aElVMmJpUjhzOUpjSWt1UnQtaEdMbHFQQVI5MzlOSWZoNWRUWXl2Zjl1bi13T2FSTklFSzJwRzJVWUNQY1FYcjM5ckxQX1N6NjJ1OC1HMXhHVTlfbGt4NkFfdDZ2SXRnaUFCeDBvMmNqTF9BTEkyMU4xSXBaa3dyUGI1YWlmcXNFRTh3aW9oTllveVVmX2VLY25ldlp5YTdPeTVxRjhQQ1duUFJlVUhoY0Z5WVF1bkFvZ0JXS09DQdIB3AFBVV95cUxQbnZmWXBzREw0dmxyMnJvZ0k1VEU4TE5qajBMWGd4ZGFWNm5JY3BmVW0zSnB5eTZMeUIwN0UwRU5MVkNleTAtb3NXOF9zNzhQOEdfV3JEVjAtbkZBVkNjTkdkSXRBRG1MWFlPR2hIb1ZyRE10WVRXemlBcXM4UGlWYW1VTWI0SkJVcWc3OGNsNEJCVjZud3VkekNxMWtSS2FNUE5LMWY2RUhRTTN6TnZPaEpPc3hiU0pYVWtxLWdoM3hWV01XbnRqYU9PWE8xREVmdEUyZGRVY2ZMMXZo?oc=5",
         "publishedAt": "2026-12-30T18:16:00.000Z"
-      },
-      {
-        "title": "Precio del dólar hoy en Perú: Así se cotiza el tipo de cambio este 30 de diciembre - Infobae",
-        "summary": "Precio del dólar hoy en Perú: Así se cotiza el tipo de cambio este 30 de diciembre &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQm40S3hsOUJzS0JkZ0llNjZVX0dqZEpOa0w3U3dvWnZMM3lkWmVseHJJc05xUUI0U2Q0alUwalo4RkxSRjRKNDdBZVF0TWhZWFhOU2VJLUpaRUNZREFzeTE0SFNTbmFxTUE0cWtnY2dtSEZkczNBMzV5MVhvcDI5VkR3c0xFVEFLUGVpQ1hvSG1HNy1zWUJ6MlBBdjFXbm9oWXhJ0gG-AUFVX3lxTFBfd2VOb2xuYVloVW1HTmtwQ1VOSkNOMDR2OC1jUlh2eFNXUVVtUnp1REVjYUlfLWs4dmZheUNmemlPZm1uMGJuNWo2REYzM1gwRnYxeXR1YzY3aFd0bWhBbndHNmcxcFZ0RjdvaDE0SXZYQXk5dzhlTzMycHRjS3FXc19LcW85d3UyZzc3YzYtc3Bzd0lvNUtYeDhNZks3cUlJbjNyYW9rMTRlbTdYU0Q5emxuWkNRQVQ2MnhNclE?oc=5",
-        "publishedAt": "2026-12-30T17:37:00.000Z"
       },
       {
         "title": "Bono FEN de S/200 comenzó a pagarse: revisa con tu DNI si eres beneficiario - Infobae",
@@ -106,27 +127,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdHF2ajlQT0FRMHlsdVFtMXFhS0lVYlVKcUFrUHI5eWg4MDlTQ2doS3BuSTVPUVRudkYySU5xOGlETlVTcUFXMHFOQ3RQYXZJQ3JkMXl4WVpfeDA3Y2xsQ2xlMkYwaWZzN2phS3Rya3IyVlRKWFBaUHBVeEx6cHlmZ3UyQzE5SGh6NE9WNGNFNTNXS3ZoalVETFVqZE5kSlhnSHJkSm55cFJ6NkVTVnh4V3JyN0NuWG5SRGRlc0NiVnA5VkNfdHN5M1FCendTMDDSAeoBQVVfeXFMTWp1cjJHTkNuTzh2ZWFXTk1qdm1sNDZlS2k3THBiWXA1UUEzWHI5aXdUZGJzcmdOMEdIeW8wOFBDV0V5eVRzNEIwZGNkdl9fN1pQazE4aVhWZGNaVnI1TE1KX01EcC00N2k0ZzlrbGhqa3BocGl0am13YmtVRExyWkx3M180NzRvS2R3b2pycjdzY2lLVVp6RXBXdF8wcDk1c2NvME9zVjdISE0zdThOaU5wdHlkWEZMLUtwcE1nZ2tPMC15aVBXb2pMamdzeVZGSTlIRU5MdXVqcmJyNFpnc2UzaVlDbmlPZmZ3?oc=5",
         "publishedAt": "2026-12-30T12:11:28.000Z"
-      },
-      {
-        "title": "Retiro de AFP 2027: El monto de las 4 UIT sube a S/22.800, por actualización del MEF - Infobae",
-        "summary": "Retiro de AFP 2027: El monto de las 4 UIT sube a S/22.800, por actualización del MEF &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmdsTEV1eFplbGRoUGRac2ZVQjdxMmlOdURPQUthZ2NKdThTRVZSN3RWT3RjYVMwd245THpZd3UzUVFYRXg5MTQwbGNOYmlqYTZCVlJxZ2hPeU9JS1lVZHRfb1RMSEVSUVdZU2lmVGQyVDNUbHRMN2NMT2dhdUhJNWV1dmdMaGtEWmlXWDNTU2xKdzNvMm53eGNPejRDMUI3SDVqZUR3bkZnTmlxZWc3X3hwcGlZOGt0SXFZNTd30gHYAUFVX3lxTE1RTE50YkhlUkVzaDlVbE1rZk5EQmh1YVFqLUFTVnBiQXRVM3l5M1RuNm4wNndLSnU2THVFaTNIMEp2ckU5Z3lRU29QZnh4enBuR3RrSE1NWThIMUR0c1otUnViX3hsNWhPOU1JNmZ5NWNSUnZKLUlDRHo5NFBKSnk2UjlKbzhiYjZqNWxwZS1KN1hFUi1waWR6YkVBdHlsUzNiV1V2Q2c5aFJESlBjZE9ubUYxMnFCVXc5Q1ZvXzRyWFRfNm00QnJRbTk0YnZXc1lEUEo4YnZZWQ?oc=5",
-        "publishedAt": "2026-12-30T11:53:00.000Z"
-      },
-      {
-        "title": "Educación financiera en Perú: el 70,3% de los hogares apenas logra equilibrar sus ingresos y gastos - Infobae",
-        "summary": "Educación financiera en Perú: el 70,3% de los hogares apenas logra equilibrar sus ingresos y gastos &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSnRUdi11bFZKbXEyMk9vQmw3TVlZellrUmFtdU5xZC1rUE1zV0tyYk9ISFJwY2xZazJGbE02czQtVnhBQjExNDJTWmd6RWUycUgtVjc3RmZ2UXZ2R2RnVVExSi1iUUh0cVNZNV9USHllblk2c2FnZ2lzeDE2U05HLWNxU3JtaVE3UzNkRWdoZHlaaUFRWEc2QVBWOFVJQWFPSm5vVVpWdm16R2tKeXVycUpudUZDd2NWXzA5aGZ3eVdLOXFpRk1Nc2FfVlJiY3pUbWtv0gHuAUFVX3lxTFByT0pCSFJVNUthRWpaM0dCSWxqcjdBT1hNYTR6MlJ3RnJuWVlGRkxaM0MwX2k5bmNQSy1acEhxaGVtYUpJbWNJX2ZRSUxDd0ZPSEV4YS1VOFM4NXJGcVd5VEdXRkJjT3NuaHdXMnNSX1g2NVduRExqLXRUQ3g5cGt6QWZiRU81M0hwQ2t1bl9OajhJS0ttVXhuamdmeWRicUxaN1ZQeU5hQ2hORUdISW5laktxZzZTRnVpWkxHM0ptVlhQX2FkX2plc25zMVA2NFBRd1dHc2lDSEpIRFRUNTQzRkdVM2dnM0lSNnB6Z2c?oc=5",
-        "publishedAt": "2026-12-30T00:48:00.000Z"
-      },
-      {
-        "title": "Precio del euro hoy en Perú: cotización de cierre del 29 de diciembre - Infobae",
-        "summary": "Precio del euro hoy en Perú: cotización de cierre del 29 de diciembre &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ09scDZoM01xNVFHemVRTTZkT1g1Sk5BdTVxUjBxSTNVSC1UQTJwLVV5aFB2UUZmaGxpMHprejhFLWVqM3B1V25YTFJscTE4RzRuZnFjZG1jZ0tyODU2Y3hlbHVJY2R4UjRiQnU1MkVTTUNDdnhLVURLOGNXWDd4bUE3WVFuODFQX2dTVmhtSlV1Smx4YVRqQXVVSDNfQjRjU19OQ29KZ3d4U1E2cHfSAcgBQVVfeXFMTnlnSUtxVWJ4X0oxdzdxUFJLRld1NExBdW9ld2pKYmNIMVBVbkNmUm1BcnhzM1pTZWRuaGx4emJ4eWRYMk02R1o5Qjk1M2w1VDdELTVzRG9IMlRUYnJuaWZlWGJYQXhhVDZhNGdRbFI4aVk4cGUyOTdPMDJ5TzQyV2xZSnkydW1mLVhFSnRaMnh5NnU1Tldqd05DRk85VEt5YnNDYVlzUE1LZWxrVk1FcHdSUmNsVDdjcFB2aFJrTzZNZmJDdTVtSDA?oc=5",
-        "publishedAt": "2026-12-29T23:46:00.000Z"
       }
     ],
     "sociedad": [
@@ -138,9 +138,9 @@
         "publishedAt": "2026-12-19T08:00:00.000Z"
       },
       {
-        "title": "Latinoamérica y la seguridad social - Rebelion",
-        "summary": "Latinoamérica y la seguridad social &nbsp;&nbsp; Rebelion",
-        "source": "Rebelion",
+        "title": "Latinoamérica y la seguridad social - Rebelión",
+        "summary": "Latinoamérica y la seguridad social &nbsp;&nbsp; Rebelión",
+        "source": "Rebelión",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SGNzYVdJem8zWmg0VURrS3BjTUVxTGZkNGVtMHVsbXM1MGIzeUxlOXlRU2daMDg0NHhVYkpKSEh4TDVYbzA4VWxWeGhPODJOUHROaHVpdmVOQ2cyLVpJa2Y3eDhtdE5s?oc=5",
         "publishedAt": "2026-12-08T08:00:00.000Z"
       },
@@ -238,11 +238,11 @@
         "publishedAt": "2026-10-09T07:00:00.000Z"
       },
       {
-        "title": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? - El Comercio Perú",
-        "summary": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUzdvYWJIdWZBNDhlVFBoU3VJUy1OaVA1bWowMGVGUUdVUllmMWVEbF9TbkZ6bnRzaU13czN1ZnNuSzdXYU1zWElWbjVRRVlEVnBBQlhWT0R4YVRKYkJmU2Q5ZFk3V3ZOTGhESmhEU2tXbDNmZHVqeERTcnBreElnQVNTMGRpRDVqVzRfQ0FhSkVydVpXQVRMLWl2TTVrZEExbEo1aGxfX3NPNmo1aVhvb0ZvcTBfZ0E2RnEyR0RZQ3NkTExJR09iV0g2N0lHWmJ5UkNCOHhmNGlUWDNNVFl0a1pUMDNBMDdES2NNU0V6bGxyUGhnU2NVYWRCQdIBjwJBVV95cUxON3R1b0k3a2M2TE8yZXVKUTFVM2xLMTNGRzFrN25PNGR5cVRWNi1RY3dDc0hmZW5PcHUzVldjOVlaOXk5RlE2d0QyVlF3TTZ3UzVBdERTSzg4QVFkZWk0b3B3dU9ISjdId3QzX1FYNGFyT1FISUVILUhnREJFdkJYMWNJR3RDX1k1YXJxNllWMnFKQ3MxMGdjX0RjQUdmVFF5T0VBTnlEWG9GZC1kVXliSFlVVG5oSzAxbkNpUHVfN2hPaWZSTG9JZS1vSTljN2R4RlZocEEycmt4MzczdGNYSmFiWmJVSW5RNEliRi1vMDk2NXNDMERfQmJRcHpQTlVLQ3d2UWg3VTdUUG9TeENR?oc=5",
-        "publishedAt": "2026-09-29T07:00:00.000Z"
+        "title": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones - Radio Oxigeno",
+        "summary": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones &nbsp;&nbsp; Radio Oxigeno",
+        "source": "Radio Oxigeno",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
+        "publishedAt": "2026-09-30T07:00:00.000Z"
       }
     ],
     "ideas": [
@@ -254,18 +254,18 @@
         "publishedAt": "2026-12-14T08:00:00.000Z"
       },
       {
+        "title": "Plataforma educativa peruana que ha atendido a más de 100.000 estudiantes recibe reconocimiento internacional - Infobae",
+        "summary": "Plataforma educativa peruana que ha atendido a más de 100.000 estudiantes recibe reconocimiento internacional &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeW1vSVNBaWdzUHd5SnRmMEpQVzV1LTFoX2ZfNHBJTlBwQ1Jub1p6SThaWlg3TkZ2Y2dNTF8teGZVUjE1cThTQ1NMb2RKRW1PeFJobThROTFZRXVvcXd3TUJCTUN2Q0NIMTVZSFdzQUNDRkVmcFBHRW1pNlU4a1l5Mi10cUFudFZ2WlF0MmgtNjQ1cHFGLWF5ZG9ya2k1NU1MNWtYeWZ0TENLRGYxZVM1SUc3UmtlSm5mOFh3OUNnZEdBclFMNWpCS1NRTDRPbllhVG04OEgwRi1ZWEZMM25VelUxaWhWUHZIRExaTTR4SkhXd9IBjAJBVV95cUxPRG0xMkE0Nk9NcHJOaTZQWW1hSC1NaTRRUTYyUVF2T0I0XzdOcTBTb1RRdVNiMzlmMzJpcGpLX05tT0s0U3pnWXJuMHNRaEFiR2tpM0VPLUtjZWYzZHpzSEtfUF9GOEdrVGZzcGpURDRFR3JjOFdtN3ZHNjFwQTZyaUZLRFpJeFczXzV5cFdjYWhYT0c3ZjJuSEhsTXlGandxcVloYTJvWkhYWHA5b3JsSDRkYmpMejRRWGtPQlFZWEctZXFPX3FBbGlHZE5neXZuc1BmTDRGVUdjU2RHNkUyaWFKOUIwNnMyaWpTQmd4VzZ0bFhqT21ka1VwNzQ4ZHAycHBib1lGYXlwZm81?oc=5",
+        "publishedAt": "2026-12-11T08:00:00.000Z"
+      },
+      {
         "title": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica - La República",
         "summary": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica &nbsp;&nbsp; La República",
         "source": "La República",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXN3ck5mcUg4Q1d0bzMxX1I3Q3R6emRfeV9ZWE1GQjhsVEdwOTdCV1FQV0dER0RqXzJVdVFudzgzbHVGeUVHc1hiSm81blgzSjZYdnFoa0VhbktPVnNjZGtMcXh1akpqdElMRWIzMS1HLWZ0Ykt0UkJEZUNBXzAyYURxelJNOEo3UHN5dV93YTZmVzI4WDlWcV9jU09NY3ozdXF5QVhIVFcwcXRGN2ZGRTRmX3Z2MWpGaThMcdIBwgFBVV95cUxNYUhIQzdfN250Z09tMVhLVExueVA4RXlZZFlMR2hrLU5jSUlSZXZNMW8zRy1zOFZQYUVEMS1GVVhuT3Brdl9OTEE5cU91QjVDQm5lUEozeS00b3k1SkdBeDdQMkpDc1dOUkQyWXU3NHVKZUhwZVVWdWVTQm9kVlZQQXhZOXRkcktDSC03Ni1KaG1BRGx6NmtLRmhPSFpodUV3Xy1vTktiS3lURC1tclRubGN2TUR3Ti1IRlhxRUdpOHI1dw?oc=5",
         "publishedAt": "2026-12-09T08:00:00.000Z"
-      },
-      {
-        "title": "Amazonía Futura reúne propuestas para impulsar el desarrollo económico y la conservación del bosque - Infobae",
-        "summary": "Amazonía Futura reúne propuestas para impulsar el desarrollo económico y la conservación del bosque &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPelFRYjVFaWJxZWhCbVI2enFIVUJaZ2ZENG9mSTdIdDlKa2U0aTNKWHY1VGdIVUFOWlllU25SX2poYjFjNFJUZEQwQkFfN2NrZGNvX2J5NllEOFZRbW1oUXYyZ25RMXRjY3VDTHJBMm9DY2NJaGEwRF8yU09yUnNQZmdoakZ1RXk3a1M0QUpoQk5nZkxhZVB1UHBNdkk4NEcwbTRIYzNaZHFFSmtfY1EwSTVtb3NxN1Q2YVp4dFdLSDlzTDl0TmlVVk9GNVR0R3ktSHJMUHJNNzY1RUdwRWNNcjQzVXQzZ9IBgAJBVV95cUxQYkdUV0ZHMlRwb0VFaGZ3OWFEQm0yRmN4NVBKbExDUFNibkcwWWFDR19pbnBsT1JGTkkwSDd3ZWRsYlN2VldCTFp4dllFNWQ2UVhta195cEJTa0NTMWVvV3BBckthS0FFZHRtLTBIZElETkZhcGxiaXhza216SFlhVW5JVnNLS3kxbHg3VFRJWXhDeDhXZ0wtLWdKNlJPaWQyZGgyRmNHdG5MTld3ekJpZXFxQjJzTktlVmJPZlJWTmpQT0tpR1JtazlNMjhqZFNQbVN5dHhUWlNZd3ZqUm5uTW42cjdzdUtJbGg5R2xhMWw4WVpoY2s0T0UzWTkxYUdM?oc=5",
-        "publishedAt": "2026-12-07T08:00:00.000Z"
       },
       {
         "title": "Universidad peruana lleva agentes de IA a sus cursos: 850 docentes ya están certificados y busca llegar a 4.000 - Infobae",
@@ -354,11 +354,11 @@
         "publishedAt": "2026-12-22T08:00:00.000Z"
       },
       {
-        "title": "Inteligencia artificial: ¿por qué fracasan los proyectos de IA en las empresas? - El Peruano",
-        "summary": "Inteligencia artificial: ¿por qué fracasan los proyectos de IA en las empresas? &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM0NKaXBiSmJRMUtXMDhyWFRGRW10SjhJS1BiMzVpY3YzTHNnRkkwckN1bFFvOThJUkFuSWYxaHJYTnZBS3l0NVhZSUlkQUdiSFFlb1VzSHcxWjlrM25lekw1Z21MbXBBWGM0X3d4WkJUcy13NlY0bFJyWVZncFlUV05nZVVkM2ktUFBIdWRFYVlpYkNPc0NhUjVuZWZfT3RyNDgtVGE0TnpIUS15eTBJZlFR?oc=5",
-        "publishedAt": "2026-12-21T12:38:00.000Z"
+        "title": "Perú va quedando fuera de la revolución de la IA - Perú 21",
+        "summary": "Perú va quedando fuera de la revolución de la IA &nbsp;&nbsp; Perú 21",
+        "source": "Perú 21",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVlVSDFudWdMeXB3TkxZZTE1cnFpMmR4UjhpZXNOTVVpVi14bzhfU3RsTG5ZNFZYZ0RnVl94SWJGWnFRQXB1Q09kWU9MYW1TU09uYVEyVFZFNUdPYW5iY2pjdmtFUTIwa1YzNV9FczRZR3ZvYjZCYXktTThyTXBSbUJlRnNfampHNEtzcGZyX0s?oc=5",
+        "publishedAt": "2026-12-21T08:00:00.000Z"
       }
     ],
     "tendencias": [
@@ -442,6 +442,13 @@
         "publishedAt": "2026-12-26T15:38:00.000Z"
       },
       {
+        "title": "¡Lejos de la televisión peruana! Karen Schwarz impacta al revelar en qué está trabajando tras mudarse a España - Trome.com",
+        "summary": "¡Lejos de la televisión peruana! Karen Schwarz impacta al revelar en qué está trabajando tras mudarse a España &nbsp;&nbsp; Trome.com",
+        "source": "Trome.com",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcEFmMm9rbk1QMC05aUlQYnY4VURxdzZleVB1Uy0tQ3EzbEp0UlctRVBVaDA0WXp3X096SXI5RU9PdnRyUGM4a2Jka3JJTTBZOW01d3lWLVFvMW5nTThPZ19MXzJKZjE1Um9rOG9fcEc0SEdlT0dYTEVia1c5UmtuUUdFME4xOU1yVkdMNk1UR2JjMHl4QUdjV1BobV9HTEtObGkxQ2p4VVc1Vm9qU0x4UkN3NzVTeEowVHpydGdMNEpsOGZjRTF0ZWQtTS03MTdjWlA3UXRBNkQ0bWg2UVdJMXIwSldqUHZ1VFhVT3hDQXB3Q1VKVm9acElxdHRmLW9JclhUMF9n0gGaAkFVX3lxTE92MlNzU1lDSC14VXVmTTdvTFlkMjNTeEcwcDRtMExFb1FIWWQ3Ty1qRHFrY016eS1zNVJPbGZVU3p1TWVVTWVteTRmWUwxdFNFbkdJVEFiOFQ5OHdWUS1SYTVCSTUzdzFUSUlGMDBINEdlbjkycERVaEFGclZqVUt1ejFBS08xUXRnbzdlUXFhc0xEMUVUR0QtaUl1T2FRTG1CS2dWMXJsdVBoelZGM2xsQVFmaS0ya3JNcHBjWmlPeVhfaWxoZzFwRUxjeVNYbXlNZ0hOdENpMGpJTlBNcHB4dFlLb0pqbktGLWtzbHJfbEZ5RnlqVm1JaS1WYlo0dUp6VkhGQUliSlhjdWxUa09MTWthSkJZdnFrQQ?oc=5",
+        "publishedAt": "2026-12-11T08:00:00.000Z"
+      },
+      {
         "title": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" - El Popular",
         "summary": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" &nbsp;&nbsp; El Popular",
         "source": "El Popular",
@@ -468,13 +475,6 @@
         "source": "DSN Noticias",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVE1hRW1QLXZyV0dldHg4eEdCLUloSVhSR1JoWWNYb3VQZFdSY2RIMXpZYkp4MmozZ0hmN2xVNmo1QS1VWHZicDVCTHBHeTJreUtyMk1zelVxYm85eC1qWTNta3I0QmE5MFBHQkFSUWtYU1hIS2txdUFCNkRWdTR2eXJlaHhpUnIzdm1HNnBPdThtMXhBVVluN0hXdUJKWmpVT3hkVDVYX3RJTGs?oc=5",
         "publishedAt": "2026-12-08T08:00:00.000Z"
-      },
-      {
-        "title": "Un reality de adultos mayores, un concurso para Corazón Serrano y más: América anuncia sus nuevos programas y los espacios que seguirán en 2027 - Infobae",
-        "summary": "Un reality de adultos mayores, un concurso para Corazón Serrano y más: América anuncia sus nuevos programas y los espacios que seguirán en 2027 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWENnNXFWWWQyYUJtMllDN0YzUzRSQWIxbndhSTJieHhfeUhyRzM0RGRlXzhEcjliMF84REdIMXBwbXVEck1FRm1vS0otQWt3WjluZENSRTBSZmZCQTFFOWcxTGNXT3pDcEZUQm1JcmFqdUtweWN6NHlIbExJYnExZ3FXaUl4WHJBZ0F5VkV6SU9aam1IaVp0NGVnZ2djSHlOWEJiLWtLbE5mai1OQmphS0FBUWxYb1lwbTV4a3VtV3lkV01VMXk3MVoza3llSDNfZVBfYVVSczhmM3JVdlludXFQdUJDaTdIM3kyRDFfNzFfcmd3OEpfNEdmQUlLTGh4Vm5JeVJjUXJjOEhRSnpR0gGqAkFVX3lxTFBQM2ZCMlJEekUyNFF3dHkyVEtteFZlVVNveWtqT2NFU3phTXMwZE5HTkYwVHlvekJyanU2S3UydTRHamltX0xNVHh6SzlkZjc3ajREQmt0YjZBdkM2WFVvNGZfbXM1TFNJWkw4bWpOR2M0RmsxdTd0S3pEdU5DZHNDV1dNeUl4VVZneG9kdUpLNHhxY2RVQS1yMEdpek9TalVuWHFiVUdVelJReHBfNVdQU2k3QWVNaDM4MGd0Q2hLRFBGaklVTGYyTDNWeEdOQW5EbVRVb2tYN0VZY2ZMZWJwem9VMUhJVHZ2MzZOOVctZnFfcUY2VUpBUkw5b3pJWFVyaUk3TWhuaWtJWlMyck94eGJrZ25tLXlwZTF0Z2VpanhmRkNuQ25NNlE?oc=5",
-        "publishedAt": "2026-11-28T08:00:00.000Z"
       }
     ],
     "cultura": [
