@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T01:25:05.043Z",
+  "generatedAt": "2026-12-31T08:44:52.440Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -73,11 +73,25 @@
     ],
     "economia": [
       {
+        "title": "Nueva ley de contrataciones públicas: Congreso propone impedir licitaciones a quienes adeuden más de S/ 27.000 al Estado - Infobae",
+        "summary": "Nueva ley de contrataciones públicas: Congreso propone impedir licitaciones a quienes adeuden más de S/ 27.000 al Estado &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQak9oSW9vV1FycWFJeGJxRnpjMUNDTFF5WEYyMWZoUGozSVRESVhyd3VZU2JPcUlVYm0xbnYtRUx1Q0twXzlUS2htbXZ4Zk44Q3VvZ1VUc2Jlakg0bU9YbjVfS2NiQW5EaHhrOC1hYzN2MUl1QThqbGpQTTJWNjhvTXhBTHdSNmJmUmR2Smd6NUMyOFdaQ2lsTzdycUFhZ3FUWEp2VVJ5Unl5V0xSc2NCYVUwMkljQ2hsVU5mQTA1S0Y1UUNDTS13bl8xRzNQOTVLNi0wcS1vQnhReUlIN0d3M0tQUkhLMllodFdsMjFKa9IBigJBVV95cUxQSXdoRmdBNmp5MWFMay1QWWFKYlFaNWt6eDQ0QnJlNXZBSUFnQWQySy1OeXJGOE1PajNKcmU1aHNZSmRGVy05Rm8zNktRckRfLUdJM1J5TExkVWpWMXNtRXI5Y0U2UlJNMTlHOUhoY01DbjJwU3lYd1ZGT3FZbm9hZk5YWGNNazZxcHJmV1RvMWtNb0hkN0EwZVhqWnpCa0hzb3JVa1hqSW5qVk90QnVmWS1McHE5dnZvckdjUXhvQm0xYVBnaFFnYlRDX0RIUk9CVk1vX1ZRbTJ2Rk9zaHI5bDV0cjg1a3puLTZBY0hzT3ZrN2RCVmNpbnhHVV9Ld1dyY05hTnBuaFdqZw?oc=5",
+        "publishedAt": "2026-12-31T01:52:00.000Z"
+      },
+      {
         "title": "Perú sigue rezagado en turismo internacional: Chile y Colombia ya superaron sus cifras prepandemia - Infobae",
         "summary": "Perú sigue rezagado en turismo internacional: Chile y Colombia ya superaron sus cifras prepandemia &nbsp;&nbsp; Infobae",
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDg1eVo1WTVxM0FVM1E3NHpkbkgydnBCeE9ZVDVnNUs1b29VYkotTFF4SVFrUkNrc29CTXgzdkhjd3lrZGF2MmJqTFlfaFNMQUJfVm1BcGYzSk93b3VXQUpMZ3kwYnN6OVVjaGZYLUw0RExUN1hoQUdpeUFMbEF6Vl94ZkN2LXNNbzN2XzBCOGMyUURfTHRlSU02em01X1pOZ0JBTDZia1hROGVFUVdxd24zelEwRDZaMmlidVA2Uko0R2hNWi1OQjAtMUdxUEtoaFZIVdIB7wFBVV95cUxOZ2k2YU83NUpqdjJPUHYxNl9PVEhhLXNDSkJjY3IyWUI0LTdrQXQ4T016X1FPRnB0VzJVMHQ3MF9iOEw2WllSajFZejdSblRhaTNlQWxPQU5ueHNqUmhtMHhUSV92b1Rmc1lzNThkU1NGaVVrUm1CRFFObEdQaWdLSFVpWldnWnR1Z3BFT242ckxjN0VQMnZ4S3R6X3FWWkpleTNPZFVfUnhmWUYydUFLMEJEc2EzNHBzY1dfTk15dVc5OWx2ZHhlc2lfY19IaVRBMlVKa1BveU1NWXlQeHU1ZW0xZVM1RmpwVUtSMm45UQ?oc=5",
         "publishedAt": "2026-12-31T00:32:00.000Z"
+      },
+      {
+        "title": "Bono FEN de S/ 200: casi un millón de personas recibirán el subsidio por Yape e Interbank hasta el 7 de enero - Infobae",
+        "summary": "Bono FEN de S/ 200: casi un millón de personas recibirán el subsidio por Yape e Interbank hasta el 7 de enero &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmdjUGN5ekZLXzFqUVN4S2tqMU1NYWVFT3djV19xdlhpbnotUzA3VXE3REZGU1o2YzlXLWl2RFpFZGlSell6eWtPaG5vVlBYT19JcmN3T3hVQ1M3NnUyRTg3OE5NTHd5VDk3bWxhVEpBYUtmS1I2QkkyMFBFdTBObXhqRUwzaG5BUm5oUE82Y2ozSnBYbjJWaVNfM3YzdVd2NFpVY3VHdlVKbmpSV3lKVHBJczlFTy14ZjB3Z0NyQzl4UG9HTG5nWjBDT3dfX2xvYUNyZy1HWjNWZmo0YUtncDNn0gH8AUFVX3lxTE9qQndYZGtheVVfSGF1NTlEZmlyVE44b2p0Y1ZneEZxamNqVzMta1BTSWdmUHlaRHlzcDFUOWlBV29PZ0Z3U3ZfdGEtM2hCSjNCaXdLaU40RV81eGVoenkweVpiQVN6QlNselJ2RG9FM0I2ZnA3NGo2c2hON0xmZk1iY2V0SS02ZGpETHpsZHhYSVlhX01jOUZwMG4wVzczV2VhdFVlZmdZSXhSeV9NbVdoUjdoZ2hlNnVYQktLTXZNWER3M2lsZDYtcHFpTVJYZy1VTGNuLXFPUEhDODVaM1dTMUxOWm02VDZwY3MtMDJ2V3VibnpodV9hSy1MVw?oc=5",
+        "publishedAt": "2026-12-30T22:22:00.000Z"
       },
       {
         "title": "El Perú cierra el 2026 a dos velocidades: crece, pero todo cuesta más - Diario Altavoz",
@@ -113,20 +127,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOczk2aElVMmJpUjhzOUpjSWt1UnQtaEdMbHFQQVI5MzlOSWZoNWRUWXl2Zjl1bi13T2FSTklFSzJwRzJVWUNQY1FYcjM5ckxQX1N6NjJ1OC1HMXhHVTlfbGt4NkFfdDZ2SXRnaUFCeDBvMmNqTF9BTEkyMU4xSXBaa3dyUGI1YWlmcXNFRTh3aW9oTllveVVmX2VLY25ldlp5YTdPeTVxRjhQQ1duUFJlVUhoY0Z5WVF1bkFvZ0JXS09DQdIB3AFBVV95cUxQbnZmWXBzREw0dmxyMnJvZ0k1VEU4TE5qajBMWGd4ZGFWNm5JY3BmVW0zSnB5eTZMeUIwN0UwRU5MVkNleTAtb3NXOF9zNzhQOEdfV3JEVjAtbkZBVkNjTkdkSXRBRG1MWFlPR2hIb1ZyRE10WVRXemlBcXM4UGlWYW1VTWI0SkJVcWc3OGNsNEJCVjZud3VkekNxMWtSS2FNUE5LMWY2RUhRTTN6TnZPaEpPc3hiU0pYVWtxLWdoM3hWV01XbnRqYU9PWE8xREVmdEUyZGRVY2ZMMXZo?oc=5",
         "publishedAt": "2026-12-30T18:16:00.000Z"
-      },
-      {
-        "title": "Bono FEN de S/200 comenzó a pagarse: revisa con tu DNI si eres beneficiario - Infobae",
-        "summary": "Bono FEN de S/200 comenzó a pagarse: revisa con tu DNI si eres beneficiario &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTkFKTGliRDlEYjBBWktUUW5NcUF0bnN2TTViVzJ2YWVqa3VRNzA2OG9yRDA1X2NYeFBWdi1ZN2ZONEI5c0Nzc0FjZUZNR0lLQVp0UGZ3cGhSLTVZX3dwblB0b3d5RVpnNTdFdENjd1o5SHZobEF3cXUyME91bVNuSXpyUVZBc19PYlQ4V2JhTjJaZWRrMHZBdmljN2Q3NVEtOU9vX0ZaZlljdW9XYmRCdk1RVkV0QWl3YUdHOE9jQ2ZMVE1KQ0V0TWl3eGNGX2RXVlpOc2ZqZFppRVpSNUo4TUZn0gH8AUFVX3lxTE5CSjc0WXRINmVwWVZuY0hmZHdYZkxzZEZCNlZjX1NnZ1Vnd201MVdCek5HaEVLeWtucjFTSEh2MEt4Ql82bzVrbzJwUk4wT3lPZVNfaFNBSlRVRmNLY0V6b0FjaDlkNkwtYnRFNm9mQ0J3c2ZCVlRyX0xGek9HZHVUN3gtXzhmMjFoRmRzX2JxdzBaYWFWa2Y3MnZKbjFQakNuQmF4dkZURlRGR2lhSWVIRHFxTXpSYjZCMnJ4NmpIeVMzS0NpYXQwY3ZtZUdsejFTZXEwbmtOQWptdWI0NzZ3ZnplOEpHTzdxbTVFSEhVVnZKQTFvOXFVWXN3UQ?oc=5",
-        "publishedAt": "2026-12-30T17:08:00.000Z"
-      },
-      {
-        "title": "UIT 2027: Gobierno fija en S/5.700 la Unidad Impositiva Tributaria, ¿qué pagos subirán desde enero? - Infobae",
-        "summary": "UIT 2027: Gobierno fija en S/5.700 la Unidad Impositiva Tributaria, ¿qué pagos subirán desde enero? &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdHF2ajlQT0FRMHlsdVFtMXFhS0lVYlVKcUFrUHI5eWg4MDlTQ2doS3BuSTVPUVRudkYySU5xOGlETlVTcUFXMHFOQ3RQYXZJQ3JkMXl4WVpfeDA3Y2xsQ2xlMkYwaWZzN2phS3Rya3IyVlRKWFBaUHBVeEx6cHlmZ3UyQzE5SGh6NE9WNGNFNTNXS3ZoalVETFVqZE5kSlhnSHJkSm55cFJ6NkVTVnh4V3JyN0NuWG5SRGRlc0NiVnA5VkNfdHN5M1FCendTMDDSAeoBQVVfeXFMTWp1cjJHTkNuTzh2ZWFXTk1qdm1sNDZlS2k3THBiWXA1UUEzWHI5aXdUZGJzcmdOMEdIeW8wOFBDV0V5eVRzNEIwZGNkdl9fN1pQazE4aVhWZGNaVnI1TE1KX01EcC00N2k0ZzlrbGhqa3BocGl0am13YmtVRExyWkx3M180NzRvS2R3b2pycjdzY2lLVVp6RXBXdF8wcDk1c2NvME9zVjdISE0zdThOaU5wdHlkWEZMLUtwcE1nZ2tPMC15aVBXb2pMamdzeVZGSTlIRU5MdXVqcmJyNFpnc2UzaVlDbmlPZmZ3?oc=5",
-        "publishedAt": "2026-12-30T12:11:28.000Z"
       }
     ],
     "sociedad": [
@@ -166,6 +166,13 @@
         "publishedAt": "2026-11-21T08:00:00.000Z"
       },
       {
+        "title": "🇵🇪🔄 ¿LA SOCIEDAD PERUANA ESTÁ CAMBIANDO PARA BIEN O PARA MAL? Las nuevas generaciones, los cambios culturales y las transformaciones en la educación y la convivencia están modif",
+        "summary": "🇵🇪🔄 ¿LA SOCIEDAD PERUANA ESTÁ CAMBIANDO PARA BIEN O PARA MAL? Las nuevas generaciones, los cambios culturales y las transformaciones en la educación y la convivencia están modificando la manera en que vivimos como sociedad. Pero surge una pregunta importante: ¿estamos evolucionando hacia una sociedad más consciente ",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb1Y1ZmlRVUJuZkVNN19sREt2OHh0emZ0S183S2ZjbFdsaHUyX2M1ak45OXN3cVQ1ZHhYdVd3SlFiTkVfWDZ3d3NIb1Q3ckItbFpocnVyeGNMS2tLSFluT1V5YVFMOWRWeU9VT0gxOG9WZE1GYlo1Q0JrM3l6V2lHeWwwQVE4MENtSHpNeEh5WXFGb29MbHV2bUlhMDVZbkdRaWtoTWxtRE1Gc3ViWi0zLUZPa19aYjM0Sm5mMzhIRWNhNS1sZWFWOHpORW1Dek1Cc19KR1NGY1lkdXNEbmVOR1Fmbw?oc=5",
+        "publishedAt": "2026-10-13T07:00:00.000Z"
+      },
+      {
         "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
         "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
         "source": "La República",
@@ -178,13 +185,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
         "publishedAt": "2026-09-21T07:00:00.000Z"
-      },
-      {
-        "title": "Minería ilegal: un tema de derechos humanos - ComexPerú",
-        "summary": "Minería ilegal: un tema de derechos humanos &nbsp;&nbsp; ComexPerú",
-        "source": "ComexPerú",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTG9xVGxWRmg2R1BwNlFscFlBM0lfZGlSRzZpXy1BVHF4UHNseS1GYlA4Y3VNOFJ3NGo0VXFYNnZTZGl3NUliQUdJMmVNQkRta25zWFA3UmNBNHI4TXF0UEx2Y2hNYlNPVFl4Q1pQbEN2cHhmUzAzUlB1MklNTGhZUHBZSkRUQ0k?oc=5",
-        "publishedAt": "2026-09-18T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -247,6 +247,13 @@
     ],
     "ideas": [
       {
+        "title": "Innovaciones tecnológicas y bioeconomía para la Amazonía de la UTP - Perú 21",
+        "summary": "Innovaciones tecnológicas y bioeconomía para la Amazonía de la UTP &nbsp;&nbsp; Perú 21",
+        "source": "Perú 21",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaXlZM0xVWVdHaW0xNjIyVFlYQWlsYm9OZHlPSDh5OFhteldfVFhleEhCblplOWVrSU9pcWgxSndPZ1Q5WGpObmJNbjFpeDU2ZjM2Sk9Bcjd4SVJsckVKN05KZm1FdjMtNmUzdjRGSk1fTkJfWE1vUEI3M2lRU3hBLWE3cjExa1YweDBKQmk4S043Rldv?oc=5",
+        "publishedAt": "2026-12-16T08:00:00.000Z"
+      },
+      {
         "title": "¿Cómo impulsa ABB la igualdad de oportunidades en el agro peruano? - (VIDEO) - Agraria.pe",
         "summary": "¿Cómo impulsa ABB la igualdad de oportunidades en el agro peruano? - (VIDEO) &nbsp;&nbsp; Agraria.pe",
         "source": "Agraria.pe",
@@ -254,32 +261,11 @@
         "publishedAt": "2026-12-14T08:00:00.000Z"
       },
       {
-        "title": "Plataforma educativa peruana que ha atendido a más de 100.000 estudiantes recibe reconocimiento internacional - Infobae",
-        "summary": "Plataforma educativa peruana que ha atendido a más de 100.000 estudiantes recibe reconocimiento internacional &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeW1vSVNBaWdzUHd5SnRmMEpQVzV1LTFoX2ZfNHBJTlBwQ1Jub1p6SThaWlg3TkZ2Y2dNTF8teGZVUjE1cThTQ1NMb2RKRW1PeFJobThROTFZRXVvcXd3TUJCTUN2Q0NIMTVZSFdzQUNDRkVmcFBHRW1pNlU4a1l5Mi10cUFudFZ2WlF0MmgtNjQ1cHFGLWF5ZG9ya2k1NU1MNWtYeWZ0TENLRGYxZVM1SUc3UmtlSm5mOFh3OUNnZEdBclFMNWpCS1NRTDRPbllhVG04OEgwRi1ZWEZMM25VelUxaWhWUHZIRExaTTR4SkhXd9IBjAJBVV95cUxPRG0xMkE0Nk9NcHJOaTZQWW1hSC1NaTRRUTYyUVF2T0I0XzdOcTBTb1RRdVNiMzlmMzJpcGpLX05tT0s0U3pnWXJuMHNRaEFiR2tpM0VPLUtjZWYzZHpzSEtfUF9GOEdrVGZzcGpURDRFR3JjOFdtN3ZHNjFwQTZyaUZLRFpJeFczXzV5cFdjYWhYT0c3ZjJuSEhsTXlGandxcVloYTJvWkhYWHA5b3JsSDRkYmpMejRRWGtPQlFZWEctZXFPX3FBbGlHZE5neXZuc1BmTDRGVUdjU2RHNkUyaWFKOUIwNnMyaWpTQmd4VzZ0bFhqT21ka1VwNzQ4ZHAycHBib1lGYXlwZm81?oc=5",
-        "publishedAt": "2026-12-11T08:00:00.000Z"
-      },
-      {
         "title": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica - La República",
         "summary": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica &nbsp;&nbsp; La República",
         "source": "La República",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXN3ck5mcUg4Q1d0bzMxX1I3Q3R6emRfeV9ZWE1GQjhsVEdwOTdCV1FQV0dER0RqXzJVdVFudzgzbHVGeUVHc1hiSm81blgzSjZYdnFoa0VhbktPVnNjZGtMcXh1akpqdElMRWIzMS1HLWZ0Ykt0UkJEZUNBXzAyYURxelJNOEo3UHN5dV93YTZmVzI4WDlWcV9jU09NY3ozdXF5QVhIVFcwcXRGN2ZGRTRmX3Z2MWpGaThMcdIBwgFBVV95cUxNYUhIQzdfN250Z09tMVhLVExueVA4RXlZZFlMR2hrLU5jSUlSZXZNMW8zRy1zOFZQYUVEMS1GVVhuT3Brdl9OTEE5cU91QjVDQm5lUEozeS00b3k1SkdBeDdQMkpDc1dOUkQyWXU3NHVKZUhwZVVWdWVTQm9kVlZQQXhZOXRkcktDSC03Ni1KaG1BRGx6NmtLRmhPSFpodUV3Xy1vTktiS3lURC1tclRubGN2TUR3Ti1IRlhxRUdpOHI1dw?oc=5",
         "publishedAt": "2026-12-09T08:00:00.000Z"
-      },
-      {
-        "title": "Universidad peruana lleva agentes de IA a sus cursos: 850 docentes ya están certificados y busca llegar a 4.000 - Infobae",
-        "summary": "Universidad peruana lleva agentes de IA a sus cursos: 850 docentes ya están certificados y busca llegar a 4.000 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdXZZTmlOOXlpNHNIN2tfaXlPdE5JYWJRTktDR1YzWm5XamliUmFwOThYVDd5anlRREViYU1FSThiMzNVbHc4MURqNjVCc3daRFdwdkpwcUJFMENxdGRBQ2ZEdGFDR3pFZkN1eVlZUVhsbVFZWnVoOVhRTVNvSkNEcTZPRjZLX0lFWjRNc1RLSWh4RXllV19YR3FyZHlBZFYzYlVmZjN0eXpzX29sUzhLaWduNjdHSUZJdnNGUFdUMWZDMF8yRi11d1ljLWNMVVZUeHozUmdVMUdTWTRVdjlsOGx3azF2Q2ROVW52MVJFVk9TQjjSAY4CQVVfeXFMTmQtVENta2xVR3hhVTJzSGZIUWp5cmZFUXR2THpiajlnd0R3MDJiTDhBaTVlUnNYRGNwNzBBd1YyV3JPTDRrT3pxUWFLV1RvN1ZWajVNUks0bkhVa2IyUHNMRllmcWJYay03aE80bUdienpXWGstZWFCeTQ1am8xeW1SZGZ3aTZISmlJSmJSRDMwaE1ubGJubzNwR2dWRExyQ0F0dFlOb192OHp2RFJRLUhvcEZGdy05ajF1cnhrd3RSOHVYQmhPZ1RhaTVUQVQwTXhwcF9HLUJWYUkzNm5COWlTRXVIYjZ4R0wtRG0xMkpIbmdXM2JQRWhRT1pSaTIxZ2FScElnNWxkNi04SmxR?oc=5",
-        "publishedAt": "2026-10-28T07:00:00.000Z"
-      },
-      {
-        "title": "De la contaminación de ríos a las biocápsulas regenerativas: escolares llevan soluciones para sus comunidades a una final nacional de innovación - Infobae",
-        "summary": "De la contaminación de ríos a las biocápsulas regenerativas: escolares llevan soluciones para sus comunidades a una final nacional de innovación &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPOF9kU3hOczFWbWJjOTM1Q0hOQVFMRUNXV1NNbkFHZG9zMEluVXU5QWItUGRET0FPNi1jOEZ5WkdNOXBqbDcyRENxLWI4a0lCQUJXcTJjRFd5bFc3Wi1tYllXcHU1c0pZc0pCMTNFcU84WkpVeldHam1ZdDlOc2UzNnNUajN4c0NMLXZKM0k2cnZFSERaU0Rwc2Ntb2dYUFZDUUs5UXVTZ25tRUp3Mmhxbl9Ub2R0V2N4ZDRCSEViVDk2TFdaYXgweWM3WXJIMzBMbDE0RXhTQWo1bHF1NFhhbExwT1p2RktfcF9BYTZESk5nanU1UE5Ha3ZSd3IzUk9tQkVvVVcyNHEyZFBObDF5eVBsNFMtR0VLMG9RdzZ0VjfSAbsCQVVfeXFMTUVhdGFGRU13WTZZYmhTZlZJTEtQamQwdklheTlIM2dmSWpLbFJseFNsaHppUnFXeEFZc1BRTjVLRFRJa3N2MzkwcDNUNmtmZkxSdFpCSGFiRXFBdEtHbFZGTWlsb2JmVVc1ckt3UTVqa3VhbkpCY2lQaFRpWUk0dVM3b0p5N0UwbTI3NU9WcmFYalp1SHBOSFM0eHdJOTBDTnE2YmdBcVNXRFpCNmJzX0Q1S3pGek9lT1BxZDdNLVJFZ09DQlZJNzhjSHh5RXJfRFM1WDM1S0x2c2N2VGRYcUUxR1pTb25zVVhnNDdRd3FPaUczWV84S3U2YkhJN04yb3FSNGx2M2hxdTJ4YVQ1R3l1NU9DeVpXUmIySjd5QmxzOXdsa1hMTUVNWXlEUF9FR1JoUUJncHplemFJ?oc=5",
-        "publishedAt": "2026-10-26T07:00:00.000Z"
       },
       {
         "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
@@ -301,124 +287,24 @@
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
         "publishedAt": "2026-10-05T07:00:00.000Z"
-      }
-    ],
-    "ia": [
-      {
-        "title": "¿Quién es Alexandr Wang, el jefe de IA de Meta que llamó “estúpidos” a los humanos y predice que la tecnología los reemplazará? - El Comercio Perú",
-        "summary": "¿Quién es Alexandr Wang, el jefe de IA de Meta que llamó “estúpidos” a los humanos y predice que la tecnología los reemplazará? &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVTBPbHVINDZRRDF6R0tDY3lpeVlBQVFwZXZzM2tpQUZyWGkyQlQycEJJb3YzVm5peno5U053Ulpmcm80WHB4akJVd1ZXM0JrajZJSmJqS2JLUE1aaTZVQ2JaV2pDWWRzUWtoUXZ4NHhCVk5mVmJTcmFLRUhYODJsamRKb0FmM3FkY2NuVDItWVppMWR6ZEV5LWFjUm9lRDNYZW1YbEdBakRodVpuU3R6eVRSNE5XeTdfWHJJQlBTUWxuVkc2ektWajhrWTIxOHlfcUoxS2FBSFNFUU9GMG1LczNib053Rl9PVk44aktKMXdyZHpzcjhnQ0RILVpIMDhkbTE4VEVETHZIM0xsUFctSkhmMUNUQTDSAasCQVVfeXFMTURsR1hWNGtDSHk3OWNXOEc1YjdEQ3g0QlltcWczU2RRRE9JSHU2Mmx5ancxdnNMZFlCSnpJemFnRXA3TkdjOVFlQk9CemRJbmhYWVcwZnVrUExESEtpVmE2enBibnNPZlpCTEVmazlhalZpWVZQbWRvZ21QNVF3WW5xeHVET1RvbTRKU0JSYnJCN0FCVEQ5T2QwYklQdkppTlYwTjc1Rkx1bVNab3d5NG5lcG9ISFdwODl2UU5IcExySU5IYjU5UFBqNU1DWDl5OTRhRk1lemFwaXZIYTgzYWMtUXVSYUU4RmFTb2Q0UXpSVk5jQzVPSlFwVmFpS095Nml5RnprVTNCOW1UeXJkSzRtdUZtdkhqeTZqRGJIM2lwMU9iMmNHeWg4RG8?oc=5",
-        "publishedAt": "2026-12-30T15:08:20.000Z"
       },
       {
-        "title": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales - El Comercio Perú",
-        "summary": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR3E0TFdvYl8yTXprY1FYd0hkMTFnaTZwcWo2dFY0QUh1d3FfLUk1bWJtbEZlTWRRQ2VpbUh2QXgxQWJ0MzVsdkl0N1o1Mm8ybzZpNlZ0SUt4WDJCRGlPZ3lLRENoVFhTWlBQV1lBWXRhYjZlWWZCZUgwdEhUeDluUnRtNFpRUm14aGVuVW42UWNFa0xyN1huaU5fcHNGdW10Sk52emIwTEpSWl9xbTVUV2NWaWR6eVlWTnAyclpIeHhadkNBaWgza0o0a0NSUXhKZHhhaFNwQkVIM180aVBMcE1tcjdyT2Z4YVRwTy1PeFZfbHVBVW5RWGV6UHJYcjZSeWdEeWpQWXYtYld6SnfSAaICQVVfeXFMTXRFVWV4d2l4a0ViaDdBQjFqTWUwOVZSSkxlWUN1N05FVFp3bUh2eG16S1l5bHN4NXVWRGktZUM2T0szRzUwUDg5X3hlVGZtbndTLWE0MEJuOHpqS3gyTUJaZTVteC1JS1llOXo2dnc2UVMtZGFscHdzakZLQ2w5WnJxZURWVmdEaWtLUTdPVlFxSVM4Q3N0X2syQ0pPamotbklRSjlpZm9QemRiOTBzUDBpWmU0UnJFTkZqVThCTlYxQVJyTE1UUFgxeEJUdUNIRHpYQk9MZmR2emstbjhldWxJN1NkWlVDSmxDUFZoX1BOMWU1SGZjOXJtVG1FNkNXTDJEYm1pVDFnMmRVQmNFd3EzMXB6ZTFoam9YYmpsbGRnb1E?oc=5",
-        "publishedAt": "2026-12-30T13:21:10.000Z"
-      },
-      {
-        "title": "Respaldo energético y monitoreo 24/7: Claro Perú continúa reforzando su plan preventivo ante el Fenómeno El Niño - Noticias Trujillo",
-        "summary": "Respaldo energético y monitoreo 24/7: Claro Perú continúa reforzando su plan preventivo ante el Fenómeno El Niño &nbsp;&nbsp; Noticias Trujillo",
-        "source": "Noticias Trujillo",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUdlbGtLbTdkVDk0S3g2MkNqenZraWg4QU9zdEQ3NlVKdHRXMEJFdkdKOG9Wal8za0hQX1JGbDdwT0pWc2NoS1B6OTFGWlU2eUc1eUxtYm4tUnMwaG1YbFJEY3RGYk9KWWZkZW0wczNRZGtVQmNwclUteWZ0Z1JGOHZXTUY0dUR3blN6dXNOSHlOLXdmYkpZUW1qQkkzZlhFR2dzU2FsUlJCQVBpUkNoZ3l0Nm1iUEhENXNzdGNKdUNYcjQzRWROMjVKbS1JcUI5dzFwZEtDVmJ1aU5sUkU4?oc=5",
-        "publishedAt": "2026-12-30T00:07:32.000Z"
-      },
-      {
-        "title": "Tecnología e IA en el Perú 2026: lo que llegó y lo que viene en 2027 - Serperuano",
-        "summary": "Tecnología e IA en el Perú 2026: lo que llegó y lo que viene en 2027 &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazF2NjFtSmhoRTAyTnI4RHVoZ3dWOUg4WXB1TzczRWw1NGxvMDZMZHZqNnhvV1VOMzhiRmdFbmx4RlMwa0RrRU1LVHB2NC1fU3o0c19vbmE4V3p0SG9tQVZMZk9zVmZXalRzM0lnVnJXQVRib2g3bnZMYUZTSUtKSzQ2WWZpUVlCdnBpLU5SOUdRUnJyb0M0bm5DV0M2eDJU?oc=5",
-        "publishedAt": "2026-12-29T14:21:11.000Z"
-      },
-      {
-        "title": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos - El Comercio Perú",
-        "summary": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOEVPWjVCSjBKS1dSdkNWZVgyWF9DeXlrSDh0OVJQUk1hdkJUYVJNVW5weGNISnhTOUlFSDlVWURfZFRHbkJISXQ3YlVyTlhrQXBESXJueXV2MFBVT3J0Unh1dzlZMDBLeUN0TDl3NFBVQXVEWWJqdERmV0k0YjVrSkdZN2VEc2NjZVFqM3FLOXZmS1ZSWC1NNW96Vl9PaWw2ZW4tRG85ZGVIbmJpLUV0eDRXVGJhSVhjZTBEUGZtTm1sZWhscVZjR05wMktZb3JBWUpTXzVEQ3pFMC1zUlpV0gHzAUFVX3lxTE5FdnlNMXpNNE1jeW42MFItU3lRdTFkRjdCZHFjZ3ZONnpHWDFVQmJiM1hFcUttWEdtUUhubDNvbUduRS1vR2VyR1pKWnRsa2FsWFB3M0FZZ3RlTWhEZDJ6VXhXT0ZKQ1hEYWMxNHhHQVB1eTBqNmNSZzREelRMUnN0Mm9rOHJqTkZoaHhObmJ2TjJuaEpPSWhUZ2NkUmFZb2pxUnU3Z3JDUzF4NmM1X19Fb3U2U0ROODdQejhhNXZYVEJTVzcydnB2aTNpNlM5dWQ1MlRvb2FNNzdDVVphWjJTOGs4U0ZOVTFscXV3RENfd0tRbw?oc=5",
-        "publishedAt": "2026-12-28T19:26:00.000Z"
-      },
-      {
-        "title": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 - El Peruano",
-        "summary": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSF9jYU9kNUhaVTVUV2VKSHpnM0l2VHBtdVFJNUMwMS16STNGakcwR2U0VE9mQVZ0SXo4OGxMdzVjNUw3c0VmZUxDNlp0VFdjZkhRUnk4aXQwOGdCVzZmUzZkczh4cmJuZUswdmxzcjZQQnQ0UHY2NmpVRXVaTUdPVl9ZOWUxMEVpV2xnTWxobDkyTjMwUjFnNjJBbWF6T21iVTJ1Rm13aGplNmtFb2RNSw?oc=5",
-        "publishedAt": "2026-12-23T15:18:00.000Z"
-      },
-      {
-        "title": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? - RPP Noticias",
-        "summary": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeEMya2pBNmZlVk1FdDJrVUJ5M0lJTlM2VWFzNGxQcEszZzJ5ZXU4Ukp4MGJXWVBBT1VHalZBU21hcmgzbWdVbUgxaE1Nb1JacFVoNU1jd29IQW9fQXNGdXh0Rms0ZE5aSUdaRWxTOFBoVXVGSHZmVFlIT1ZpX0tucFRscU1wMlpLTEs1ME1BWEtYSjNEVHBKeGVTMGtldGdrZUJNeFVFbWJLWTN2SUgwTktLUFA1SWRFWTZMQVhmdnd3YUpseFYySGFmaVVMWHpsdTA4b1AyYU14bG93RUo4R2hiZmVXN3lzMGVwY0xqbzlHOEJzcnpoZVJZa29SNC1TTHBaY3ZEQk41eXc?oc=5",
-        "publishedAt": "2026-12-22T08:00:00.000Z"
-      },
-      {
-        "title": "Perú va quedando fuera de la revolución de la IA - Perú 21",
-        "summary": "Perú va quedando fuera de la revolución de la IA &nbsp;&nbsp; Perú 21",
-        "source": "Perú 21",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVlVSDFudWdMeXB3TkxZZTE1cnFpMmR4UjhpZXNOTVVpVi14bzhfU3RsTG5ZNFZYZ0RnVl94SWJGWnFRQXB1Q09kWU9MYW1TU09uYVEyVFZFNUdPYW5iY2pjdmtFUTIwa1YzNV9FczRZR3ZvYjZCYXktTThyTXBSbUJlRnNfampHNEtzcGZyX0s?oc=5",
-        "publishedAt": "2026-12-21T08:00:00.000Z"
-      }
-    ],
-    "tendencias": [
-      {
-        "title": "Karolina Karley es tendencia mundial: ¿por qué las transmisiones solidarias de la influencer peruana provocaron cuestionamientos? - Infobae",
-        "summary": "Karolina Karley es tendencia mundial: ¿por qué las transmisiones solidarias de la influencer peruana provocaron cuestionamientos? &nbsp;&nbsp; Infobae",
+        "title": "“Este evento no es el final, es el comienzo”: buscan que empresas peruanas abran sus retos a universidades y emprendedores - Infobae",
+        "summary": "“Este evento no es el final, es el comienzo”: buscan que empresas peruanas abran sus retos a universidades y emprendedores &nbsp;&nbsp; Infobae",
         "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNN2tiR0JaaGxZakZ2dUNjMGpycEJ3U2JCRWdoNk40Y1lkWTBSampWeTNPYnVHc1NXN08wNmh5cDM3X3VUakg1QlZ0VEJHdWN6UGRVTlBlZGxIM1RPZzdwYkoxTHpEZFZ5cWY4YUVyTFcxeTVrS1RmZzlJYTk3MFY5aTIyenViV2pUUDBMekl2MmhHWlFHM09kcHE4UzdRa1o5eVJKRkRCTE1rWXMtdzFQU2k3dzFCaEJOa05Xa2xOTzJPMDJLSUxKeW8yRy0td2hNR2F4Q2FuWEZGYUhKc0ZEVVNFTHVBMWY2eTJmaXVpYmlUbV9TVUk0bU1jTdIBlgJBVV95cUxNQ2pQUXJIYVNvY1B3ajlDekJNWlMzZVVkbThfSDBFdGthN1hOQzdEeERMcHRscl8yX1NsZ212UFJQSUVTV1hIVUtwRzBKUThGWWUxUHdjdEdnZ0FuWnV2ekFTU3cwXzZEVmJNTGtneWtlckVLVy0zcDZ3aW00Wm5RYkRBNVhZNkJ5bmJBS1ZVbGVxRjZIQVU5bjE1cVdlVkc4MWR3MEMzUHg0X3dXeV9QZHJOVm5jS1k0bDNyLUdMT2FRSVFuLVlQcnNHM0Jzckd0ZnNyWlJDWWNRdWRNNEluenNfR25vR2huRF9yV3pCaldERnNZM3R4Sk1NRG51bEJLZWU3UFFLbHJfSVk3MUdVZG12eGw5Zw?oc=5",
-        "publishedAt": "2026-12-24T00:19:00.000Z"
-      },
-      {
-        "title": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? - Perú 21",
-        "summary": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? &nbsp;&nbsp; Perú 21",
-        "source": "Perú 21",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWw3N01nTkUxV0tKenJJekIwcFZrMVBDR3g0dENOQTZibTB0bjQ0dzczUEQxZ0ZwaTNGUVoxZGhEbmN3UUhLWjgydUEyRlpQdUpuLWpWVFlwRS1oM3NMdkxTVWJhWDNLTE5jNXBHOW9fN0ZiT2d3MjRvNzRuWmxoRklQR1RDVE80YUQ2X1N3RGhnQk1YUWc?oc=5",
-        "publishedAt": "2026-10-14T07:00:00.000Z"
-      },
-      {
-        "title": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral - https://hbanoticias.pe/",
-        "summary": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral &nbsp;&nbsp; https://hbanoticias.pe/",
-        "source": "https://hbanoticias.pe/",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2pxajF1S0ZrYUlvTjBFekZNaVNtM0w2MzZwOWlIS3VOUHRKeGdScmpmVndtVF9FNUVtbWdyWDAxTXZ4RG94TW5FMkZYc0lyakZQMWtTbEQxN1BFZEtRQXhfSDF5VE5JYURGTGJfNHY0d2NmQ3VSRHk1VGY1Q2I0b21Mck9wSUxRSkZMSFNQUFUwbkhDa3hLN2o2aktsQVhGb0R6eWVESE9UbXE1REpDWmlpaGpjeHM?oc=5",
-        "publishedAt": "2026-09-30T07:00:00.000Z"
-      },
-      {
-        "title": "“El reto de las 48 horas”: la peligrosa tendencia viral que impulsa a adolescentes a desaparecer de sus casas - Infobae",
-        "summary": "“El reto de las 48 horas”: la peligrosa tendencia viral que impulsa a adolescentes a desaparecer de sus casas &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXRuQnUzVFlpak42cWxYOVpfVVpBZDI1czRfY3I4cWpWdEtqOU9FWURLVjBmNjM0VzE3ZThLY0tLWXVaSmI3VDdsNEpqMUhNaUpJblFRX3E2VTBhSmdZcWtISVhFN01GeUhUbnhSVDEwejVpeFc3Wmp0a0ZTT0dXWGVpNkpSdFNDbC1od0xxRVVZbVB4MEZFUkdnQWlaeDNnNERJenpQS0RIQ1VPbDhPSkZjYVFJSDFDQ2h4enMzNzFRRy12MWhOZ1hNb2t5Z21UZXhIaldndkROWmZzb0pmcdIB-wFBVV95cUxPVlU3aUg1a2ZCaGg2c1M2WEV3cmFvNHc1N2UyYnZaRnlBVVR2Wngtdl9rNEEzT1B3YldhUHV3U3JBbnB2QzR3WEEyTVNCa2lpYWtNZ0J0VnM5ZzBCYlZST1lLX0NZb2ZPRVNIb2ZHQ2owLUpKYVFlcWEzMG5QaEo1OGtOVFVFR0d3Wm0wOUIwd1Y2enlYNm5WVXVVUGFSeGtYZ2F6X3Nrb0FSWEdmbWpZbHZBY1A0dWJCZUpTS0JSQy1FeG9kTW1EU2dhTWFvbC1YQ2hVSDVucDFWQ25UTFgtMUVITnpxendkYnpicWNoWHJiZXUyQjNydDJPRQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS0c1NUdTbFdaWW1PNVBCWFZMTWlXNDhpY181OHZoaGRBbEVOVkhDMXd4V0JjYlpwa3ZWc0UzX196SU1GR1hUb1pKcUZaVVRobWItUVlJTDV6WHo4RzAzVHl3ejhoM0F5WE14UFRWenpQQlBpOXg0M0RkbjNqZVNXVjg2bmZFZWNibGlyeGVOQXJ1U3FjOGtmZ3h2VGdXLTF4R1FzN3ZwdEhGVmFsSVNUNWlST0FIbjBmZUhyYVVTOHJ6VmdPOFpEdHEwMklCdWRwQllyU0ZJWk5tVG5Ob0FZTGFfTWZMUGxXV3FqdkZTSTZHdWNQcFRtSGNhRDdDajDSAZoCQVVfeXFMTnd2Y0ZBcWYwUTJLV2o2Q2s0aDBmYXhEZ25mdkt6Y1BnUXJ6YjNrdmFBYnhJSkRFRU5JMTkyWjFlLWYtYXVmcExGREJocngtY1BoTkowdm5pSVlGZXdCSVIyRmNVS2FxVXBFdURVbFdiVzlfbE5selNXUUpxNzNMdkktcmkwSTBNdVhmVXRwdV9nSWF4SDRUSjU1OU9BWWNCVFJxMEZmYkRBRDJsZXFoRVRiR2pZc1pBU3FPODdhVDNiZmtJbENzbDNnM0lkVGhHQ0FWbmEyT295V1E1dXR3dER6MlBFNE1lVnhvZGVod2F4NVU2M0p0VjMtcFJSV2RZQzNtYkxOM0VmMFZmT2YxWVRncVhaN1pEYUl3?oc=5",
         "publishedAt": "2026-09-29T07:00:00.000Z"
       },
       {
-        "title": "Alerta por peligroso ‘reto de las 48 horas’: adolescentes desaparecen, no contestan y ocultan su paradero a su familia por varios días - Infobae",
-        "summary": "Alerta por peligroso ‘reto de las 48 horas’: adolescentes desaparecen, no contestan y ocultan su paradero a su familia por varios días &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMmIyVnNyeG5xYkNaT0VuYXNnbUZOMzkzYUQ2dkt1OHZZVFk3N2xzMWxBT0E0aHVxalZIVnMtSVpzRHZ0RXhSZjdlcmVzQnQxZUxLcmxsTTVISmlMOEhSRWhwTi02SURsdXFId2xodzNseEFySnQwSWNqRzFnVjhMdkNDOWRjVkVXLUtEa1FsMVUxNTVKbDJPcEdoczd4RDlpdWxMR09VanY3MVlMelI5Z3pESUZxenBIenJvQVVBak1yVGpOc3A4M2w2X2ZxdmZlZjZlWUp1ZlVBNFBEN3V3a1ZwZG9pd2dLdVFSczJhbXJxSVZUQXlUMXV0eGRkbzZu0gGbAkFVX3lxTE9iTmJfNHFUdGtSYWViZ3liOEQyQUNGXzJ0N3JYR0RvSnJ0NlNxVHdiMks1Z2lqOVJlR3gyOHBlZWltb0dvelRoUlcxcjYzZC1pWVNiNlRKRFhNbUo5NW1ZalVRbWF4YzdCY3hHbWJra2k3NFF1TXBhNHFiTHpaTmtnOXV0S05ROUdYTGpyWXJtazd1NWVXZ2FkREFiUkxxYWk1ZmhzUXFYNU5CcmRQNzJTNG1tVFZWTHlsa1dCcFZzVFJBczNwQzhHY2VkNVVQYWl0S083R1ItRG1fWUV4akRQZmxtUmhRY1lwRFVnTEh0MFZ2dzFpaERWOVQzcXhnc1ZSUHJmT2JUS2o1ZU1XQXZZNjJIMTFsOEpxdVU?oc=5",
-        "publishedAt": "2026-09-27T07:00:00.000Z"
-      },
-      {
-        "title": "Augusto Thorndike se burla de las críticas en su contra tras estallar en vivo contra camarógrafo: “Así que soy tendencia, jojolete” - Infobae",
-        "summary": "Augusto Thorndike se burla de las críticas en su contra tras estallar en vivo contra camarógrafo: “Así que soy tendencia, jojolete” &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZkl0eXcxNEwyUDZrN1hILXpPcXg5NGtQOEw0OEl1bUVRdGY2Y1ZSQjNIbzY0Unk5czQ0MHRoUk9qRHhKQkJsVjVKMGVWLWx3b0wxYTMwM1ZNQ1NGSDA4dWcxTndOOTRuRW9qcU5WbndpaGpiellyQXlDNndLWU4yUkt0Y1NzX1dyNFYtM2xKRTBoTHQ2WHZzWDFBaXRwZzVKdEtIWW9sTVBTLVRWUEpJWGx1c0hUYWtyOWkxdFNkLXA2Tngya0RsUTNWV3I2Nm40LWpRTmF3TTdUX2pHNUg5NDBuUmlxOFVsNFhtUklFSXlLUFJpblMyY1drZ2bSAZcCQVVfeXFMT1o5dDZIVkxkRW9fa05iczBSeUxGUG9OaFlGaVp4ZmNNbkFpUWotS0ZScVdJNkpieG55VllmcUlscFExVHhYVHdfSjlHZm50SGJuNUp1NmFoOHRkeDR6dDdfOTVISXlodGt1MUcyaXRzNUNhc3o2cU1RVjc3amExb2kwZWl1Z3piMW1UYVNORzNZMFVwRmZneThyYW9WNktDX29SR0hGZUYzMm9JeDNWX0dGYjZCVlBKTWNBdnptSGFtZTI4Y0cxeWU4UGI4RGc3WVl5UXFKaXdyeVk3OWpZX0ZGOXZheU40NGg1b09LUksxRW1INjdLb3VtUmNZbUh2RFdQRU5mV2lCNEtEbzZJSGQ1emc1Z21v?oc=5",
-        "publishedAt": "2026-09-24T07:00:00.000Z"
-      },
-      {
-        "title": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso - El Comercio Perú",
-        "summary": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTlFMnQ1b1pJM1dEbTJaWnpNVGZ0T1g4SWpXZ25rWHBsN1hTdmRVTUVfdG9mQXhQOFZZU3F6X3BkQzRXMnFaejgzcmgzdDZZOFk1VEhBZzJsTmQxS3k3aDRBeHRLRnZBTzR0WFU0cjhNal9QUHVoNHY3czFrNGlxN1NpckM1bGVpSFJfVVdNTlp6YnJsRUxURVh2UXZValZzcEJqSkxxSGI4MjdUN3lFNFg0QzlFUmVWc0lCN3A2VzgyN0d6UXZwSG5Bc0xPejhQYkgycDZlblczUlhzekRGTmVEVDFxU2fSAfsBQVVfeXFMT1BhMjJ1RDBTRjF4WnRMdGxmYm90ZUVBWlVLMVRtVDFvc2tkOTdrbUM0UG54OWNMbHJJTmZ2ZHBHZmVmek1EMkVNeFhaZnJtOEZQdlNVME16WW5KbnJvOFBoUzhOU0tzX0Z3WFN1UG5POEFzZ1ppdGEwcE9ZQ21mYWk5RjA5anNPR0RuSk5sZzFHdmNUdlV1V2VGS2Z3UHpSb21TTDZNRU9KRy03cDd1bGFfbWxQWmRsZTQxX2d5LXJVTzAzRmt2N0xQME9sdkdKNVBhbXVMdGRwMUpTZlZfZXVSdEpvVG1LQ1BtMExkdGtLOHZQeWhGV2dVU0E?oc=5",
-        "publishedAt": "2026-09-12T07:00:00.000Z"
-      },
-      {
-        "title": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar - La República",
-        "summary": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
-        "publishedAt": "2026-09-10T07:00:00.000Z"
+        "title": "Innovación: convertir el conocimiento en futuro (I) - El Montonero",
+        "summary": "Innovación: convertir el conocimiento en futuro (I) &nbsp;&nbsp; El Montonero",
+        "source": "El Montonero",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVVLQ0pCNlNwMlZONEpHNTgtU0lTY3A0a3FBRlFZeUhjekxhdjQ5VzdLVXlNNU42Nk8zdEc2R2xDX3FNeTRrTmlMVndRbTZhQW1hVW1PQkJra1R1QktUdE85OTIteHJxRVIxalJOa1A1RXVYNjBzckpzWTU5VDc5b0swTTBNa3c?oc=5",
+        "publishedAt": "2026-09-10T05:20:07.000Z"
       }
     ],
+    "ia": [],
+    "tendencias": [],
     "farandula": [
       {
         "title": "Las parejas de la farándula peruana que sorprendieron con su separación en 2026 - La República",
@@ -571,14 +457,14 @@
     {
       "id": "ia",
       "label": "Inteligencia artificial y tecnología",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "tendencias",
       "label": "Redes sociales y tendencias",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "farandula",
