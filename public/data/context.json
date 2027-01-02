@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T14:55:44.452Z",
+  "generatedAt": "2027-01-02T19:46:43.572Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -73,6 +73,13 @@
     ],
     "economia": [
       {
+        "title": "Economía “fría” en verano, pero espera repunte en segunda parte del 2027: un nuevo año - Gestión",
+        "summary": "Economía “fría” en verano, pero espera repunte en segunda parte del 2027: un nuevo año &nbsp;&nbsp; Gestión",
+        "source": "Gestión",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYVN1NXhwWWRZWjJ3Y1o2SDd1WG05OFo5dDBGWE4zcFFYREo1LTFYSG1hOWNQWGFqcG5BNFpOMTNmRjkxN2UwWW90bVprMjA4c1REeEpwRDJpazRmOEM5Wk9qWGM1NHhyZlZYRHV0cTJXQ3BVeFlXTFNVSktPejJ5SGVZbHl1MUw1TWFPc0pnU01wZ1hzQzYyTmhud0JzM3ZZVjBpa2JuV3ZiNDBRejJuSHJjeFJGb1MzRlVUalUtNnJiVHFhS3VTbHJDYzk0bEdqaVZVNWoybFo5a0JnTjliTi1EcE5OV3Zrb0NjSjJuSnVibFFfY3AyOU92Y1p6WlJUTFBUNW1aa0J5NDBlMDlfSA?oc=5",
+        "publishedAt": "2027-01-02T19:15:00.000Z"
+      },
+      {
         "title": "¿Cuánto crecerá la economía peruana en el quinquenio? Miremos más allá de los próximos 12 meses - El Comercio Perú",
         "summary": "¿Cuánto crecerá la economía peruana en el quinquenio? Miremos más allá de los próximos 12 meses &nbsp;&nbsp; El Comercio Perú",
         "source": "El Comercio Perú",
@@ -120,13 +127,6 @@
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEY1Z1ctand1Yjd0RC1TSHMzNjR5YklEV3c5WXl0akVzTzZBRDdvcVJIRmRkb3pVNThuSVYxR19nYUNfMTdCZjhsTVJrT2d6VzNoQmtTajVmaVk3bnFDSm5abTdhWDlMWXhpTmYxQVJGOEpSa0Zub2VfQmpfelR0b1VXcENURDh1RF80SGEtNzVRUWtBNHV4bjZFX2VyTHFnYUZrbVVvY245OUJCUDJNYlln?oc=5",
         "publishedAt": "2027-01-01T16:28:00.000Z"
-      },
-      {
-        "title": "La inflación en Perú terminó el 2026 en 7,5% y rompió los pronósticos del BCR: Es su nivel más alto en un cierre de año desde el 2022 - RPP Noticias",
-        "summary": "La inflación en Perú terminó el 2026 en 7,5% y rompió los pronósticos del BCR: Es su nivel más alto en un cierre de año desde el 2022 &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV3hMZ0E5N1c3WXkxR0pKc3dZa3RZVVd3UEwyNGo1OG9rTDZGbVpXZUFHNVZKaC1KamhNcE90QkM1anMyMW9kN2IxdzZTNnNHMHVnN05pTmtjRXJmWXJiRkVvWjh0dzEtdDQ2Vi1IbDBidURLYWZ5bHpTTGRHU2RmUlpOdnA1VVp2U0JnbkpncnpZUlowcEgzZUZjakh6NUlpQkJ5UmNTSmFzaGpUVE9IN2FZRFFjN2dCZmRDX0JMRVJjdlYyaW5XaUp3RVNBRFhGTjktR3dPYWx4WXc4bnR5OVdQeERlcTd4bTlXR0tVLWg2d2tyZXhuMWxOX1Y4Y2QtMDlISnB0OF9DUU0?oc=5",
-        "publishedAt": "2027-01-01T15:00:27.000Z"
       }
     ],
     "sociedad": [
@@ -289,17 +289,17 @@
         "publishedAt": "2026-10-28T07:00:00.000Z"
       },
       {
-        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
-        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
-        "source": "Revista ProActivo",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
-        "publishedAt": "2026-10-16T07:00:00.000Z"
-      },
-      {
         "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
         "summary": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVJkekMyMWViTm5CMnJKVURrMElOTmxIVlFiYlMzZUUwMTNQdnRlSFpEdllGOXRTc2ZPNmtGcXN2RW12YVFVSkh5amNiTmxsMy04NDlBWGl0ZjQ5c284MmhmNFNta3NFZnowVUxZSU1GblFyMVpOQjA5ckU0clZkUzMwX2VNRVdNXzNDcVI1RW9DWV9MXzE2WmM2RGlEZmNuMXAxTWJGbW12OVE0M2ZQLV9JbDRHWllRVzJIT0QyOC1vRGV3UkHSAdoBQVVfeXFMTjRsemR4bV9tUEZJZWZmelRuUjdRdzRxVXozUmtpV3Y4N2I0ZnRlc2FHSVBQVkxTMXZrbHpwU3R0MW5wa1dfN29ZSXppUGhncExPUzJvc3h6TFV6YTJCNGpyUzVDSG5ZeEJ0MzdJNTZyU2p5eVluNVlPSnRIQkY3b3MxZ2pxYmpVN1d3aE9SVzNqQ2h4TEpldnZIZUt3VlhpSktzUDRGY3U5emJWWVNrT0Z1WTZOeEVWZHBHZkRRaU85bDVZQjBWY2RlYmlBcVV0UDZGeHhteVl4cWc?oc=5",
+        "publishedAt": "2026-10-16T07:00:00.000Z"
+      },
+      {
+        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
+        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
+        "source": "Revista ProActivo",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
         "publishedAt": "2026-10-16T07:00:00.000Z"
       }
     ],
