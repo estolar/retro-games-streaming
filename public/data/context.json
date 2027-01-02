@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T07:29:29.562Z",
+  "generatedAt": "2027-01-02T14:55:44.452Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -73,11 +73,46 @@
     ],
     "economia": [
       {
+        "title": "¿Cuánto crecerá la economía peruana en el quinquenio? Miremos más allá de los próximos 12 meses - El Comercio Perú",
+        "summary": "¿Cuánto crecerá la economía peruana en el quinquenio? Miremos más allá de los próximos 12 meses &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOTWxDY29pZ1duWTZVU1k0T0twTlFBR2ZtRWZ2S1FOS1RianBXOFZxOEUzcVlxeTJYcnFHX1VoTm5obzNKOWhxc25PNUJsVnVKdHJVdjYxQ3ZqbVRWX2gtYjJRcF9jeVlSbEZyV2loNHhmNXNvVS0tNlhBOTI2MGx4QzdKZW9kaW8wcnV2Q3lRX18tY254VFE2VXpLTERaOGRoTFYwUjVmcHBpVlRGR3oxa2ZVSDBuNllIcW9MeFlfTEtvWlhBaS1LQ0RHMWdlaG1pTDcxN2xRazhMV1VZVUFhUzdEaGFudFlrem9yb0lLeEtaRzFZSFdJb2M1ZjdFbkxndlZOdHVqdUkxOWJjNzVXUXhFYlA1c1FXdUVFWTdMbWVpZkc3eV9fRdIBvAJBVV95cUxQLXVfUHVoSmZuRXFiUHlZSWpvQ0REVWJCN1NrZ3Rmekd5ZTRUT0YtRFpPZndNR2NBRHdRaWdhQWhpOU1iNHFEQ0lDSEhRQzFPSG5WRmFSdkp3UElfSXQtWTlPYzZWd2xlSUFxTFkwMkt5R29iWmFFSTB1X2xMV2x1Ny1wWnNWdldfVTlPSThIRzBTV3ZDd2NWenlFRzB5YmFPZGx2VWl1Ym0tdXN4d3VUSWxQdnIzYnM0T0lYSnJPSFE5aUxFVTdvSHhNLV9LOGNxRnI4QlQzTmtfMVFqeWZpT0xfRENBbE5GZE5jYWlwQi1POGJSMTRJcHBQYS1GSUF2R0JXOHJKclNHRHRTTmk5cUZzQmc3WWg5YjhreWFTbDZkajU2VjBqNlBQcUVTelpqR1hiTWlxOFU2bUVE?oc=5",
+        "publishedAt": "2027-01-02T12:00:00.000Z"
+      },
+      {
+        "title": "Inflación en Perú cerró el 2026 en 7,46%, su nivel más alto desde mayo de 2023: ¿qué factores impulsaron el alza? - El Comercio Perú",
+        "summary": "Inflación en Perú cerró el 2026 en 7,46%, su nivel más alto desde mayo de 2023: ¿qué factores impulsaron el alza? &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaDV2NEVkaUN0Uk1ISk1fM0xLWmlubXJDMThRZnJwWHV0UmRkRmxVVjFiSkRwS3c5c2E3Z2tnbVVrNWt3SmVMRGozQ0xhSWFwX3d3OVlXZVdsZWptSVZYbExGUGtLenVneExIYVRFRnJiNkgycWpkWjdUZVl0U1dmbVhmXzZkeFBhVkczamdXdkdxYXNsSU9JTms2S3RKRWxCN1UxQTRodUl0U1AyVmR4ZTlkZTRmSzlIY05fdnExX3BSRFJSOHZ3YTRmRERzSnM0VHlySWh3N1pMNHNXZnF2Q1o3aDZjTjjSAfsBQVVfeXFMTzNyQU9yRTNxUDdZdkRXRmNSc28tRlgyZERLQ3R3anFJbGY0Z3g1QXdmaEtqZEVET0tLeW4xZnh4UzlPVlFqTDJQSnBvc2hwODNXZ2lLcWM2SEU3V1FaTFhiRk1wT1hHbGJneVVDbzRNT3R4blp1anJMd0ZxVVAwenRpU3o3VmRYRlBfajdyWTJTeGJ6aVkzV1ZHejAtbWgza01pLXo1WVd2YjlEMGlkRk1ZU04tMk9xUzFSYnh4MXduMklmYk44cnk1YzdBSkRrNXJjVWNoT0FwQlFRTXo2cFV2dFdHbVh3TzNfb2hVZHRhX2YzaEhGRFZxZlE?oc=5",
+        "publishedAt": "2027-01-02T11:31:46.000Z"
+      },
+      {
+        "title": "Hidrocarburos: Perú no es competitivo para atraer inversión - Diario Correo",
+        "summary": "Hidrocarburos: Perú no es competitivo para atraer inversión &nbsp;&nbsp; Diario Correo",
+        "source": "Diario Correo",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObk9pOV9qcXI5bk50RTQtRjk0X09KSG5uVElpTFoyeDQyTUxMemxPNHFLZVpYY01UOFhTTUpHZmJwQUpONkhUa3RQNnd6YkQzY2hLaWJneDJHYldrN3lkRWFnaDBrYkRPZnpPZ3JwejV5Y0c2YldIeHBfS2FRNjBOdmNsT20tWXFHZXdmcFZ3QTVBUmg3ZGlibmc2THZUSVdNSGfSAbYBQVVfeXFMTmh6QS1kdTQ5LVN2bmkybjZvQWRCS2gtX21pWHdRRlVQa1pWdXhWamVsemRZWVZDY2pwa3BPamFrYmN5SktnMEprQ2FybWRGVFpiZElnVDQyb0E5VzdOVjhadUdoWTZfNnBVNER6cDdyMUN6bWtyaDNHZXNxSEhKZDBqMDJDS0hrRGVHbkR4Rng3US15Mkl3TENELWNxSElyM3VDSmoyWWFYc3hZNzNoS2VLbzMxMkE?oc=5",
+        "publishedAt": "2027-01-02T03:37:02.000Z"
+      },
+      {
+        "title": "Impulsan la digitalización del abastecimiento minero en el Perú con inteligencia artificial y más de 250 mil productos y servicios para la industria minera - Revista Economía",
+        "summary": "Impulsan la digitalización del abastecimiento minero en el Perú con inteligencia artificial y más de 250 mil productos y servicios para la industria minera &nbsp;&nbsp; Revista Economía",
+        "source": "Revista Economía",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWWRIcFk1MWlmUXNzYl9FMFVxSHVXbHVPNmp2TVJISURLaUdGa2VZaXhFbHpPY1B3SFV0ckRmdlpJZzJJR2JBQVRXSVFHZm1ZcVR2MmlwbjJRbm44VFVqVG9NcE1ueE9WaE02R2JhTzJXOGlhMGZLN3JtVkE4cG53c2hNR0JzVzNDX2kxVXhXSTY4SzdXczZ4VDJwRzVYcFBQd2ZIRVI3cXFBU205UmMwaWRRZTYtaGpVdzRfQ25sTVVBOE9INElLdjBOSDdHZGREQ1Fla25NMkJ2YjM3OGt3d3RLR3ByNDJrQ0JubmRka0ZrN1N1dkpuX1F3aGE2clgyZW1FbVY2c0tlTktPcEFyVUtRR1BEdGM?oc=5",
+        "publishedAt": "2027-01-01T23:28:13.000Z"
+      },
+      {
         "title": "Perú recibió la visita de unos 3,4 millones turistas internacionales en 2026: 500 mil fueron chilenos - Infobae",
         "summary": "Perú recibió la visita de unos 3,4 millones turistas internacionales en 2026: 500 mil fueron chilenos &nbsp;&nbsp; Infobae",
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWFVraDZyZG9GMWVwQ2Z0T0VOWFFrOFhVTzlneXJKcFNVaWYtQ0Vsd3RFMXZXRE5Mbi1SZUxyX25WTnZQVFRjYy0xYjZhcWRtaTA0RldSakw5c3czS211eUpSd08wNmQyMjFEQVhROEJsUURYNl9VTXZfTU8tWjFMd0hiZ2VHOVlncENQaWROMWFKZWZZR3h5ZVBzVFJCaWlzQkJ3MnBQN25NN2phczBpc0dVeHhqTmdpNmNSZFE4OVplNjZVMmF3N0pFUHhGcHRFeXhmMEh6Y9IB8gFBVV95cUxQakRab3djWGhCbnp0S3RQc3M3dHhIdlNsYnRnTl8yV1hxTU5rdU8zeDRkOXhWQlVJcFdMWWVHak5RYk9tdXRSbTQ2b0FpSjBtR0JXUzJ5dDMxb3A5SXlfMmpzRmRydG9KYnRKczdUOWZTd184UUpGNzVJT0FzTzFXNXF6WVpXVVF6cGdibGh0ZjZQb1AxY3kzcmdNR0tob3lXVkVieEtlMVZNRjUtQ0Y2LWFhWnlmclNMNDU1QlJFQTJzTl9kQjRkcURWeEJramcxVTBGd2RuSWRUV0tKSEFLRUt2MGNnbk4xeEpkQ3c0MjctUQ?oc=5",
         "publishedAt": "2027-01-01T22:04:00.000Z"
+      },
+      {
+        "title": "Techo Propio 2027: el bono para construir una casa sube a S/ 34.200, conoce los requisitos para acceder - Infobae",
+        "summary": "Techo Propio 2027: el bono para construir una casa sube a S/ 34.200, conoce los requisitos para acceder &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaTl5WFdHeGg2Z0Ewa0NmMG1xU21RM2VaTndhME9lMVpTdFphNFZqbUp1NjBSMFkwZkNOTTBsRllod3YwOVF4ZzNaaUc4WS1lcWZqV1JfTmwyR25iMmJoUzJEUG9KZ0F0T0ZBWW42VXhpOVJ4dEY1UGxVWU53eEdOcU5DcDNPUjBBZktEMXFuY1BnU2xKTWE3bURDWk1BbUhQMWJwclhYTEtEd2JtSnhKNEpqd0NTMjhNS1ZubDF5R2ZXWmJjNmFwd2tOc203TDRsVEExaFc3SdIB8gFBVV95cUxQQ2xoQU1ZcFBNa1FSVUFUM2xUazVIMm1hUGtNYU52VEdZSlFhcUJPTldUQzd3azcwLTk1c254aU9aT21LRG1JYjAyNndnb3pYRHNhRDEwTFRYOGZlcXMyNWJubzhpNy01VFFMOTFfVWJZakNYdG4ySktQVUw2YXJ0VVFpaV8xcGNzRF9FNnJBaU9MYkg3QlljRm5nY2lYQ01LcVZSWEVmZWpEUmY5eFQyejBrZlhEUmtyMmduU1VLTUJSQUJGRXk5a1UzajZUWDRucjBmczBjNVlzYWtPa3BfTlNZOXhzV2UtOFpWaFJjVHVNdw?oc=5",
+        "publishedAt": "2027-01-01T16:38:00.000Z"
       },
       {
         "title": "7 claves que marcarán el rumbo de la economía peruana en 2027 - Gestión",
@@ -87,46 +122,11 @@
         "publishedAt": "2027-01-01T16:28:00.000Z"
       },
       {
-        "title": "Perú eleva en 50% su cuota en el FMI: ¿a cuánto asciende ahora y qué implica para el país? - El Comercio Perú",
-        "summary": "Perú eleva en 50% su cuota en el FMI: ¿a cuánto asciende ahora y qué implica para el país? &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMDJkdXYxZmJBOGVnREI1Q0ZuMENZclphRnNVMVZNbXBndjhqYmplSW9tMVVCSWQ0THZqQ2o5R25RRHM4SlVZTG5Eb2phTWp1UTQ1dl8xVFZpTnR2YzBvNngzUG1KVC1uTG55YThuVl9fQ0ZqNVU3NXdLQzlhbVp0UlJMal9RczJlWXRNTVViN3JxOWd2Tks0RURSTk16bXJEV0dfRnNpVl90dDZXQTZCRWRabFJKU0JCNFVoeUpkQ2o3U0FxYkJoZ0lQMFI2bldzYUZobDJB0gHqAUFVX3lxTFBwV2VWa1pJWW5VS3JGY0dEc2N5V1hTZ1Q3d0pZeEZOcjQ4Yk1McU1QQzZLM3pMYzdnb05Qc1ozTFJmNl9KbTE2QlVXZVhoMW1SMTh1WDk2eU1OOUVCbmZFMGE2eHBHZHpBNkVya21aX2NtRmp4SExMcUhCcjVnUFBlSDg3dDJ4YU54MlViZ3czM2JDR0xmWkVqUmhfd1ZJRWJVYUlrbW1HaVJZYlljbl9KZUJ5TkRudFFCLTZQdHRrLUNPSGNZbl9UZ294OGZNM0MxeW00MVZTQ2ptTmNpZHBYNm5kemt6UEpNUQ?oc=5",
-        "publishedAt": "2027-01-01T16:07:50.000Z"
-      },
-      {
         "title": "La inflación en Perú terminó el 2026 en 7,5% y rompió los pronósticos del BCR: Es su nivel más alto en un cierre de año desde el 2022 - RPP Noticias",
         "summary": "La inflación en Perú terminó el 2026 en 7,5% y rompió los pronósticos del BCR: Es su nivel más alto en un cierre de año desde el 2022 &nbsp;&nbsp; RPP Noticias",
         "source": "RPP Noticias",
         "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV3hMZ0E5N1c3WXkxR0pKc3dZa3RZVVd3UEwyNGo1OG9rTDZGbVpXZUFHNVZKaC1KamhNcE90QkM1anMyMW9kN2IxdzZTNnNHMHVnN05pTmtjRXJmWXJiRkVvWjh0dzEtdDQ2Vi1IbDBidURLYWZ5bHpTTGRHU2RmUlpOdnA1VVp2U0JnbkpncnpZUlowcEgzZUZjakh6NUlpQkJ5UmNTSmFzaGpUVE9IN2FZRFFjN2dCZmRDX0JMRVJjdlYyaW5XaUp3RVNBRFhGTjktR3dPYWx4WXc4bnR5OVdQeERlcTd4bTlXR0tVLWg2d2tyZXhuMWxOX1Y4Y2QtMDlISnB0OF9DUU0?oc=5",
         "publishedAt": "2027-01-01T15:00:27.000Z"
-      },
-      {
-        "title": "El Niño pasa factura al Perú: Lima Metropolitana cierra el 2026 con inflación 7,46% - Infobae",
-        "summary": "El Niño pasa factura al Perú: Lima Metropolitana cierra el 2026 con inflación 7,46% &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXRfT1Znalowc2hXcDFETVNmMks3RnFCQzRqWDdzYU9RdkhraGs3UzlhemN0NDNQRmtiV3lOSkdzWUpLX3IzOXZhdnpOajhpVnk1cFo4VjhfQ000SThvNVd6cE9KV180cHFSa1hRcV9DY1RqQ2NwTU9CZ19NQlhoc044OERTRGpNZWJFdExRT3pxV1FFVHhXbnZuQVBaeDlrYjZGaGRXdEkyRFpRakJ5NjYtR2k0ZjlYcmt1MHJB0gHYAUFVX3lxTE9ENzdjLTRFdnZBQjdYZFJQSmlpZEpfb1hLaFNPZkJ4aTdiQjJKa2pUUFVUSUZGSnY0U3EtSG1FYWpMS3dxY3dEbVBvbUZxWTk3QmtWRFJLYVZQY3J0bVhRNVBJX21jdUU1eG5Bc3huRGJWRUFONFZuaW9xUlJVZVY0ZUtZVS0wSlA4V2hQZm5jdndpRVdGVGdvbFdTenJuRzVxVFVycVJObmxxU3BqUU9HSXZrLUZoZk9USGdrN3lCekhQSl83cW5pMHZGd2NmRk5JZzlkWlc5Rw?oc=5",
-        "publishedAt": "2027-01-01T13:35:00.000Z"
-      },
-      {
-        "title": "Precio del dólar Perú y tipo de cambio hoy 01 de enero del 2027 - RPP Noticias",
-        "summary": "Precio del dólar Perú y tipo de cambio hoy 01 de enero del 2027 &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzM2V21WQzZfWVljczU1YnJZUk1TQUJ5OGJoMEFOaE82TTJxY1NfTnU1N0lEOTR1SGlZRDU4eFFCRFRKTmdpVkpIel91cmxKRVkxS1ExTUx0bEoyOEk3VkJHaERjeldIZzFCUDVTM3liQWdBU1FxcWJqTWxBSmU1dkMyTmYyVUhpcl9iSHBTb2ZFNDY0ampmenh2WlFhMWR6TUF6bEljZURqbjE5UXRmRkJ3?oc=5",
-        "publishedAt": "2027-01-01T11:05:39.000Z"
-      },
-      {
-        "title": "Perú proyecta crecer hasta 3.3% en 2027, según Cepal y Banco Mundial - Diario Ahora",
-        "summary": "Perú proyecta crecer hasta 3.3% en 2027, según Cepal y Banco Mundial &nbsp;&nbsp; Diario Ahora",
-        "source": "Diario Ahora",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04Ync2Z2ZJY1I5Zl9ZSkhSMDdNcEdhZ291bHkxc2V3c0VOMTBKVDBLR0hTbDFCSU9RUno4RE5jYUdFY2s0TUFfU0dXYXVUV1FEZzYya2N4aWdOS3I3d3lMTzFjSFdpeFNlWG5QZFowWkY3Mng5MFNDQmRR?oc=5",
-        "publishedAt": "2027-01-01T10:23:18.000Z"
-      },
-      {
-        "title": "El Perú volvería a crecer a tasas de entre 4% y 5% una vez pasado El Niño - Perú 21",
-        "summary": "El Perú volvería a crecer a tasas de entre 4% y 5% una vez pasado El Niño &nbsp;&nbsp; Perú 21",
-        "source": "Perú 21",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0xFU1VKOVRsNXJYQ1pWZ3lnNGFCRTJNWlBoNGxFTkpSUi1uN1FkcXp3V214bjAxdjlvMURqSmc1TGozSUpfamhJTi04NVkxbi0yN2V5U2VfUnN0SXhjN0p0c2VSZENST0k4UUVLOHlfeDRlTFJEVWluR3ZQRDVjUk52ZjdkMUZWNHNvaE5ieDgtOUlEd1JNVXZOeW9GTzJwQjJSeXZuTERoZw?oc=5",
-        "publishedAt": "2026-12-31T22:57:19.000Z"
       }
     ],
     "sociedad": [
